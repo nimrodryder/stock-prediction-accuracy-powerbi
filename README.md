@@ -65,8 +65,8 @@ The 20-call minimum keeps a forecaster with three lucky calls from topping the r
 
 `eidolum_predictions.xlsx` holds the same three tables as Excel Tables, plus:
 
-- `forecaster_name`: `XLOOKUP` from the Forecasters table
-- `sector`: `VLOOKUP` from the Tickers table
+- `forecaster_name`: `=XLOOKUP(B2, Forecasters!$A$2:$A$679, Forecasters!$B$2:$B$679, "Unknown")`
+- `sector`: `=IFERROR(VLOOKUP(C2, Tickers!$A$2:$C$4484, 2, FALSE), "Unknown")`
 - `points`: 1 / 0.5 / 0 per outcome, so the average of `points` is the accuracy rate
 - `Pivot` sheet: a PivotTable on the Predictions table with average accuracy (Average of `points`) by sector (rows) and direction (columns)
 
