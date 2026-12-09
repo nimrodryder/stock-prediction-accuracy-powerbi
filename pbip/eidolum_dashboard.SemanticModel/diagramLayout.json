@@ -1,0 +1,74 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 568.73379664124627,
+            "y": 508.00571482898329
+          },
+          "nodeIndex": "Dates",
+          "nodeLineageTag": "971417df-946e-4b0d-99e5-ff18cfebebbc",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 445.75764917141134,
+            "y": -50
+          },
+          "nodeIndex": "Forecasters",
+          "nodeLineageTag": "15c9e243-97db-403d-8bc7-f4d7e64749a0",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 335.42595324665189,
+            "y": 154.96247302427173
+          },
+          "nodeIndex": "Predictions",
+          "nodeLineageTag": "5a8bfade-4483-4b4e-abc8-7b480ebba809",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 80.91883961388919
+          },
+          "nodeIndex": "Tickers",
+          "nodeLineageTag": "998ddc79-ed62-4f7e-96c1-77437fb60ea1",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

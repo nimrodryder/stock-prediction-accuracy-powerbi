@@ -1,0 +1,5 @@
+expression DataFolder = "C:\eidolum-bi\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: d5802cce-92b1-46b6-a18e-fa91b544e3b7
+
+	annotation PBI_ResultType = Text
+

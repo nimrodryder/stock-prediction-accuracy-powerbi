@@ -1,0 +1,57 @@
+table Dates
+	lineageTag: 971417df-946e-4b0d-99e5-ff18cfebebbc
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: Long Date
+		lineageTag: 03f93f0e-0fce-4000-bbca-9720e8dbd847
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 93834963-8bb9-497c-af81-8da7493e3b0e
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Start'
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: e73485e9-5886-4c71-be0f-3e1f244a8276
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Month Start]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: string
+		lineageTag: 5d5ed0fe-dcd8-48db-b52c-161b96a199b3
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Month]
+		sortByColumn: 'Month Start'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dates = calculated
+		mode: import
+		source =
+				ADDCOLUMNS (
+				    CALENDAR ( MIN ( Predictions[prediction_date] ), MAX ( Predictions[prediction_date] ) ),
+				    "Year", YEAR ( [Date] ),
+				    "Month Start", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+				    "Month", FORMAT ( [Date], "MMM yyyy" )
+				)
+
+	annotation PBI_Id = cfbc781b0bc64b04ae1fa43286fbcc78
+

@@ -22,7 +22,11 @@ YouTube creators and X accounts and grades each one against what the stock actua
 | Top 10 forecasters (bar chart) | Who is most accurate, among forecasters with at least 20 graded calls? |
 | Accuracy by month (line chart, with 3-month rolling average) | Is accuracy getting better or worse over time? |
 | Accuracy by sector (bar chart) | In which sectors are calls easiest to get right? |
-| Asset type x direction (matrix with conditional formatting) | Are bullish or bearish calls more accurate, and on stocks, ETFs or crypto? |
+| Asset type x direction (matrix) | Are bullish or bearish calls more accurate, and on stocks, ETFs or crypto? |
+
+The same page filtered to YouTube creators only (824 calls, 56.6% accurate):
+
+![Dashboard filtered to YouTube](screenshots/dashboard_filtered.png)
 
 ## Data model
 
@@ -64,7 +68,7 @@ The 20-call minimum keeps a forecaster with three lucky calls from topping the r
 - `forecaster_name`: `XLOOKUP` from the Forecasters table
 - `sector`: `VLOOKUP` from the Tickers table
 - `points`: 1 / 0.5 / 0 per outcome, so the average of `points` is the accuracy rate
-- A PivotTable: average accuracy by sector (rows) and direction (columns), with a date timeline
+- `Pivot` sheet: a PivotTable on the Predictions table with average accuracy (Average of `points`) by sector (rows) and direction (columns)
 
 ## How the data was prepared
 
@@ -72,7 +76,8 @@ The 20-call minimum keeps a forecaster with three lucky calls from topping the r
    made from January 2023 onward by forecasters with at least 35 graded calls, then took a fixed random sample of 25,000.
 2. **Cleaning**: internal database ids were replaced with new sequential ids; free-text sector labels from different
    sources were mapped to 11 standard sectors (tickers with no sector are "Other"); empty or near-constant columns were dropped.
-3. **Power Query**: data types set (dates, whole numbers, text) before loading.
+3. **Power Query**: data types set (dates, whole numbers, text) before loading. The CSV folder is a parameter
+   (`DataFolder`, default `C:\eidolum-bi\data`); change it under *Transform data > Edit parameters* to point at your copy of `data/`.
 
 ## Notes and limits
 
@@ -86,6 +91,7 @@ The 20-call minimum keeps a forecaster with three lucky calls from topping the r
 
 ```
 eidolum_dashboard.pbix      Power BI report
+pbip/                       same report as a Power BI Project (TMDL model + PBIR report, readable in git)
 eidolum_predictions.xlsx    Excel workbook (lookups + PivotTable)
 data/                       CSV sample
 sql/export_snapshot.sql     export query

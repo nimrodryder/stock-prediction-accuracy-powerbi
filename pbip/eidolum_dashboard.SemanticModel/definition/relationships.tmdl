@@ -1,0 +1,12 @@
+relationship 930a7bd3-7f0c-4988-86c5-36d243731170
+	fromColumn: Predictions.forecaster_id
+	toColumn: Forecasters.forecaster_id
+
+relationship 0c180480-832e-4823-87ba-512fe546f7b2
+	fromColumn: Predictions.ticker
+	toColumn: Tickers.ticker
+
+relationship fe2c1a73-39d5-44fd-be00-129d1aef9b03
+	fromColumn: Predictions.prediction_date
+	toColumn: Dates.Date
+
