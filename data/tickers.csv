@@ -1,0 +1,4484 @@
+ticker,sector,asset_type
+013A.F,Other,Stock
+02M.DE,Basic Materials,Stock
+0A0D.L,Other,Stock
+0A1K.L,Other,Stock
+0A1O.L,Other,Stock
+0A20.L,Other,Stock
+0A26.L,Other,Stock
+0A3O.L,Other,Stock
+0A52.L,Other,Stock
+0A8K.L,Other,Stock
+0ABA.L,Other,Stock
+0AD4.IL,Other,Stock
+0DWL.L,Other,Stock
+0EAQ.L,Other,Stock
+0EDD.L,Other,Stock
+0EDE.L,Other,Stock
+0EE0.L,Other,Stock
+0EV1.L,Other,Stock
+0H6E.L,Other,Stock
+0H6G.L,Other,Stock
+0H9G.L,Other,Stock
+0H9N.L,Other,Stock
+0HAL.L,Other,Stock
+0HAV.L,Other,Stock
+0HBH.L,Basic Materials,Stock
+0HBQ.L,Technology,Stock
+0HC3.L,Other,Stock
+0HC7.L,Basic Materials,Stock
+0HCB.L,Basic Materials,Stock
+0HCK.L,Other,Stock
+0HCR.L,Other,Stock
+0HCT.L,Other,Stock
+0HCZ.L,Other,Stock
+0HD0.L,Other,Stock
+0HD2.L,Other,Stock
+0HDD.L,Other,Stock
+0HE2.L,Other,Stock
+0HE6.L,Industrials,Stock
+0HEC.L,Other,Stock
+0HEJ.L,Other,Stock
+0HEM.L,Other,Stock
+0HEU.L,Other,Stock
+0HEW.L,Other,Stock
+0HF3.L,Other,Stock
+0HF7.L,Other,Stock
+0HF9.L,Other,Stock
+0HFB.L,Other,Stock
+0HFN.L,Other,Stock
+0HG8.L,Other,Stock
+0HGC.L,Other,Stock
+0HGM.L,Other,Stock
+0HGV.L,Other,Stock
+0HHB.L,Other,Stock
+0HHR.L,Other,Stock
+0HHU.L,Other,Stock
+0HIN.L,Other,Stock
+0HJF.L,Other,Stock
+0HJI.L,Other,Stock
+0HJL.L,Other,Stock
+0HJO.L,Real Estate,Stock
+0HJR.L,Other,Stock
+0HK4.L,Other,Stock
+0HKE.L,Other,Stock
+0HKF.L,Other,Stock
+0HL5.L,Other,Stock
+0HLQ.L,Other,Stock
+0HMG.L,Other,Stock
+0HMZ.L,Other,Stock
+0HN1.L,Other,Stock
+0HN5.L,Other,Stock
+0HNC.L,Other,Stock
+0HOH.L,Other,Stock
+0HOT.L,Other,Stock
+0HOU.L,Other,Stock
+0HOX.L,Other,Stock
+0HOY.L,Other,Stock
+0HP1.L,Other,Stock
+0HQ3.L,Other,Stock
+0HQN.L,Other,Stock
+0HQU.L,Basic Materials,Stock
+0HQW.L,Industrials,Stock
+0HR2.L,Other,Stock
+0HR4.L,Other,Stock
+0HRJ.L,Industrials,Stock
+0HRR.L,Other,Stock
+0HRS.L,Other,Stock
+0HRZ.L,Energy,Stock
+0HS2.L,Other,Stock
+0HST.L,Other,Stock
+0HSU.L,Other,Stock
+0HT4.L,Other,Stock
+0HTC.L,Other,Stock
+0HTG.L,Other,Stock
+0HTQ.L,Other,Stock
+0HUR.L,Other,Stock
+0HVD.L,Other,Stock
+0HVF.L,Other,Stock
+0HVP.L,Other,Stock
+0HW4.L,Other,Stock
+0HWG.L,Other,Stock
+0HWH.L,Other,Stock
+0HXW.L,Consumer Cyclical,Stock
+0HYA.L,Other,Stock
+0HYE.L,Other,Stock
+0HYI.L,Other,Stock
+0HYJ.L,Other,Stock
+0HYP.L,Other,Stock
+0I0H.L,Other,Stock
+0I0J.L,Other,Stock
+0I14.L,Other,Stock
+0I1P.L,Financial Services,Stock
+0I1W.L,Other,Stock
+0I2P.L,Other,Stock
+0I35.L,Other,Stock
+0I3I.L,Other,Stock
+0I3Q.L,Other,Stock
+0I47.L,Other,Stock
+0I4Q.L,Other,Stock
+0I4T.L,Other,Stock
+0I4W.L,Other,Stock
+0I4X.L,Other,Stock
+0I50.L,Other,Stock
+0I58.L,Industrials,Stock
+0I6K.L,Consumer Cyclical,Stock
+0I6Q.L,Other,Stock
+0I6U.L,Other,Stock
+0I74.L,Other,Stock
+0I77.L,Other,Stock
+0I8F.L,Other,Stock
+0I8W.L,Energy,Stock
+0I9F.L,Real Estate,Stock
+0IBC.L,Other,Stock
+0IC7.L,Consumer Cyclical,Stock
+0IC8.L,Consumer Cyclical,Stock
+0IC9.L,Other,Stock
+0ICP.L,Other,Stock
+0ID1.L,Other,Stock
+0IDA.L,Other,Stock
+0IDR.L,Energy,Stock
+0IDU.L,Other,Stock
+0IF3.L,Other,Stock
+0IFA.L,Other,Stock
+0IFJ.L,Other,Stock
+0IFK.L,Other,Stock
+0IFX.L,Communication Services,Stock
+0IGA.L,Other,Stock
+0IH3.L,Other,Stock
+0IHP.L,Other,Stock
+0II3.L,Other,Stock
+0II4.L,Other,Stock
+0IIB.L,Real Estate,Stock
+0IIM.L,Other,Stock
+0IIR.L,Real Estate,Stock
+0IIW.L,Other,Stock
+0IJ2.L,Other,Stock
+0IJN.L,Other,Stock
+0IJR.L,Other,Stock
+0IJV.L,Other,Stock
+0IJW.L,Other,Stock
+0IK3.L,Other,Stock
+0IKW.L,Other,Stock
+0IL1.L,Other,Stock
+0IL6.L,Technology,Stock
+0IL8.L,Other,Stock
+0ILW.L,Other,Stock
+0IM1.L,Financial Services,Stock
+0IP9.L,Other,Stock
+0IPB.L,Other,Stock
+0IPD.L,Other,Stock
+0IPN.L,Other,Stock
+0IQC.L,Other,Stock
+0IQE.L,Other,Stock
+0IQK.L,Consumer Cyclical,Stock
+0IR9.L,Technology,Stock
+0IRE.L,Other,Stock
+0ITL.L,Other,Stock
+0ITS.L,Consumer Cyclical,Stock
+0ITV.L,Other,Stock
+0IUC.L,Other,Stock
+0IUX.L,Other,Stock
+0IV3.L,Other,Stock
+0IW3.L,Other,Stock
+0IW7.L,Other,Stock
+0IZI.L,Other,Stock
+0J0P.L,Other,Stock
+0J1G.L,Other,Stock
+0J2E.L,Technology,Stock
+0J2O.L,Other,Stock
+0J2X.L,Other,Stock
+0J2Z.L,Other,Stock
+0J38.L,Other,Stock
+0J3H.L,Other,Stock
+0J3K.L,Other,Stock
+0J3N.L,Other,Stock
+0J46.L,Other,Stock
+0J4G.L,Energy,Stock
+0J4L.L,Other,Stock
+0J4M.L,Other,Stock
+0J4X.L,Other,Stock
+0J50.L,Other,Stock
+0J51.L,Other,Stock
+0J5H.L,Other,Stock
+0J5Q.L,Other,Stock
+0J5Z.L,Other,Stock
+0J66.L,Other,Stock
+0J6Z.L,Other,Stock
+0J71.L,Other,Stock
+0J72.L,Other,Stock
+0J76.L,Other,Stock
+0J86.L,Other,Stock
+0J8P.L,Other,Stock
+0J8Z.L,Other,Stock
+0J9P.L,Other,Stock
+0JAV.L,Other,Stock
+0JBU.L,Other,Stock
+0JC3.L,Other,Stock
+0JCB.L,Other,Stock
+0JCK.L,Other,Stock
+0JCT.L,Other,Stock
+0JDB.L,Other,Stock
+0JDI.L,Other,Stock
+0JDK.L,Other,Stock
+0JDM.L,Other,Stock
+0JDO.L,Other,Stock
+0JPB.L,Other,Stock
+0JPH.L,Technology,Stock
+0JPO.L,Other,Stock
+0JQQ.L,Other,Stock
+0JQR.L,Financial Services,Stock
+0JQZ.L,Other,Stock
+0JR1.L,Other,Stock
+0JR2.L,Other,Stock
+0JRL.L,Other,Stock
+0JS0.L,Other,Stock
+0JS2.L,Other,Stock
+0JSC.L,Other,Stock
+0JSI.L,Other,Stock
+0JSY.L,Other,Stock
+0JSZ.L,Other,Stock
+0JT5.L,Other,Stock
+0JTM.L,Other,Stock
+0JTQ.L,Other,Stock
+0JU0.L,Consumer Cyclical,Stock
+0JUJ.L,Other,Stock
+0JV3.L,Other,Stock
+0JVD.L,Other,Stock
+0JVQ.L,Other,Stock
+0JVT.L,Consumer Cyclical,Stock
+0JVV.L,Other,Stock
+0JW2.L,Other,Stock
+0JWC.L,Other,Stock
+0JX5.L,Other,Stock
+0JXD.L,Other,Stock
+0JY9.L,Energy,Stock
+0JYA.L,Other,Stock
+0JYW.L,Other,Stock
+0JZ0.L,Other,Stock
+0JZ1.L,Other,Stock
+0JZ2.L,Other,Stock
+0JZS.L,Other,Stock
+0JZU.L,Other,Stock
+0JZZ.L,Other,Stock
+0K05.L,Other,Stock
+0K0E.L,Other,Stock
+0K0X.L,Other,Stock
+0K10.L,Other,Stock
+0K16.L,Other,Stock
+0K19.L,Other,Stock
+0K1E.L,Other,Stock
+0K2F.L,Other,Stock
+0K2K.L,Other,Stock
+0K34.L,Other,Stock
+0K36.L,Other,Stock
+0K3B.L,Basic Materials,Stock
+0K3H.L,Other,Stock
+0K3S.L,Other,Stock
+0K3W.L,Other,Stock
+0K4C.L,Other,Stock
+0K4T.L,Other,Stock
+0K58.L,Other,Stock
+0K6F.L,Technology,Stock
+0K6R.L,Other,Stock
+0K76.L,Other,Stock
+0K79.L,Other,Stock
+0K7J.L,Other,Stock
+0K7U.L,Other,Stock
+0K80.L,Other,Stock
+0K87.L,Other,Stock
+0K8J.L,Other,Stock
+0K8M.L,Industrials,Stock
+0K91.L,Other,Stock
+0K92.L,Other,Stock
+0K9L.L,Other,Stock
+0K9O.L,Other,Stock
+0KAB.L,Other,Stock
+0KAK.L,Energy,Stock
+0KB7.L,Other,Stock
+0KBK.L,Other,Stock
+0KBL.L,Other,Stock
+0KC4.L,Other,Stock
+0KCI.L,Energy,Stock
+0KDH.L,Other,Stock
+0KDI.L,Other,Stock
+0KDU.L,Other,Stock
+0KE0.L,Energy,Stock
+0KEF.L,Other,Stock
+0KEI.L,Other,Stock
+0KEJ.L,Other,Stock
+0KEQ.L,Other,Stock
+0KET.L,Industrials,Stock
+0KEZ.L,Other,Stock
+0KF5.L,Technology,Stock
+0KFU.L,Other,Stock
+0KFZ.L,Other,Stock
+0KGE.L,Other,Stock
+0KGH.L,Other,Stock
+0KGS.L,Other,Stock
+0KHE.L,Other,Stock
+0KHZ.L,Other,Stock
+0KIT.L,Other,Stock
+0KIX.L,Energy,Stock
+0KJD.L,Other,Stock
+0KJQ.L,Other,Stock
+0KKZ.L,Other,Stock
+0KO5.L,Other,Stock
+0KOC.L,Financial Services,Stock
+0KOD.L,Other,Stock
+0KRX.L,Other,Stock
+0KS2.L,Other,Stock
+0KS3.L,Other,Stock
+0KS6.L,Consumer Cyclical,Stock
+0KSA.L,Other,Stock
+0KSJ.L,Other,Stock
+0KSX.L,Other,Stock
+0KTF.L,Other,Stock
+0KTS.L,Other,Stock
+0KTW.L,Energy,Stock
+0KU1.L,Other,Stock
+0KUE.L,Other,Stock
+0KUT.L,Other,Stock
+0KV3.L,Financial Services,Stock
+0KW1.L,Other,Stock
+0KW4.L,Healthcare,Stock
+0KX9.L,Other,Stock
+0KXA.L,Other,Stock
+0KXM.L,Other,Stock
+0KXS.L,Other,Stock
+0KYZ.L,Other,Stock
+0KZA.L,Energy,Stock
+0L35.L,Healthcare,Stock
+0L3C.L,Other,Stock
+0L3H.L,Other,Stock
+0L3I.L,Financial Services,Stock
+0L45.L,Other,Stock
+0L4F.L,Other,Stock
+0L5N.L,Other,Stock
+0L5V.L,Other,Stock
+0L6P.L,Other,Stock
+0L6Z.L,Other,Stock
+0L73.L,Other,Stock
+0L77.L,Other,Stock
+0L7F.L,Other,Stock
+0L7G.L,Other,Stock
+0L7S.L,Other,Stock
+0L8A.L,Other,Stock
+0L8B.L,Other,Stock
+0L8F.L,Industrials,Stock
+0L8U.L,Industrials,Stock
+0L95.L,Technology,Stock
+0L9E.L,Other,Stock
+0L9F.L,Other,Stock
+0L9G.L,Other,Stock
+0L9X.L,Other,Stock
+0LBP.L,Other,Stock
+0LC3.L,Other,Stock
+0LCE.L,Other,Stock
+0LCX.L,Other,Stock
+0LD4.L,Other,Stock
+0LD5.L,Other,Stock
+0LD8.L,Consumer Defensive,Stock
+0LE3.L,Other,Stock
+0LEC.L,Other,Stock
+0LEE.L,Other,Stock
+0LEF.L,Other,Stock
+0LF0.L,Other,Stock
+0LF5.L,Other,Stock
+0LF8.L,Other,Stock
+0LFS.L,Other,Stock
+0LH0.L,Other,Stock
+0LHL.L,Other,Stock
+0LHO.L,Other,Stock
+0LHR.L,Other,Stock
+0LHS.L,Other,Stock
+0LHY.L,Financial Services,Stock
+0LIB.L,Other,Stock
+0LIU.L,Industrials,Stock
+0LIY.L,Other,Stock
+0LJ9.L,Basic Materials,Stock
+0LJE.L,Other,Stock
+0LJL.L,Other,Stock
+0LJN.L,Other,Stock
+0LK3.L,Other,Stock
+0LK6.L,Energy,Stock
+0LO3.L,Other,Stock
+0LO4.L,Other,Stock
+0LOV.L,Other,Stock
+0LOZ.L,Other,Stock
+0LP3.L,Other,Stock
+0LP5.L,Other,Stock
+0LPE.L,Other,Stock
+0LQQ.L,Other,Stock
+0LRK.L,Other,Stock
+0LS8.L,Other,Stock
+0LSL.L,Other,Stock
+0LSZ.L,Other,Stock
+0LTG.L,Other,Stock
+0LTI.L,Other,Stock
+0LUS.L,Other,Stock
+0LVK.L,Other,Stock
+0LW9.L,Other,Stock
+0LWG.L,Other,Stock
+0LWH.L,Other,Stock
+0LXB.L,Other,Stock
+0LXC.L,Other,Stock
+0M18.L,Other,Stock
+0M1O.L,Other,Stock
+0M1R.L,Other,Stock
+0M29.L,Other,Stock
+0M2Q.L,Other,Stock
+0M30.L,Other,Stock
+0M3L.L,Financial Services,Stock
+0MDS.L,Other,Stock
+0N9S.IL,Other,Stock
+0NHS.L,Other,Stock
+0P59.L,Other,Stock
+0Q16.L,Financial Services,Stock
+0Q1F.L,Financial Services,Stock
+0Q3.DE,Other,Stock
+0Q3.F,Other,Stock
+0QAH.L,Other,Stock
+0QCV.L,Other,Stock
+0QF.F,Other,Stock
+0QK8.L,Other,Stock
+0QLL.L,Other,Stock
+0QOW.L,Energy,Stock
+0QR3.L,Other,Stock
+0QY4.L,Other,Stock
+0QYD.L,Other,Stock
+0QYE.L,Other,Stock
+0QYK.L,Consumer Cyclical,Stock
+0QYL.L,Other,Stock
+0QYU.L,Financial Services,Stock
+0QYY.L,Other,Stock
+0QZ4.L,Other,Stock
+0QZ5.L,Technology,Stock
+0QZA.L,Energy,Stock
+0QZF.L,Technology,Stock
+0QZS.L,Other,Stock
+0QZU.L,Other,Stock
+0QZX.L,Other,Stock
+0QZZ.L,Other,Stock
+0R01.L,Other,Stock
+0R03.L,Other,Stock
+0R06.L,Technology,Stock
+0R07.L,Other,Stock
+0R08.L,Other,Stock
+0R09.L,Other,Stock
+0R0G.L,Other,Stock
+0R0H.L,Other,Stock
+0R0U.L,Other,Stock
+0R0V.L,Other,Stock
+0R13.L,Other,Stock
+0R19.L,Other,Stock
+0R1A.L,Other,Stock
+0R1B.L,Other,Stock
+0R1D.L,Other,Stock
+0R1F.L,Other,Stock
+0R1J.L,Other,Stock
+0R1R.L,Other,Stock
+0R1T.L,Consumer Cyclical,Stock
+0R1X.L,Other,Stock
+0R23.L,Other,Stock
+0R28.L,Basic Materials,Stock
+0R29.L,Other,Stock
+0R2B.L,Other,Stock
+0R2C.L,Other,Stock
+0R2E.L,Industrials,Stock
+0R2H.L,Other,Stock
+0R2I.L,Consumer Cyclical,Stock
+0R2J.L,Other,Stock
+0R2L.L,Other,Stock
+0R2M.L,Other,Stock
+0R2O.L,Basic Materials,Stock
+0R2P.L,Industrials,Stock
+0R2S.L,Other,Stock
+0R2X.L,Other,Stock
+0R2Y.L,Other,Stock
+0R2Z.L,Other,Stock
+0R30.L,Other,Stock
+0R32.L,Consumer Cyclical,Stock
+0R33.L,Other,Stock
+0R3C.L,Financial Services,Stock
+0R3E.L,Other,Stock
+0R3T.L,Other,Stock
+0REK.L,Other,Stock
+0RR8.L,Other,Stock
+0S23.L,Other,Stock
+0S6.DE,Other,Stock
+0SGO.L,Other,Stock
+0SZI.L,Other,Stock
+0T6G.L,Other,Stock
+0TIQ.L,Other,Stock
+0TMV.L,Other,Stock
+0TZZ.L,Other,Stock
+0U3Q.L,Other,Stock
+0U6C.L,Other,Stock
+0U8N.L,Other,Stock
+0UAN.L,Other,Stock
+0UC3.L,Other,Stock
+0UKH.L,Other,Stock
+0UNL.L,Other,Stock
+0V50.L,Other,Stock
+0V9N.L,Other,Stock
+0VBE.L,Other,Stock
+0VFA.L,Other,Stock
+0VGE.L,Other,Stock
+0VGM.L,Other,Stock
+0VHA.L,Other,Stock
+0VL8.L,Other,Stock
+0VOU.L,Other,Stock
+0VQA.L,Other,Stock
+0VQD.L,Other,Stock
+0W2Y.L,Other,Stock
+0XNH.L,Other,Stock
+0XVU.L,Other,Stock
+0XWG.L,Other,Stock
+0Y0Y.L,Other,Stock
+0Y3K.L,Other,Stock
+0Y4Q.L,Other,Stock
+0Y5C.L,Other,Stock
+0Y5X.L,Other,Stock
+0Y6X.L,Other,Stock
+0Y7S.L,Other,Stock
+0Y9S.L,Other,Stock
+0YB1.L,Other,Stock
+0YCP.L,Other,Stock
+0YXG.L,Other,Stock
+0YY7.L,Other,Stock
+0Z0F.L,Other,Stock
+0Z1W.L,Other,Stock
+0Z62.L,Other,Stock
+0ZC0.L,Other,Stock
+0ZNF.L,Other,Stock
+12DA.DE,Other,Stock
+185.DE,Basic Materials,Stock
+1NBA.DE,Other,Stock
+1QZ.DE,Other,Stock
+1SI.DE,Communication Services,Stock
+1WR.DE,Other,Stock
+1YD.DE,Other,Stock
+217A.F,Other,Stock
+22UA.F,Other,Stock
+2330.TW,Other,Stock
+2423.HK,Other,Stock
+2FB.F,Other,Stock
+2FE.DE,Other,Stock
+2H2.F,Other,Stock
+2HP.DE,Other,Stock
+2KD.DE,Other,Stock
+2M6.DE,Other,Stock
+2NZ.F,Other,Stock
+2OY.DE,Other,Stock
+2PP.DE,Other,Stock
+2PP.F,Other,Stock
+2QO.DE,Other,Stock
+2QO.F,Other,Stock
+2RR.F,Other,Stock
+2X0.DE,Other,Stock
+307.F,Other,Stock
+3711.TW,Other,Stock
+3E2.BE,Other,Stock
+3E2.DE,Other,Stock
+3E2.F,Other,Stock
+3L7A.F,Other,Stock
+3LN.DE,Other,Stock
+3V64.DE,Other,Stock
+4333.HK,Other,Stock
+4335.HK,Technology,Stock
+4336.HK,Other,Stock
+4338.HK,Other,Stock
+4502.T,Other,Stock
+48Z.DE,Other,Stock
+4AB.DE,Other,Stock
+4AB.DU,Other,Stock
+4I1.DE,Other,Stock
+4OQ1.F,Other,Stock
+4PN.DE,Other,Stock
+5EA.DE,Other,Stock
+5G5.DE,Other,Stock
+5UR.DE,Other,Stock
+5ZM.F,Other,Stock
+639.DE,Other,Stock
+6758.T,Other,Stock
+68V.DE,Other,Stock
+6CL.F,Other,Stock
+6D81.DE,Other,Stock
+6MK.DE,Other,Stock
+7HP.DE,Technology,Stock
+8GM.DE,Other,Stock
+8TI.DE,Other,Stock
+9868.HK,Other,Stock
+9888.HK,Other,Stock
+9961.HK,Other,Stock
+9999.HK,Other,Stock
+A,Healthcare,Stock
+A1G.DE,Industrials,Stock
+A4S.DE,Other,Stock
+AA,Basic Materials,Stock
+AACG,Consumer Cyclical,Stock
+AADI,Other,Stock
+AAL,Industrials,Stock
+AAN,Consumer Cyclical,Stock
+AAOI,Communication Services,Stock
+AAON,Industrials,Stock
+AAP,Consumer Cyclical,Stock
+AAPL,Technology,Stock
+AAPL.MX,Technology,Stock
+AB,Financial Services,Stock
+ABBV,Healthcare,Stock
+ABCB,Financial Services,Stock
+ABCL,Healthcare,Stock
+ABCZF,Other,Stock
+ABEA.DE,Other,Stock
+ABEA.F,Other,Stock
+ABEC.DE,Other,Stock
+ABEV,Consumer Defensive,Stock
+ABG,Consumer Cyclical,Stock
+ABI.BR,Other,Stock
+ABL,Other,Stock
+ABL.DE,Other,Stock
+ABNB,Consumer Cyclical,Stock
+ABP,Technology,Stock
+ABR,Real Estate,Stock
+ABR0.DE,Basic Materials,Stock
+ABSI,Technology,Stock
+ABT,Healthcare,Stock
+ABT.SW,Other,Stock
+ABUS,Technology,Stock
+ABX.TO,Other,Stock
+ACA,Industrials,Stock
+ACAD,Healthcare,Stock
+ACCD,Healthcare,Stock
+ACCO,Industrials,Stock
+ACDC,Energy,Stock
+ACEL,Consumer Cyclical,Stock
+ACET,Technology,Stock
+ACGL,Financial Services,Stock
+ACGLN,Financial Services,Stock
+ACGLO,Financial Services,Stock
+ACHC,Healthcare,Stock
+ACHL,Technology,Stock
+ACHR,Industrials,Stock
+ACI,Consumer Cyclical,Stock
+ACIC,Financial Services,Stock
+ACIW,Technology,Stock
+ACLS,Technology,Stock
+ACLX,Technology,Stock
+ACM,Industrials,Stock
+ACMR,Technology,Stock
+ACN,Technology,Stock
+ACNB,Financial Services,Stock
+ACRE,Real Estate,Stock
+ACRS,Healthcare,Stock
+ACRV,Technology,Stock
+ACRX,Other,Stock
+ACT,Financial Services,Stock
+ACTU,Technology,Stock
+ACVA,Industrials,Stock
+ACXP,Technology,Stock
+AD,Communication Services,Stock
+ADA,Other,Crypto
+ADAG,Technology,Stock
+ADAP,Technology,Stock
+ADAPY,Technology,Stock
+ADB.DE,Other,Stock
+ADBE,Technology,Stock
+ADC,Real Estate,Stock
+ADCT,Technology,Stock
+ADDYY,Consumer Cyclical,Stock
+ADEA,Technology,Stock
+ADI,Technology,Stock
+ADM,Consumer Defensive,Stock
+ADMA,Technology,Stock
+ADM.DE,Other,Stock
+ADNT,Consumer Cyclical,Stock
+ADP,Technology,Stock
+ADP.DE,Other,Stock
+ADPT,Healthcare,Stock
+ADS.DE,Other,Stock
+ADS.F,Other,Stock
+ADSK,Technology,Stock
+ADTH,Communication Services,Stock
+ADTN,Communication Services,Stock
+ADUR,Technology,Stock
+ADUS,Healthcare,Stock
+ADV,Communication Services,Stock
+ADX,Other,Stock
+ADXS,Technology,Stock
+AEC1.DE,Financial Services,Stock
+AEE,Utilities,Stock
+AEHR,Technology,Stock
+AEIS,Technology,Stock
+AEM,Other,Stock
+AEO,Consumer Cyclical,Stock
+AEON,Other,Stock
+AEP,Utilities,Stock
+AER,Industrials,Stock
+AERO,Industrials,Stock
+AES,Utilities,Stock
+AESC,Other,Stock
+AESI,Energy,Stock
+AETUF,Energy,Stock
+AEVA,Utilities,Stock
+AEYE,Technology,Stock
+AFCG,Financial Services,Stock
+AFG,Financial Services,Stock
+AFL,Financial Services,Stock
+AFMD,Technology,Stock
+AFRM,Technology,Stock
+AFYA,Consumer Cyclical,Stock
+AG,Basic Materials,Stock
+AGCO,Industrials,Stock
+AGEN,Technology,Stock
+AGI,Basic Materials,Stock
+AGIO,Technology,Stock
+AGJ.F,Other,Stock
+AGL,Healthcare,Stock
+AGM,Financial Services,Stock
+AGNC,Real Estate,Stock
+AGNCL,Real Estate,Stock
+AGNCM,Real Estate,Stock
+AGNCN,Real Estate,Stock
+AGNCO,Real Estate,Stock
+AGNCP,Real Estate,Stock
+AGRO,Consumer Defensive,Stock
+AGRX,Healthcare,Stock
+AGS,Consumer Cyclical,Stock
+AGTI,Other,Stock
+AGYS,Technology,Stock
+AHCO,Healthcare,Stock
+AHH,Other,Stock
+AHLA.DE,Other,Stock
+AHLA.F,Other,Stock
+AHR,Real Estate,Stock
+AI,Technology,Stock
+AIG,Financial Services,Stock
+AII,Financial Services,Stock
+AIIR,Other,Stock
+AILE,Other,Stock
+AIM,Technology,Stock
+AIN,Industrials,Stock
+AIO,Other,Stock
+AIOT,Utilities,Stock
+AIP,Technology,Stock
+AIR,Industrials,Stock
+AIRC,Real Estate,Stock
+AIRG,Utilities,Stock
+AIRJ,Industrials,Stock
+AIV,Real Estate,Stock
+AIZ,Financial Services,Stock
+AJG,Financial Services,Stock
+AK3.DE,Technology,Stock
+AK3.F,Other,Stock
+AKAM,Technology,Stock
+AKBA,Technology,Stock
+AKO.B,Consumer Defensive,Stock
+AKR,Real Estate,Stock
+AKRO,Technology,Stock
+AKTS,Technology,Stock
+AKTX,Technology,Stock
+AKYA,Healthcare,Stock
+AL,Industrials,Stock
+ALAB,Technology,Stock
+ALB,Basic Materials,Stock
+ALC,Healthcare,Stock
+ALC.SW,Other,Stock
+ALD.DE,Other,Stock
+ALDX,Technology,Stock
+ALE,Utilities,Stock
+ALEC,Technology,Stock
+ALEX,Real Estate,Stock
+ALG,Industrials,Stock
+ALGM,Technology,Stock
+ALGN,Healthcare,Stock
+ALGS,Technology,Stock
+ALGT,Industrials,Stock
+ALHC,Healthcare,Stock
+ALIT,Industrials,Stock
+ALK,Industrials,Stock
+ALKS,Technology,Stock
+ALKT,Technology,Stock
+ALL,Financial Services,Stock
+ALLE,Industrials,Stock
+ALLG,Other,Stock
+ALLK,Technology,Stock
+ALLO,Technology,Stock
+ALLR,Technology,Stock
+ALLT,Technology,Stock
+ALLT.TA,Other,Stock
+ALLY,Financial Services,Stock
+ALMU,Technology,Stock
+ALNT,Utilities,Stock
+ALNY,Healthcare,Stock
+ALRN,Other,Stock
+ALRS,Financial Services,Stock
+ALS.DE,Other,Stock
+ALSN,Industrials,Stock
+ALT,Technology,Stock
+ALTG,Industrials,Stock
+ALTM,Basic Materials,Stock
+ALTR,Technology,Stock
+ALV,Consumer Cyclical,Stock
+ALVO,Technology,Stock
+ALVR,Other,Stock
+ALX,Real Estate,Stock
+ALXO,Technology,Stock
+ALYA,Other,Stock
+ALZN,Technology,Stock
+AM,Energy,Stock
+AMAL,Financial Services,Stock
+AMAT,Technology,Stock
+AMBA,Technology,Stock
+AMBP,Basic Materials,Stock
+AMC,Communication Services,Stock
+AMCR,Basic Materials,Stock
+AMCX,Communication Services,Stock
+AMD,Technology,Stock
+AMD.DE,Technology,Stock
+AMD.NE,Other,Stock
+AMD.SW,Technology,Stock
+AME,Industrials,Stock
+AMED,Healthcare,Stock
+AMG,Financial Services,Stock
+AMG.DE,Other,Stock
+AMGN,Healthcare,Stock
+AMH,Real Estate,Stock
+AMK,Financial Services,Stock
+AMKR,Technology,Stock
+AMLX,Healthcare,Stock
+AMN,Healthcare,Stock
+AMOT,Other,Stock
+AMP,Financial Services,Stock
+AMPH,Healthcare,Stock
+AMPL,Technology,Stock
+AMPS,Utilities,Stock
+AMR,Basic Materials,Stock
+AMRC,Industrials,Stock
+AMRK,Other,Stock
+AMRN,Technology,Stock
+AMRX,Healthcare,Stock
+AMSYF,Basic Materials,Stock
+AMT,Real Estate,Stock
+AMTB,Financial Services,Stock
+AMTI,Other,Stock
+AMTM,Industrials,Stock
+AMTX,Energy,Stock
+AMWD,Industrials,Stock
+AMX,Communication Services,Stock
+AMX.BA,Other,Stock
+AMXB.MX,Other,Stock
+AMZ.DE,Other,Stock
+AMZN,Consumer Cyclical,Stock
+AN,Consumer Cyclical,Stock
+ANAB,Technology,Stock
+ANEB,Healthcare,Stock
+ANET,Technology,Stock
+ANF,Consumer Cyclical,Stock
+ANGI,Communication Services,Stock
+ANG.JO,Other,Stock
+ANGO,Healthcare,Stock
+ANIK,Technology,Stock
+ANIP,Healthcare,Stock
+ANIX,Technology,Stock
+ANL.DE,Other,Stock
+ANNX,Technology,Stock
+ANSS,Technology,Stock
+ANTX,Healthcare,Stock
+ANVS,Technology,Stock
+AON,Financial Services,Stock
+AORT,Healthcare,Stock
+AOS,Industrials,Stock
+AOSL,Technology,Stock
+AP2.DE,Other,Stock
+APA,Energy,Stock
+APAM,Financial Services,Stock
+APC.DE,Technology,Stock
+APC.F,Technology,Stock
+APD,Basic Materials,Stock
+APEI,Consumer Cyclical,Stock
+APG,Industrials,Stock
+APGE,Technology,Stock
+APH,Utilities,Stock
+API,Technology,Stock
+APLD,Technology,Stock
+APLE,Real Estate,Stock
+APLM,Technology,Stock
+APLS,Healthcare,Stock
+APLT,Technology,Stock
+APO,Financial Services,Stock
+APOG,Industrials,Stock
+APP,Technology,Stock
+APPF,Technology,Stock
+APPN,Technology,Stock
+APTO,Technology,Stock
+APTV,Consumer Cyclical,Stock
+APYX,Healthcare,Stock
+AQB,Technology,Stock
+AQN,Utilities,Stock
+AQN.TO,Other,Stock
+AQST,Healthcare,Stock
+AR,Energy,Stock
+ARBK,Technology,Stock
+ARCB,Industrials,Stock
+ARCC,Financial Services,Stock
+ARCH,Basic Materials,Stock
+ARCT,Technology,Stock
+ARDX,Technology,Stock
+ARE,Real Estate,Stock
+AREC,Energy,Stock
+ARES,Financial Services,Stock
+ARGO,Financial Services,Stock
+ARGX,Healthcare,Stock
+ARGX.BR,Other,Stock
+ARHS,Consumer Cyclical,Stock
+ARI,Real Estate,Stock
+ARIS,Basic Materials,Stock
+ARKX,Other,ETF
+ARLO,Utilities,Stock
+ARM,Technology,Stock
+ARMK,Consumer Cyclical,Stock
+ARNC,Other,Stock
+AROC,Energy,Stock
+ARQ,Basic Materials,Stock
+ARQQ,Technology,Stock
+ARQT,Technology,Stock
+ARRD.DE,Other,Stock
+ARRY,Utilities,Stock
+ARTL,Healthcare,Stock
+ARVN,Healthcare,Stock
+ARW,Utilities,Stock
+ARWR,Healthcare,Stock
+AS,Consumer Cyclical,Stock
+ASAI,Consumer Cyclical,Stock
+ASAN,Technology,Stock
+ASB,Financial Services,Stock
+ASC,Energy,Stock
+ASGN,Technology,Stock
+ASH,Basic Materials,Stock
+ASIC,Financial Services,Stock
+ASLN,Technology,Stock
+ASM,Basic Materials,Stock
+ASML,Technology,Stock
+ASND,Technology,Stock
+ASO,Consumer Cyclical,Stock
+ASPI,Basic Materials,Stock
+ASPN,Basic Materials,Stock
+ASR,Industrials,Stock
+ASRT,Healthcare,Stock
+ASTH,Healthcare,Stock
+ASTS,Communication Services,Stock
+ASUR,Industrials,Stock
+ASURB.MX,Other,Stock
+ATAI,Healthcare,Stock
+ATEC,Healthcare,Stock
+ATEN,Technology,Stock
+ATGE,Other,Stock
+ATHM,Communication Services,Stock
+ATI,Basic Materials,Stock
+ATKR,Utilities,Stock
+ATLC,Financial Services,Stock
+ATLX,Basic Materials,Stock
+ATMU,Industrials,Stock
+ATO,Utilities,Stock
+ATOM,Technology,Crypto
+ATOS,Technology,Stock
+ATR,Basic Materials,Stock
+ATRA,Technology,Stock
+ATRC,Healthcare,Stock
+ATRO,Industrials,Stock
+ATS,Industrials,Stock
+ATUS,Other,Stock
+ATVI,Technology,Stock
+ATXS,Technology,Stock
+ATYR,Technology,Stock
+AU,Basic Materials,Stock
+AUDC,Communication Services,Stock
+AUD.DE,Other,Stock
+AUGX,Healthcare,Stock
+AUPH,Technology,Stock
+AUR,Technology,Stock
+AUST,Basic Materials,Stock
+AUTL,Technology,Stock
+AVA,Utilities,Stock
+AVAH,Healthcare,Stock
+AVAL,Financial Services,Stock
+AVAV,Industrials,Stock
+AVB,Real Estate,Stock
+AVBP,Technology,Stock
+AVDL,Healthcare,Stock
+AVDX,Financial Services,Stock
+AVGO,Technology,Stock
+AVNT,Basic Materials,Stock
+AVNW,Communication Services,Stock
+AVPT,Technology,Stock
+AVTR,Healthcare,Stock
+AVTX,Technology,Stock
+AVY,Industrials,Stock
+AWI,Industrials,Stock
+AWK,Utilities,Stock
+AWM.DE,Other,Stock
+AX,Financial Services,Stock
+AXGN,Healthcare,Stock
+AXJ.DE,Other,Stock
+AXL,Other,Stock
+AXNX,Healthcare,Stock
+AXON,Industrials,Stock
+AXP,Financial Services,Stock
+AXP.BA,Other,Stock
+AXS,Financial Services,Stock
+AXSM,Healthcare,Stock
+AXTA,Basic Materials,Stock
+AXTI,Technology,Stock
+AY,Utilities,Stock
+AYI,Utilities,Stock
+AYX,Other,Stock
+AZEK,Industrials,Stock
+AZN,Other,Stock
+AZN.ST,Other,Stock
+AZO,Consumer Cyclical,Stock
+AZPN,Technology,Stock
+AZTA,Healthcare,Stock
+AZUL,Industrials,Stock
+AZZ,Industrials,Stock
+B,Basic Materials,Stock
+B1C.F,Other,Stock
+BA,Industrials,Stock
+BABA,Consumer Cyclical,Stock
+BAC,Financial Services,Stock
+BAC.DE,Communication Services,Stock
+BAC.SW,Financial Services,Stock
+BAER,Industrials,Stock
+BAH,Industrials,Stock
+BAK,Basic Materials,Stock
+BALL,Basic Materials,Stock
+BALY,Consumer Cyclical,Stock
+BAM,Financial Services,Stock
+BANC,Financial Services,Stock
+BAND,Communication Services,Stock
+BANF,Financial Services,Stock
+BAP,Financial Services,Stock
+BARC.L,Other,Stock
+BARK,Consumer Cyclical,Stock
+BASE,Technology,Stock
+BATRK,Communication Services,Stock
+BAX,Healthcare,Stock
+BBAI,Technology,Stock
+BBAR,Financial Services,Stock
+BBBY,Consumer Cyclical,Stock
+BBCP,Industrials,Stock
+BBD,Financial Services,Stock
+BBIO,Technology,Stock
+BBN1.F,Other,Stock
+BBNX,Healthcare,Stock
+BBSI,Industrials,Stock
+BBW,Consumer Cyclical,Stock
+BBWI,Consumer Cyclical,Stock
+BBY,Consumer Cyclical,Stock
+BC,Consumer Cyclical,Stock
+BCAB,Technology,Stock
+BCAX,Technology,Stock
+BCC,Industrials,Stock
+BCDA,Technology,Stock
+BCE,Communication Services,Stock
+BCEL,Other,Stock
+BCE.TO,Other,Stock
+BCH,Financial Services,Stock
+BCLI,Technology,Stock
+BCO.DE,Industrials,Stock
+BCOV,Technology,Stock
+BCPC,Basic Materials,Stock
+BCRX,Technology,Stock
+BCSF,Financial Services,Stock
+BCTX,Technology,Stock
+BCYC,Technology,Stock
+BCY.DE,Other,Stock
+BDC,Utilities,Stock
+BDN,Real Estate,Stock
+BDSX,Healthcare,Stock
+BDTX,Technology,Stock
+BDX,Healthcare,Stock
+BE,Industrials,Stock
+BEAM,Technology,Stock
+BEAT,Healthcare,Stock
+BECN,Industrials,Stock
+BEKE,Real Estate,Stock
+BELFB,Utilities,Stock
+BEN,Financial Services,Stock
+BEP,Utilities,Stock
+BEPC,Utilities,Stock
+BEPC.TO,Other,Stock
+BERY,Basic Materials,Stock
+BETR,Financial Services,Stock
+BFAM,Consumer Cyclical,Stock
+BF.B,Consumer Defensive,Stock
+BFH,Financial Services,Stock
+BFST,Financial Services,Stock
+BG,Consumer Defensive,Stock
+BGC,Financial Services,Stock
+BGNE,Technology,Stock
+BGS,Consumer Defensive,Stock
+BHC,Healthcare,Stock
+BHC.TO,Other,Stock
+BHE,Utilities,Stock
+BHF,Financial Services,Stock
+BHFAM,Financial Services,Stock
+BHFAP,Financial Services,Stock
+BHLB,Other,Stock
+BHP,Other,Stock
+BHRB,Financial Services,Stock
+BHVN,Technology,Stock
+BIDU,Communication Services,Stock
+BIG,Consumer Defensive,Stock
+BIGC,Other,Stock
+BIIB,Healthcare,Stock
+BILI,Communication Services,Stock
+BILL,Technology,Stock
+BIO,Healthcare,Stock
+BIOA,Healthcare,Stock
+BIOR,Other,Stock
+BIOX,Basic Materials,Stock
+BIP,Utilities,Stock
+BIRD,Consumer Cyclical,Stock
+BIRK,Consumer Cyclical,Stock
+BITF,Technology,Stock
+BJ,Consumer Defensive,Stock
+BJRI,Consumer Cyclical,Stock
+BK,Financial Services,Stock
+BKD,Healthcare,Stock
+BKH,Utilities,Stock
+BKNG,Consumer Cyclical,Stock
+BKR,Energy,Stock
+BKSY,Industrials,Stock
+BKTI,Communication Services,Stock
+BKU,Financial Services,Stock
+BKV,Energy,Stock
+BL,Technology,Stock
+BLBD,Industrials,Stock
+BLCO,Healthcare,Stock
+BLCO.TO,Other,Stock
+BLD,Consumer Defensive,Stock
+BLDP.TO,Other,Stock
+BLDR,Industrials,Stock
+BLD.SW,Other,Stock
+BLK,Financial Services,Stock
+BLKB,Technology,Stock
+BLMN,Consumer Cyclical,Stock
+BLND,Technology,Stock
+BLNK,Utilities,Stock
+BLPH,Technology,Stock
+BLRX,Technology,Stock
+BLTE,Healthcare,Stock
+BLUE,Healthcare,Stock
+BLZE,Technology,Stock
+BM8.DE,Other,Stock
+BM8.F,Other,Stock
+BMA,Financial Services,Stock
+BMBL,Communication Services,Stock
+BMEA,Technology,Stock
+BMI,Utilities,Stock
+BMNR,Technology,Stock
+BMRC,Financial Services,Stock
+BMRN,Healthcare,Stock
+BMTX,Financial Services,Stock
+BMY,Healthcare,Stock
+BN,Financial Services,Stock
+BNED,Consumer Cyclical,Stock
+BNGO,Healthcare,Stock
+BNL,Real Estate,Stock
+BNO.AX,Other,Stock
+BNOX,Other,Stock
+BNS,Financial Services,Stock
+BNTC,Technology,Stock
+BN.TO,Other,Stock
+BNTX,Technology,Stock
+BOC,Communication Services,Stock
+BOEI.BR,Other,Stock
+BOH,Financial Services,Stock
+BOKF,Financial Services,Stock
+BOLT,Technology,Stock
+BOOM,Energy,Stock
+BOOT,Consumer Cyclical,Stock
+BOW,Financial Services,Stock
+BOWL,Other,Stock
+BOX,Technology,Stock
+BOXL,Technology,Stock
+BP,Other,Stock
+BPMC,Technology,Stock
+BPOP,Financial Services,Stock
+BPTS,Other,Stock
+BR,Industrials,Stock
+BRAG,Consumer Cyclical,Stock
+BRBR,Consumer Defensive,Stock
+BRCC,Consumer Defensive,Stock
+BRDG,Financial Services,Stock
+BRFS,Consumer Defensive,Stock
+BRFS3.SA,Other,Stock
+BRK.A,Financial Services,Stock
+BRK.B,Financial Services,Stock
+BRKL,Financial Services,Stock
+BRKM3.SA,Other,Stock
+BRKM5.SA,Other,Stock
+BRKM6.SA,Other,Stock
+BRKR,Technology,Stock
+BRLT,Consumer Cyclical,Stock
+BRM.DE,Other,Stock
+BRNS,Technology,Stock
+BRO,Financial Services,Stock
+BROS,Consumer Cyclical,Stock
+BRP,Other,Stock
+BRSP,Real Estate,Stock
+BRT,Real Estate,Stock
+BRX,Real Estate,Stock
+BRY,Energy,Stock
+BRZE,Technology,Stock
+BSAC,Financial Services,Stock
+BSBR,Financial Services,Stock
+BSIG,Other,Stock
+BSM,Energy,Stock
+BSQKZ,Financial Services,Stock
+BSRR,Financial Services,Stock
+BSX,Healthcare,Stock
+BSX.F,Other,Stock
+BSY,Technology,Stock
+BTAI,Technology,Stock
+BTC,Financial Services,Crypto
+BTDR,Technology,Stock
+BTE,Energy,Stock
+BTMD,Healthcare,Stock
+BTSG,Healthcare,Stock
+BTU,Basic Materials,Stock
+BUD,Consumer Defensive,Stock
+BULL,Financial Services,Stock
+BURL,Consumer Cyclical,Stock
+BUSE,Financial Services,Stock
+BV,Industrials,Stock
+BVN,Basic Materials,Stock
+BVS,Healthcare,Stock
+BW,Utilities,Stock
+BWA,Consumer Cyclical,Stock
+BWAY,Healthcare,Stock
+BWB,Financial Services,Stock
+BWEN,Utilities,Stock
+BWIN,Financial Services,Stock
+BWMN,Industrials,Stock
+BWXT,Industrials,Stock
+BX,Financial Services,Stock
+BXC,Industrials,Stock
+BXMT,Real Estate,Stock
+BXP,Real Estate,Stock
+BXSL,Financial Services,Stock
+BYD,Consumer Cyclical,Stock
+BYND,Consumer Defensive,Stock
+BYON,Other,Stock
+BZ,Industrials,Stock
+BZAI,Technology,Stock
+BZH,Consumer Defensive,Stock
+BZUN,Consumer Cyclical,Stock
+C,Financial Services,Stock
+CABA,Technology,Stock
+CABO,Communication Services,Stock
+CAC,Financial Services,Stock
+CACI,Technology,Stock
+CADE,Financial Services,Stock
+CAG,Consumer Defensive,Stock
+CAH,Healthcare,Stock
+CAKE,Consumer Cyclical,Stock
+CALB,Financial Services,Stock
+CALC,Healthcare,Stock
+CALX,Communication Services,Stock
+CALY,Consumer Cyclical,Stock
+CAMP,Technology,Stock
+CAMT,Technology,Stock
+CAMT.TA,Other,Stock
+CAN,Technology,Stock
+CAPR,Technology,Stock
+CAR,Consumer Cyclical,Stock
+CARA,Other,Stock
+CARG,Communication Services,Stock
+CARM,Technology,Stock
+CARR,Industrials,Stock
+CARS,Communication Services,Stock
+CART,Consumer Cyclical,Stock
+CASA,Other,Stock
+CASY,Consumer Cyclical,Stock
+CAT,Industrials,Stock
+CAT1.DE,Industrials,Stock
+CATR.PA,Industrials,Stock
+CAT.SW,Industrials,Stock
+CATX,Technology,Stock
+CATY,Financial Services,Stock
+CAVA,Consumer Cyclical,Stock
+CB,Financial Services,Stock
+CBLL,Healthcare,Stock
+CBOE,Financial Services,Stock
+CBRE,Real Estate,Stock
+CBRL,Consumer Cyclical,Stock
+CBSH,Financial Services,Stock
+CBT,Basic Materials,Stock
+CBU,Financial Services,Stock
+CBUS,Technology,Stock
+CBZ,Industrials,Stock
+CC,Basic Materials,Stock
+CCB,Financial Services,Stock
+CCC,Technology,Stock
+CCC3.DE,Other,Stock
+CCCC,Technology,Stock
+CCCS,Other,Stock
+CCEC,Industrials,Stock
+CCEP,Consumer Defensive,Stock
+CCEP.AS,Other,Stock
+CCEP.L,Other,Stock
+CCI,Real Estate,Stock
+CCJ,Energy,Stock
+CCK,Consumer Cyclical,Stock
+CCL,Consumer Cyclical,Stock
+CCL.L,Other,Stock
+CCOI,Communication Services,Stock
+CCRN,Healthcare,Stock
+CCS,Consumer Defensive,Stock
+CCSI,Technology,Stock
+CDAY,Other,Stock
+CDE,Basic Materials,Stock
+CDLR,Industrials,Stock
+CDLX,Communication Services,Stock
+CDM1.DE,Other,Stock
+CDMO,Technology,Stock
+CDNA,Technology,Stock
+CDNS,Technology,Stock
+CDP,Real Estate,Stock
+CDRE,Industrials,Stock
+CDS.DE,Other,Stock
+CDTX,Technology,Stock
+CDW,Utilities,Stock
+CDXS,Healthcare,Stock
+CE,Basic Materials,Stock
+CECO,Industrials,Stock
+CEG,Utilities,Stock
+CEIX,Other,Stock
+CELC,Technology,Stock
+CELH,Utilities,Stock
+CELU,Technology,Stock
+CELUW,Other,Stock
+CENT,Consumer Defensive,Stock
+CENTA,Consumer Defensive,Stock
+CENX,Basic Materials,Stock
+CEQP,Other,Stock
+CERE,Technology,Stock
+CERT,Healthcare,Stock
+CEVA,Technology,Stock
+CF,Basic Materials,Stock
+CFB,Financial Services,Stock
+CFG,Financial Services,Stock
+CFLT,Technology,Stock
+CFR,Financial Services,Stock
+CFRX,Other,Stock
+CG,Financial Services,Stock
+CGBD,Financial Services,Stock
+CGC,Healthcare,Stock
+CGEM,Technology,Stock
+CGEN.TA,Other,Stock
+CGN.DE,Other,Stock
+CGNX,Utilities,Stock
+CGON,Technology,Stock
+CGTX,Healthcare,Stock
+CH1A.DE,Other,Stock
+CHA,Consumer Cyclical,Stock
+CHCT,Real Estate,Stock
+CHD,Consumer Defensive,Stock
+CHDN,Consumer Cyclical,Stock
+CHE,Healthcare,Stock
+CHEF,Consumer Cyclical,Stock
+CHEK,Other,Stock
+CHGG,Consumer Cyclical,Stock
+CHH,Consumer Cyclical,Stock
+CHK,Energy,Stock
+CHKP,Technology,Stock
+CHPT,Utilities,Stock
+CHRD,Energy,Stock
+CHRS,Technology,Stock
+CHRW,Industrials,Stock
+CHTEX.BR,Other,Stock
+CHTR,Communication Services,Stock
+CHV.DE,Energy,Stock
+CHWY,Consumer Cyclical,Stock
+CHX,Energy,Stock
+CHYM,Financial Services,Stock
+CI,Healthcare,Stock
+CIB,Financial Services,Stock
+CIDM,Other,Stock
+CIE1.DE,Other,Stock
+CIEN,Technology,Stock
+CIFR,Technology,Stock
+CIG,Utilities,Stock
+CIM,Real Estate,Stock
+CINF,Financial Services,Stock
+CING,Healthcare,Stock
+CINT,Technology,Stock
+CION,Financial Services,Stock
+CIS.BR,Other,Stock
+CIS.DE,Other,Stock
+CIT.DE,Other,Stock
+CIVI,Energy,Stock
+CL,Consumer Defensive,Stock
+CLAR,Consumer Cyclical,Stock
+CLB,Energy,Stock
+CLBT,Technology,Stock
+CLDI,Technology,Stock
+CLDX,Technology,Stock
+CLF,Basic Materials,Stock
+CLFD,Communication Services,Stock
+CLGN,Technology,Stock
+CLH,Industrials,Stock
+CLLS,Technology,Stock
+CLMB,Utilities,Stock
+CLMT,Energy,Stock
+CLNE,Energy,Stock
+CLNN,Technology,Stock
+CLPR,Real Estate,Stock
+CLRB,Technology,Stock
+CLS,Utilities,Stock
+CLSD,Healthcare,Stock
+CLSK,Technology,Stock
+CLS.TO,Other,Stock
+CLVT,Industrials,Stock
+CLW,Basic Materials,Stock
+CLX,Consumer Defensive,Stock
+CLYM,Technology,Stock
+CM,Financial Services,Stock
+CMA,Financial Services,Stock
+CMAX,Other,Stock
+CMBM,Communication Services,Stock
+CMC,Basic Materials,Stock
+CMC.DE,Financial Services,Stock
+CMCL,Basic Materials,Stock
+CMCSA,Communication Services,Stock
+CME,Financial Services,Stock
+CMG,Consumer Cyclical,Stock
+CMI,Industrials,Stock
+CMIG3.SA,Other,Stock
+CMIG4.SA,Other,Stock
+CMLS,Communication Services,Stock
+CMMB,Technology,Stock
+CMP,Basic Materials,Stock
+CMPR,Industrials,Stock
+CMPS,Technology,Stock
+CMPX,Technology,Stock
+CMRC,Technology,Stock
+CMRE,Industrials,Stock
+CMS,Utilities,Stock
+CMT,Basic Materials,Stock
+CMTG,Real Estate,Stock
+CNC,Healthcare,Stock
+CNCK,Financial Services,Stock
+CNH,Industrials,Stock
+CNI,Other,Stock
+CNK,Communication Services,Stock
+CNM,Industrials,Stock
+CNMD,Healthcare,Stock
+CNNE,Financial Services,Stock
+CNO,Financial Services,Stock
+CNOBP,Financial Services,Stock
+CNP,Utilities,Stock
+CNR.TO,Industrials,Stock
+CNS,Financial Services,Stock
+CNSP,Healthcare,Stock
+CNTA,Technology,Stock
+CNTB,Technology,Stock
+CNTX,Healthcare,Stock
+CNTY,Consumer Cyclical,Stock
+CNVS,Communication Services,Stock
+CNX,Energy,Stock
+CNXC,Industrials,Stock
+CO3A.DE,Other,Stock
+COCO,Consumer Defensive,Stock
+COCO.L,Other,Stock
+COF,Financial Services,Stock
+COFS,Financial Services,Stock
+COGT,Technology,Stock
+COHR,Technology,Stock
+COHU,Technology,Stock
+COIN,Financial Services,Stock
+COLB,Financial Services,Stock
+COLD,Real Estate,Stock
+COLL,Healthcare,Stock
+COLM,Consumer Cyclical,Stock
+COMM,Other,Stock
+COMP,Real Estate,Stock
+CON,Healthcare,Stock
+COO,Healthcare,Stock
+COOK,Consumer Defensive,Stock
+COOP,Financial Services,Stock
+COP,Energy,Stock
+COR,Healthcare,Stock
+CORT,Healthcare,Stock
+CORZ,Technology,Stock
+COST,Consumer Defensive,Stock
+COST.NE,Other,Stock
+COTY,Consumer Defensive,Stock
+COUR,Consumer Cyclical,Stock
+COZ.DE,Technology,Stock
+CP,Industrials,Stock
+CPA,Other,Stock
+CPA.DE,Other,Stock
+CPAY,Financial Services,Stock
+CPB,Consumer Defensive,Stock
+CPE,Energy,Stock
+CPG,Other,Stock
+CPG.TO,Other,Stock
+CPH.TO,Other,Stock
+CPK,Utilities,Stock
+CPNG,Consumer Cyclical,Stock
+CPRI,Consumer Cyclical,Stock
+CPRT,Industrials,Stock
+CPRX,Technology,Stock
+CPT,Real Estate,Stock
+CPTN,Utilities,Stock
+CQD.DE,Other,Stock
+CQP,Energy,Stock
+CR,Industrials,Stock
+CRAI,Industrials,Stock
+CRBG,Financial Services,Stock
+CRBP,Technology,Stock
+CRC,Energy,Stock
+CRCL,Technology,Stock
+CRCT,Consumer Defensive,Stock
+CRD.A,Financial Services,Stock
+CRDF,Technology,Stock
+CRDO,Technology,Stock
+CRGO,Industrials,Stock
+CRGX,Technology,Stock
+CRGY,Energy,Stock
+CRH,Industrials,Stock
+CRH.L,Other,Stock
+CRI,Consumer Cyclical,Stock
+CRIS,Technology,Stock
+CRK,Energy,Stock
+CRL,Healthcare,Stock
+CRM,Technology,Stock
+CRM.BA,Other,Stock
+CRMD,Healthcare,Stock
+CRM.NE,Other,Stock
+CRNC,Technology,Stock
+CRNT,Communication Services,Stock
+CRNX,Healthcare,Stock
+CROX,Consumer Cyclical,Stock
+CRS,Industrials,Stock
+CRSP,Technology,Stock
+CRSR,Technology,Stock
+CRTO,Communication Services,Stock
+CRUS,Technology,Stock
+CRVO,Technology,Stock
+CRVS,Technology,Stock
+CRWD,Technology,Stock
+CRWV,Technology,Stock
+CSC.DE,Other,Stock
+CSCO,Technology,Stock
+CSGP,Real Estate,Stock
+CSGS,Industrials,Stock
+CSIQ,Technology,Stock
+CSL,Industrials,Stock
+CSR,Real Estate,Stock
+CSTE,Industrials,Stock
+CSTL,Healthcare,Stock
+CSTM,Basic Materials,Stock
+CSV,Consumer Cyclical,Stock
+CSWC,Financial Services,Stock
+CSX,Industrials,Stock
+CTAS,Industrials,Stock
+CTEV,Healthcare,Stock
+CTIC,Other,Stock
+CTKB,Healthcare,Stock
+CTLP,Financial Services,Stock
+CTLT,Healthcare,Stock
+CTMX,Technology,Stock
+CTO.DE,Other,Stock
+CTOR,Technology,Stock
+CTOS,Industrials,Stock
+CTP2.DE,Other,Stock
+CTRA,Energy,Stock
+CTRE,Real Estate,Stock
+CTRI,Industrials,Stock
+CTRN,Consumer Cyclical,Stock
+CTSH,Technology,Stock
+CTSO,Healthcare,Stock
+CTV,Communication Services,Stock
+CTVA,Other,Stock
+CTXR,Healthcare,Stock
+CUBE,Real Estate,Stock
+CUBI,Financial Services,Stock
+CUE,Technology,Stock
+CUK,Consumer Cyclical,Stock
+CUKPF,Consumer Cyclical,Stock
+CURB,Real Estate,Stock
+CURI,Communication Services,Stock
+CURV,Consumer Cyclical,Stock
+CUTR,Other,Stock
+CUZ,Real Estate,Stock
+CVAC,Technology,Stock
+CVA.DE,Other,Stock
+CVA.F,Other,Stock
+CVBF,Financial Services,Stock
+CVCO,Consumer Defensive,Stock
+CVCY,Other,Stock
+CVE,Energy,Stock
+CVEO,Industrials,Stock
+CVE.TO,Other,Stock
+CVGI,Industrials,Stock
+CVKD,Healthcare,Stock
+CVLT,Technology,Stock
+CVNA,Consumer Cyclical,Stock
+CVRX,Healthcare,Stock
+CVS,Healthcare,Stock
+CVS.DE,Other,Stock
+CVX,Energy,Stock
+CW,Industrials,Stock
+CWAN,Technology,Stock
+CWBC,Financial Services,Stock
+CWCO,Utilities,Stock
+CWEN,Utilities,Stock
+CWH,Energy,Stock
+CWK,Real Estate,Stock
+CWST,Industrials,Stock
+CWT,Utilities,Stock
+CX,Industrials,Stock
+CXDO,Technology,Stock
+CXM,Technology,Stock
+CXT,Utilities,Stock
+CXU.DE,Other,Stock
+CXW,Industrials,Stock
+CYBN,Healthcare,Stock
+CYBR,Technology,Stock
+CYH,Healthcare,Stock
+CYRX,Healthcare,Stock
+CYTH,Technology,Stock
+CYTK,Technology,Stock
+CZR,Consumer Cyclical,Stock
+D,Utilities,Stock
+DAC,Industrials,Stock
+DADA,Consumer Cyclical,Stock
+DAL,Industrials,Stock
+DAN,Consumer Cyclical,Stock
+DAP.DE,Other,Stock
+DAR,Consumer Defensive,Stock
+DARE,Healthcare,Stock
+DAR.L,Other,Stock
+DASH,Communication Services,Stock
+DAVA,Technology,Stock
+DAVE,Financial Services,Stock
+DAWN,Technology,Stock
+DAY,Industrials,Stock
+DB,Financial Services,Stock
+DBD,Technology,Stock
+DBK.DE,Other,Stock
+DBRG,Financial Services,Stock
+DBV.PA,Other,Stock
+DBVT,Technology,Stock
+DBX,Technology,Stock
+DC7.DE,Other,Stock
+DCBO,Technology,Stock
+DCGO,Healthcare,Stock
+DCO,Industrials,Stock
+DCO.DE,Industrials,Stock
+DCPH,Other,Stock
+DCTH,Healthcare,Stock
+DD,Basic Materials,Stock
+DDOG,Technology,Stock
+DE,Industrials,Stock
+DEA,Real Estate,Stock
+DEC,Energy,Stock
+DECK,Consumer Cyclical,Stock
+DEI,Real Estate,Stock
+DELL,Technology,Stock
+DENN,Consumer Cyclical,Stock
+DEO,Consumer Defensive,Stock
+DEO.BA,Other,Stock
+DESP,Consumer Cyclical,Stock
+DFH,Consumer Defensive,Stock
+DFIN,Financial Services,Stock
+DFS,Financial Services,Stock
+DG,Consumer Defensive,Stock
+DGE.PA,Other,Stock
+DGICA,Financial Services,Stock
+DGII,Communication Services,Stock
+DGX,Healthcare,Stock
+DH,Healthcare,Stock
+DHC,Real Estate,Stock
+DHI,Consumer Cyclical,Stock
+DHR,Healthcare,Stock
+DHT,Energy,Stock
+DHX,Communication Services,Stock
+DIBS,Consumer Cyclical,Stock
+DIN,Consumer Cyclical,Stock
+DINO,Energy,Stock
+DIOD,Technology,Stock
+DIS,Communication Services,Stock
+DISH,Communication Services,Stock
+DIS.NE,Other,Stock
+DK,Energy,Stock
+DKL,Energy,Stock
+DKNG,Consumer Cyclical,Stock
+DKNG1.MX,Other,Stock
+DKS,Consumer Cyclical,Stock
+DLB,Technology,Stock
+DLNG,Energy,Stock
+DLO,Financial Services,Stock
+DLR,Real Estate,Stock
+DLTH,Consumer Cyclical,Stock
+DLTR,Consumer Defensive,Stock
+DMAC,Technology,Stock
+DNB,Industrials,Stock
+DNLI,Technology,Stock
+DNN,Energy,Stock
+DNTH,Technology,Stock
+DNUT,Consumer Cyclical,Stock
+DOC,Real Estate,Stock
+DOCN,Technology,Stock
+DOCS,Healthcare,Stock
+DOCU,Technology,Stock
+DOGE,Other,Crypto
+DOMA,Real Estate,Stock
+DOMO,Technology,Stock
+DOOO,Consumer Cyclical,Stock
+DOO.TO,Other,Stock
+DORM,Consumer Cyclical,Stock
+DOV,Industrials,Stock
+DOW,Basic Materials,Stock
+DOX,Technology,Stock
+DOYU,Communication Services,Stock
+DPRO,Industrials,Stock
+DPZ,Consumer Cyclical,Stock
+DRCT,Communication Services,Stock
+DRH,Real Estate,Stock
+DRI,Consumer Cyclical,Stock
+DRRX,Healthcare,Stock
+DRS,Industrials,Stock
+DRTS,Healthcare,Stock
+DRUG,Technology,Stock
+DRVN,Consumer Cyclical,Stock
+DSGN,Technology,Stock
+DSG.TO,Other,Stock
+DSGX,Technology,Stock
+DSP,Technology,Stock
+DT,Technology,Stock
+DT3.DE,Consumer Defensive,Stock
+DTE,Utilities,Stock
+DTIL,Technology,Stock
+DTM,Energy,Stock
+DUK,Utilities,Stock
+DUL.DE,Other,Stock
+DUOL,Consumer Cyclical,Stock
+DV,Technology,Stock
+DVA,Healthcare,Stock
+DVAX,Technology,Stock
+DVLT,Technology,Stock
+DVN,Energy,Stock
+DWD.DE,Financial Services,Stock
+DXC,Technology,Stock
+DXCM,Healthcare,Stock
+DXLG,Consumer Cyclical,Stock
+DY,Industrials,Stock
+DY2.DE,Other,Stock
+DY2.F,Other,Stock
+DYH.DE,Consumer Defensive,Stock
+DYN,Technology,Stock
+DZSI,Communication Services,Stock
+E,Energy,Stock
+E3X1.DE,Consumer Cyclical,Stock
+EA,Technology,Stock
+EAF,Utilities,Stock
+EARN,Financial Services,Stock
+EAT,Consumer Cyclical,Stock
+EB,Communication Services,Stock
+EBA.DE,Consumer Cyclical,Stock
+EBAY,Consumer Cyclical,Stock
+EBBNF,Energy,Stock
+EBC,Financial Services,Stock
+EBGEF,Energy,Stock
+EBS,Technology,Stock
+EC,Energy,Stock
+ECL,Basic Materials,Stock
+ECOR,Healthcare,Stock
+ECPG,Financial Services,Stock
+ECVT,Basic Materials,Stock
+ED,Utilities,Stock
+EDAP,Healthcare,Stock
+EDIT,Technology,Stock
+EDR.TO,Other,Stock
+EDU,Consumer Cyclical,Stock
+EE,Energy,Stock
+EEFT,Financial Services,Stock
+EFC,Real Estate,Stock
+EFX,Industrials,Stock
+EG,Financial Services,Stock
+EGBN,Financial Services,Stock
+EGHT,Technology,Stock
+EGP,Real Estate,Stock
+EGRX,Technology,Stock
+EHAB,Healthcare,Stock
+EHC,Healthcare,Stock
+EHTH,Financial Services,Stock
+EIPAF,Energy,Stock
+EIX,Utilities,Stock
+EKSO,Healthcare,Stock
+EL,Consumer Defensive,Stock
+ELAN,Healthcare,Stock
+ELBM,Basic Materials,Stock
+ELD.TO,Other,Stock
+ELF,Consumer Defensive,Stock
+ELME,Real Estate,Stock
+ELS,Real Estate,Stock
+ELUT,Technology,Stock
+ELV,Healthcare,Stock
+ELVA,Utilities,Stock
+ELYS,Consumer Cyclical,Stock
+EMBJ,Industrials,Stock
+EME,Industrials,Stock
+EMKR,Communication Services,Stock
+EMN,Basic Materials,Stock
+EMR,Industrials,Stock
+EMX,Basic Materials,Stock
+ENBFF,Energy,Stock
+ENB.TO,Other,Stock
+ENFN,Technology,Stock
+ENI1.F,Other,Stock
+ENI.BR,Other,Stock
+ENI.DE,Other,Stock
+ENI.F,Other,Stock
+ENI.MI,Other,Stock
+ENLC,Energy,Stock
+ENLT,Utilities,Stock
+ENLT.TA,Other,Stock
+ENLV,Technology,Stock
+ENOV,Healthcare,Stock
+ENPH,Technology,Stock
+ENR,Industrials,Stock
+ENS,Utilities,Stock
+ENSC,Technology,Stock
+ENSG,Healthcare,Stock
+ENTA,Technology,Stock
+ENTG,Basic Materials,Stock
+ENV,Technology,Stock
+ENVA,Financial Services,Stock
+ENVX,Utilities,Stock
+EOG,Energy,Stock
+EOLS,Healthcare,Stock
+EOSE,Utilities,Stock
+EPAM,Technology,Stock
+EPC,Consumer Defensive,Stock
+EPD,Energy,Stock
+EPR,Real Estate,Stock
+EPRT,Real Estate,Stock
+EQ,Technology,Stock
+EQBK,Financial Services,Stock
+EQH,Financial Services,Stock
+EQIX,Real Estate,Stock
+EQNR,Energy,Stock
+EQR,Real Estate,Stock
+EQT,Energy,Stock
+EQTNP,Other,Stock
+EQX,Basic Materials,Stock
+ERAS,Technology,Stock
+ERII,Industrials,Stock
+ERT.DE,Communication Services,Stock
+ES,Utilities,Stock
+ESAB,Industrials,Stock
+ESE,Industrials,Stock
+ESGLF,Industrials,Stock
+ESI,Basic Materials,Stock
+ESNT,Financial Services,Stock
+ESPR,Healthcare,Stock
+ESQ,Financial Services,Stock
+ESRT,Real Estate,Stock
+ESS,Real Estate,Stock
+ESTA,Healthcare,Stock
+ESTC,Technology,Stock
+ET,Energy,Stock
+ETH,Financial Services,Crypto
+ETN,Industrials,Stock
+ETNB,Technology,Stock
+ETON,Healthcare,Stock
+ETOR,Financial Services,Stock
+ETR,Utilities,Stock
+ETRN,Energy,Stock
+ETSY,Consumer Cyclical,Stock
+ETWO,Technology,Stock
+ETY.DE,Other,Stock
+EU,Energy,Stock
+EURN,Energy,Stock
+EURN.BR,Other,Stock
+EVA,Energy,Stock
+EVAX,Technology,Stock
+EVBG,Technology,Stock
+EVCM,Technology,Stock
+EVER,Communication Services,Stock
+EVEX,Industrials,Stock
+EVGO,Consumer Cyclical,Stock
+EVH,Healthcare,Stock
+EVLV,Utilities,Stock
+EVO,Healthcare,Stock
+EVOTF,Healthcare,Stock
+EVR,Financial Services,Stock
+EVRG,Utilities,Stock
+EVRI,Consumer Cyclical,Stock
+EVTC,Financial Services,Stock
+EVT.DE,Other,Stock
+EVTL,Industrials,Stock
+EW,Healthcare,Stock
+EWBC,Financial Services,Stock
+EWCZ,Consumer Cyclical,Stock
+EWTX,Healthcare,Stock
+EX9.DE,Other,Stock
+EXAS,Healthcare,Stock
+EXC,Utilities,Stock
+EXE,Energy,Stock
+EXEL,Technology,Stock
+EXFY,Technology,Stock
+EXK,Basic Materials,Stock
+EXLS,Industrials,Stock
+EXP,Basic Materials,Stock
+EXPD,Industrials,Stock
+EXPE,Consumer Cyclical,Stock
+EXPO,Industrials,Stock
+EXR,Real Estate,Stock
+EXTR,Communication Services,Stock
+EYE,Consumer Cyclical,Stock
+EYPT,Healthcare,Stock
+F,Consumer Cyclical,Stock
+F03.DE,Other,Stock
+F3A.DE,Energy,Stock
+FA,Industrials,Stock
+FAF,Financial Services,Stock
+FANG,Energy,Stock
+FARO,Utilities,Stock
+FAS.DE,Other,Stock
+FAST,Industrials,Stock
+FATE,Technology,Stock
+FB2A.DE,Communication Services,Stock
+FB2A.F,Communication Services,Stock
+FBIN,Industrials,Stock
+FBIZ,Financial Services,Stock
+FBK,Financial Services,Stock
+FBLG,Technology,Stock
+FBP,Financial Services,Stock
+FBRT,Real Estate,Stock
+FCCO,Financial Services,Stock
+FCF,Financial Services,Stock
+FCFS,Financial Services,Stock
+FCN,Industrials,Stock
+FCNCA,Financial Services,Stock
+FCNCB,Financial Services,Stock
+FCNCO,Financial Services,Stock
+FCX,Basic Materials,Stock
+FDMT,Technology,Stock
+FDO.DE,Other,Stock
+FDO.F,Other,Stock
+FDS,Financial Services,Stock
+FDUS,Financial Services,Stock
+FDX,Industrials,Stock
+FDX.DE,Other,Stock
+FDX.SW,Other,Stock
+FE,Utilities,Stock
+FELE,Industrials,Stock
+FENC,Technology,Stock
+FER,Industrials,Stock
+FERG,Industrials,Stock
+FET,Energy,Stock
+FFBC,Financial Services,Stock
+FFIV,Technology,Stock
+FFV.F,Other,Stock
+FFWM,Financial Services,Stock
+FGEN,Other,Stock
+FGI,Industrials,Stock
+FHB,Financial Services,Stock
+FHI,Financial Services,Stock
+FHN,Financial Services,Stock
+FI,Technology,Stock
+FIBK,Financial Services,Stock
+FICO,Technology,Stock
+FIG,Technology,Stock
+FIGS,Consumer Cyclical,Stock
+FIHL,Financial Services,Stock
+FIL,Other,Crypto
+FINV,Financial Services,Stock
+FIS,Technology,Stock
+FISV,Technology,Stock
+FITB,Financial Services,Stock
+FITBO,Financial Services,Stock
+FIV.DE,Other,Stock
+FIVE,Consumer Cyclical,Stock
+FIVN,Technology,Stock
+FIX,Industrials,Stock
+FIZZ,Consumer Defensive,Stock
+FL,Consumer Cyclical,Stock
+FLEX,Technology,Stock
+FLG,Financial Services,Stock
+FLL,Consumer Cyclical,Stock
+FLNC,Utilities,Stock
+FLOC,Energy,Stock
+FLR,Industrials,Stock
+FLS,Industrials,Stock
+FLT,Other,Stock
+FLUT,Consumer Cyclical,Stock
+FLUX,Utilities,Stock
+FLWS,Consumer Cyclical,Stock
+FLY,Industrials,Stock
+FLYW,Financial Services,Stock
+FMC,Basic Materials,Stock
+FMC1.DE,Consumer Cyclical,Stock
+FMCC,Financial Services,Stock
+FMX,Consumer Defensive,Stock
+FN,Technology,Stock
+FNB,Financial Services,Stock
+FND,Consumer Cyclical,Stock
+FNF,Financial Services,Stock
+FNKO,Consumer Cyclical,Stock
+FNMA,Financial Services,Stock
+FNV.TO,Other,Stock
+FNWD,Financial Services,Stock
+FOO.DE,Other,Stock
+FOO.F,Other,Stock
+FOOTL.BR,Other,Stock
+FOR,Real Estate,Stock
+FORM,Technology,Stock
+FOUR,Financial Services,Stock
+FOX,Communication Services,Stock
+FOXA,Communication Services,Stock
+FOXF,Consumer Cyclical,Stock
+FPAY,Financial Services,Stock
+FPH,Real Estate,Stock
+FPI,Real Estate,Stock
+FPMB.DE,Basic Materials,Stock
+FR,Real Estate,Stock
+FRCB,Financial Services,Stock
+FRE.SW,Other,Stock
+FREY,Utilities,Stock
+FRGE,Financial Services,Stock
+FRME,Financial Services,Stock
+FRO,Energy,Stock
+FROG,Technology,Stock
+FRPT,Consumer Defensive,Stock
+FRRPF,Financial Services,Stock
+FRSH,Technology,Stock
+FRST,Financial Services,Stock
+FRT,Real Estate,Stock
+FSBC,Financial Services,Stock
+FSFG,Financial Services,Stock
+FSK,Financial Services,Stock
+FSLR,Technology,Stock
+FSLR.SW,Technology,Stock
+FSLY,Technology,Stock
+FSNUY,Healthcare,Stock
+FSR,Other,Stock
+FSS,Industrials,Stock
+FSUN,Financial Services,Stock
+FSV,Real Estate,Stock
+FSZ.TO,Other,Stock
+FTAI,Industrials,Stock
+FTCI,Utilities,Stock
+FTDR,Consumer Cyclical,Stock
+FTE.DE,Other,Stock
+FTI,Energy,Stock
+FTNT,Technology,Stock
+FTRE,Healthcare,Stock
+FTT.TO,Other,Stock
+FTV,Industrials,Stock
+FUBO,Communication Services,Stock
+FUL,Basic Materials,Stock
+FULC,Healthcare,Stock
+FULT,Financial Services,Stock
+FUN,Consumer Cyclical,Stock
+FURY,Basic Materials,Stock
+FUTU,Financial Services,Stock
+FVR,Real Estate,Stock
+FVRR,Industrials,Stock
+FWONA,Communication Services,Stock
+FWONK,Communication Services,Stock
+FWRD,Industrials,Stock
+FWRG,Consumer Cyclical,Stock
+FYBR,Communication Services,Stock
+G,Industrials,Stock
+GABC,Financial Services,Stock
+GAMB,Communication Services,Stock
+GANX,Technology,Stock
+GAP,Consumer Cyclical,Stock
+GATO.TO,Other,Stock
+GATX,Industrials,Stock
+GAU,Basic Materials,Stock
+GBCI,Financial Services,Stock
+GBDC,Financial Services,Stock
+GBIO,Technology,Stock
+GBTG,Consumer Cyclical,Stock
+GBX,Industrials,Stock
+GCMG,Financial Services,Stock
+GCO,Consumer Cyclical,Stock
+GD,Industrials,Stock
+GDDY,Technology,Stock
+GDEN,Consumer Cyclical,Stock
+GDOT,Financial Services,Stock
+GDRX,Healthcare,Stock
+GDS,Technology,Stock
+GDSN.MX,Other,Stock
+GDX.DE,Other,Stock
+GDYN,Technology,Stock
+GE,Industrials,Stock
+GEC.DE,Other,Stock
+GEC.L,Other,Stock
+GEF,Consumer Cyclical,Stock
+GEHC,Healthcare,Stock
+GEL,Energy,Stock
+GEN,Technology,Stock
+GENI,Consumer Cyclical,Stock
+GENK,Consumer Cyclical,Stock
+GERN,Technology,Stock
+GE.SW,Other,Stock
+GETY,Communication Services,Stock
+GEV,Utilities,Stock
+GEVO,Energy,Stock
+GFAI,Industrials,Stock
+GFF,Industrials,Stock
+GFI,Basic Materials,Stock
+GFL,Industrials,Stock
+GFS,Technology,Stock
+GGAL,Financial Services,Stock
+GGB,Basic Materials,Stock
+GGG,Industrials,Stock
+GH,Healthcare,Stock
+GHL,Other,Stock
+GHLD,Financial Services,Stock
+GHRS,Healthcare,Stock
+GIII,Consumer Cyclical,Stock
+GIL,Consumer Cyclical,Stock
+GILD,Healthcare,Stock
+GILT,Communication Services,Stock
+GIL.TO,Other,Stock
+GIS,Consumer Defensive,Stock
+GIS.DE,Healthcare,Stock
+GKOS,Healthcare,Stock
+GL,Financial Services,Stock
+GLBE,Consumer Cyclical,Stock
+GLD,Other,ETF
+GLMD,Technology,Stock
+GLNG,Other,Stock
+GLOB,Technology,Stock
+GLPG,Technology,Stock
+GLPG.AS,Other,Stock
+GLPI,Real Estate,Stock
+GLUE,Technology,Stock
+GLW,Basic Materials,Stock
+GLW.DE,Other,Stock
+GLXY,Financial Services,Stock
+GM,Consumer Cyclical,Stock
+GMAB,Technology,Stock
+GMDA,Other,Stock
+GME,Consumer Cyclical,Stock
+GMED,Healthcare,Stock
+GNE.PA,Other,Stock
+GNFT,Technology,Stock
+GNK,Industrials,Stock
+GNL,Real Estate,Stock
+GNLX,Technology,Stock
+GNRC,Industrials,Stock
+GO,Consumer Cyclical,Stock
+GOGL,Industrials,Stock
+GOLD,Basic Materials,Stock
+GOLF,Consumer Cyclical,Stock
+GOLLQ,Industrials,Stock
+GOOG,Communication Services,Stock
+GOOGL,Communication Services,Stock
+GOOGL.SW,Other,Stock
+GOOS,Consumer Cyclical,Stock
+GOOS.TO,Other,Stock
+GORO,Basic Materials,Stock
+GORV,Consumer Cyclical,Stock
+GOS.DE,Financial Services,Stock
+GOSS,Technology,Stock
+GOVX,Technology,Stock
+GPC,Consumer Cyclical,Stock
+GPCR,Healthcare,Stock
+GPI,Consumer Cyclical,Stock
+GPK,Consumer Cyclical,Stock
+GPN,Technology,Stock
+GPOR,Energy,Stock
+GPRE,Energy,Stock
+GPRO,Technology,Stock
+GPS,Consumer Cyclical,Stock
+GRAB,Industrials,Stock
+GRAL,Technology,Stock
+GRDN,Healthcare,Stock
+GRM.DE,Other,Stock
+GRMN,Consumer Defensive,Stock
+GRO,Basic Materials,Stock
+GROV,Consumer Cyclical,Stock
+GROY,Basic Materials,Stock
+GRPH,Other,Stock
+GRPN,Consumer Cyclical,Stock
+GRRR,Technology,Stock
+GRTX,Technology,Stock
+GRWG,Consumer Cyclical,Stock
+GS,Financial Services,Stock
+GSBD,Financial Services,Stock
+GSHD,Financial Services,Stock
+GSK,Healthcare,Stock
+GSL,Industrials,Stock
+GT,Consumer Cyclical,Stock
+GTES,Industrials,Stock
+GTHX,Technology,Stock
+GTLB,Technology,Stock
+GTLS,Industrials,Stock
+GTM,Communication Services,Stock
+GTN,Communication Services,Stock
+GTR.DE,Other,Stock
+GTR.F,Other,Stock
+GT.SW,Other,Stock
+GTX,Consumer Cyclical,Stock
+GTY,Real Estate,Stock
+GWRE,Technology,Stock
+GWRS,Utilities,Stock
+GWW,Industrials,Stock
+GXO,Industrials,Stock
+H,Consumer Cyclical,Stock
+HA,Industrials,Stock
+HAE,Healthcare,Stock
+HAFC,Financial Services,Stock
+HAIN,Consumer Defensive,Stock
+HAL,Energy,Stock
+HAL.DE,Other,Stock
+HALO,Technology,Stock
+HAR.DE,Other,Stock
+HAR.F,Other,Stock
+HAS,Consumer Cyclical,Stock
+HASI,Financial Services,Stock
+HAWK,Industrials,Stock
+HAYW,Industrials,Stock
+HBAN,Financial Services,Stock
+HBI,Consumer Cyclical,Stock
+HBM,Basic Materials,Stock
+HBM.TO,Other,Stock
+HBNC,Financial Services,Stock
+HCA,Healthcare,Stock
+HCAT,Healthcare,Stock
+HCC,Basic Materials,Stock
+HCI,Financial Services,Stock
+HCKT,Technology,Stock
+HCM,Healthcare,Stock
+HCP,Technology,Stock
+HCSG,Industrials,Stock
+HD,Consumer Cyclical,Stock
+HDI.DE,Other,Stock
+HDSN,Industrials,Stock
+HE,Utilities,Stock
+HEAR,Other,Stock
+HEES,Industrials,Stock
+HEI,Industrials,Stock
+HELE,Consumer Defensive,Stock
+HES,Energy,Stock
+HESM,Energy,Stock
+HFF.DE,Other,Stock
+HG,Financial Services,Stock
+HGV,Consumer Cyclical,Stock
+HHH,Real Estate,Stock
+HI,Industrials,Stock
+HIBB,Consumer Cyclical,Stock
+HIG,Financial Services,Stock
+HIGH,Other,Stock
+HII,Industrials,Stock
+HIMS,Healthcare,Stock
+HIMX,Technology,Stock
+HIND,Healthcare,Stock
+HIPO,Financial Services,Stock
+HIVE,Technology,Stock
+HL,Basic Materials,Stock
+HLF,Consumer Defensive,Stock
+HLI,Financial Services,Stock
+HLIO,Industrials,Stock
+HLIT,Communication Services,Stock
+HLLY,Consumer Cyclical,Stock
+HLMN,Industrials,Stock
+HLNCF,Healthcare,Stock
+HLNE,Financial Services,Stock
+HLT,Consumer Cyclical,Stock
+HLX,Energy,Stock
+HNI,Industrials,Stock
+HNM.F,Other,Stock
+HNRG,Utilities,Stock
+HNST,Consumer Defensive,Stock
+HOG,Consumer Cyclical,Stock
+HOLX,Healthcare,Stock
+HOMB,Financial Services,Stock
+HON,Industrials,Stock
+HOOD,Financial Services,Stock
+HOOK,Technology,Stock
+HOPE,Financial Services,Stock
+HOTH,Healthcare,Stock
+HOUS,Real Estate,Stock
+HOV,Consumer Defensive,Stock
+HP,Energy,Stock
+HPE,Technology,Stock
+HPK,Energy,Stock
+HPP,Real Estate,Stock
+HPQ,Technology,Stock
+HQI,Industrials,Stock
+HQY,Healthcare,Stock
+HR,Real Estate,Stock
+HRB,Consumer Cyclical,Stock
+HRI,Industrials,Stock
+HRL,Consumer Defensive,Stock
+HRMY,Healthcare,Stock
+HROW,Healthcare,Stock
+HRS.DE,Other,Stock
+HRTG,Financial Services,Stock
+HRTX,Technology,Stock
+HRZN,Financial Services,Stock
+HSIC,Healthcare,Stock
+HSKA,Other,Stock
+HST,Real Estate,Stock
+HSY,Consumer Defensive,Stock
+HT,Other,Stock
+HTB,Financial Services,Stock
+HTBI,Other,Stock
+HTBK,Financial Services,Stock
+HTFB,Financial Services,Stock
+HTGC,Other,Stock
+HTHT,Consumer Cyclical,Stock
+HTLD,Industrials,Stock
+HTLF,Financial Services,Stock
+HTO,Utilities,Stock
+HTZ,Industrials,Stock
+HUBB,Utilities,Stock
+HUBG,Industrials,Stock
+HUBS,Technology,Stock
+HUM,Healthcare,Stock
+HUMA,Technology,Stock
+HUN,Basic Materials,Stock
+HURN,Industrials,Stock
+HUT,Technology,Stock
+HUYA,Communication Services,Stock
+HWC,Financial Services,Stock
+HWKN,Basic Materials,Stock
+HWM,Industrials,Stock
+HXL,Industrials,Stock
+HYLN,Utilities,Stock
+HYPE,Other,Stock
+HZO,Consumer Cyclical,Stock
+IAC,Communication Services,Stock
+IAG,Basic Materials,Stock
+IART,Healthcare,Stock
+IAS,Communication Services,Stock
+IBEX,Industrials,Stock
+IBKR,Financial Services,Stock
+IBM,Technology,Stock
+IBM.DE,Other,Stock
+IBP,Consumer Defensive,Stock
+IBRX,Technology,Stock
+IBTA,Communication Services,Stock
+IBTX,Financial Services,Stock
+IC1B.F,Other,Stock
+IC2.DE,Other,Stock
+ICE,Financial Services,Stock
+ICFI,Industrials,Stock
+ICG,Technology,Stock
+ICHR,Technology,Stock
+ICL,Basic Materials,Stock
+ICLR,Healthcare,Stock
+ICL.TA,Other,Stock
+ICPT,Healthcare,Stock
+ICUI,Healthcare,Stock
+IDA,Utilities,Stock
+IDCC,Technology,Stock
+IDN,Technology,Stock
+IDP.DE,Healthcare,Stock
+IDXX,Healthcare,Stock
+IDYA,Technology,Stock
+IE,Basic Materials,Stock
+IEX,Industrials,Stock
+IFF,Basic Materials,Stock
+IFRX,Technology,Stock
+IGC,Healthcare,Stock
+IGMS,Technology,Stock
+IGT,Other,Stock
+IGV,Other,ETF
+IHG,Consumer Cyclical,Stock
+IHRT,Communication Services,Stock
+IHS,Communication Services,Stock
+III,Technology,Stock
+IIIV,Technology,Stock
+IIPR,Real Estate,Stock
+IKT,Technology,Stock
+ILMN,Healthcare,Stock
+ILU.DE,Other,Stock
+IMAB,Other,Stock
+IMAX,Communication Services,Stock
+IMCR,Technology,Stock
+IMGN,Other,Stock
+IMG.TO,Other,Stock
+IMMP,Technology,Stock
+IMMR,Technology,Stock
+IMNN,Technology,Stock
+IMRX,Technology,Stock
+IMSR,Industrials,Stock
+IMVT,Technology,Stock
+IMXI,Financial Services,Stock
+INAB,Technology,Stock
+INCY,Healthcare,Stock
+INDB,Financial Services,Stock
+INDI,Technology,Stock
+INDP,Technology,Stock
+INDV,Healthcare,Stock
+INFA,Technology,Stock
+INFY,Technology,Stock
+INFY.BO,Other,Stock
+INGM,Utilities,Stock
+INGN,Healthcare,Stock
+INGR,Consumer Defensive,Stock
+INKT,Technology,Stock
+INL.DE,Technology,Stock
+INL.F,Technology,Stock
+INMB,Technology,Stock
+INMD,Healthcare,Stock
+INO,Technology,Stock
+INOD,Industrials,Stock
+INP.DE,Other,Stock
+INR,Energy,Stock
+INSE,Consumer Cyclical,Stock
+INSG,Communication Services,Stock
+INSM,Healthcare,Stock
+INSP,Healthcare,Stock
+INST,Technology,Stock
+INSW,Energy,Stock
+INTA,Technology,Stock
+INTC,Technology,Stock
+INTR,Financial Services,Stock
+INTS,Technology,Stock
+INTT,Technology,Stock
+INTU,Technology,Stock
+INTZ,Technology,Stock
+INVA,Healthcare,Stock
+INVE,Utilities,Stock
+INVH,Real Estate,Stock
+INVZ,Utilities,Stock
+INZY,Technology,Stock
+IOBT,Technology,Stock
+IONQ,Technology,Stock
+IONS,Healthcare,Stock
+IOSP,Basic Materials,Stock
+IOT,Technology,Stock
+IOVA,Technology,Stock
+IP,Consumer Cyclical,Stock
+IPAR,Consumer Defensive,Stock
+IPG,Communication Services,Stock
+IPGP,Technology,Stock
+IPHA,Technology,Stock
+IPI,Basic Materials,Stock
+IPSC,Technology,Stock
+IPWR,Technology,Stock
+IPX,Basic Materials,Stock
+IQ,Communication Services,Stock
+IQV,Healthcare,Stock
+IR,Industrials,Stock
+IRBT,Consumer Defensive,Stock
+IRDM,Communication Services,Stock
+IREN,Technology,Stock
+IRM,Real Estate,Stock
+IRON,Technology,Stock
+IRT,Real Estate,Stock
+IRTC,Healthcare,Stock
+IRWD,Technology,Stock
+ISRG,Healthcare,Stock
+ISSC,Industrials,Stock
+ISTR,Financial Services,Stock
+IT,Technology,Stock
+ITCI,Healthcare,Stock
+ITGR,Healthcare,Stock
+ITRI,Utilities,Stock
+ITRM,Healthcare,Stock
+ITT,Industrials,Stock
+ITUB,Financial Services,Stock
+ITU.DE,Other,Stock
+ITW,Industrials,Stock
+IVA,Technology,Stock
+IVAC,Technology,Stock
+IVT,Real Estate,Stock
+IVVD,Technology,Stock
+IVZ,Financial Services,Stock
+IWM,Other,ETF
+J,Industrials,Stock
+JACK,Consumer Cyclical,Stock
+JAMF,Technology,Stock
+JANX,Technology,Stock
+JAZZ,Healthcare,Stock
+JBGS,Real Estate,Stock
+JBHT,Industrials,Stock
+JBI,Industrials,Stock
+JBIO,Technology,Stock
+JBL,Technology,Stock
+JBLU,Industrials,Stock
+JBS,Consumer Defensive,Stock
+JBTM,Industrials,Stock
+JCI,Industrials,Stock
+JD,Consumer Cyclical,Stock
+JEF,Financial Services,Stock
+JELD,Industrials,Stock
+JHG,Financial Services,Stock
+JHX,Industrials,Stock
+JJSF,Consumer Defensive,Stock
+JKHY,Financial Services,Stock
+JKS,Technology,Stock
+JLL,Real Estate,Stock
+JM2.DE,Other,Stock
+JMIA,Consumer Cyclical,Stock
+JNJ,Healthcare,Stock
+JNJ.DE,Other,Stock
+JNP.DE,Technology,Stock
+JNPR,Technology,Stock
+JOBY,Industrials,Stock
+JPM,Financial Services,Stock
+JRVR,Financial Services,Stock
+JSPR,Technology,Stock
+JWN,Consumer Cyclical,Stock
+JXN,Financial Services,Stock
+JYNT,Healthcare,Stock
+K,Consumer Defensive,Stock
+KAI,Industrials,Stock
+KALA,Technology,Stock
+KALU,Basic Materials,Stock
+KALV,Technology,Stock
+KAR,Other,Stock
+KARO,Technology,Stock
+KBDC,Financial Services,Stock
+KBH,Consumer Cyclical,Stock
+KBR,Industrials,Stock
+KC,Technology,Stock
+KD,Technology,Stock
+KDP,Consumer Defensive,Stock
+KE,Utilities,Stock
+KEL.DE,Other,Stock
+KELYA,Industrials,Stock
+KEX,Industrials,Stock
+KEY,Financial Services,Stock
+KEYS,Utilities,Stock
+KFRC,Industrials,Stock
+KFY,Industrials,Stock
+KGC,Other,Stock
+KGS,Energy,Stock
+KHC,Consumer Defensive,Stock
+KHNZ.DE,Other,Stock
+KIDS,Healthcare,Stock
+KIM,Real Estate,Stock
+KIN2.DE,Other,Stock
+KKR,Financial Services,Stock
+KLAC,Technology,Stock
+KLA.DE,Other,Stock
+KLC,Consumer Cyclical,Stock
+KLIC,Technology,Stock
+KLRS,Technology,Stock
+KLTR,Technology,Stock
+KMB,Consumer Defensive,Stock
+KMDA,Technology,Stock
+KMI,Energy,Stock
+KMPR,Financial Services,Stock
+KMT,Industrials,Stock
+KMTS,Healthcare,Stock
+KMX,Consumer Cyclical,Stock
+KMY.DE,Other,Stock
+KN,Utilities,Stock
+KNF,Industrials,Stock
+KNSA,Technology,Stock
+KNSL,Financial Services,Stock
+KNTK,Energy,Stock
+KNX,Industrials,Stock
+KO,Consumer Defensive,Stock
+KOD,Technology,Stock
+KOF,Consumer Defensive,Stock
+KOPN,Technology,Stock
+KOS,Energy,Stock
+KOS.L,Other,Stock
+KPRX,Healthcare,Stock
+KPTI,Technology,Stock
+KR,Consumer Defensive,Stock
+KRC,Real Estate,Stock
+KRDI.TA,Other,Stock
+KREF,Real Estate,Stock
+KRG,Real Estate,Stock
+KRMD,Healthcare,Stock
+KRMN,Industrials,Stock
+KRNT,Industrials,Stock
+KRON,Technology,Stock
+KROS,Technology,Stock
+KRP,Energy,Stock
+KRRO,Technology,Stock
+KRT,Industrials,Stock
+KRUS,Consumer Cyclical,Stock
+KRYS,Technology,Stock
+KSS,Consumer Cyclical,Stock
+K.SW,Other,Stock
+KTB,Consumer Cyclical,Stock
+KTF.DE,Other,Stock
+K.TO,Other,Stock
+KTOS,Industrials,Stock
+KTRA,Other,Stock
+KURA,Technology,Stock
+KVHI,Communication Services,Stock
+KVUE,Consumer Defensive,Stock
+KVYO,Technology,Stock
+KW,Real Estate,Stock
+KWR,Basic Materials,Stock
+KYMR,Technology,Stock
+KYNB,Technology,Stock
+KYTX,Technology,Stock
+KZIA,Technology,Stock
+KZR,Technology,Stock
+L3H.F,Other,Stock
+LAAC,Other,Stock
+LAB,Healthcare,Stock
+LABP,Other,Stock
+LAC,Basic Materials,Stock
+LAC.TO,Other,Stock
+LAD,Energy,Stock
+LADR,Real Estate,Stock
+LAR.TO,Other,Stock
+LASR,Utilities,Stock
+LAUR,Consumer Cyclical,Stock
+LAW,Technology,Stock
+LAZ,Financial Services,Stock
+LAZR,Consumer Cyclical,Stock
+LAZRQ,Consumer Cyclical,Stock
+LAZY,Other,Stock
+LB,Energy,Stock
+LBRT,Energy,Stock
+LBTYA,Communication Services,Stock
+LC,Financial Services,Stock
+LCID,Consumer Cyclical,Stock
+LCII,Consumer Cyclical,Stock
+LCR.DE,Other,Stock
+LCUT,Consumer Defensive,Stock
+LDI,Financial Services,Stock
+LDOS,Industrials,Stock
+LDTC,Technology,Stock
+LE,Consumer Cyclical,Stock
+LEA,Consumer Cyclical,Stock
+LECO,Industrials,Stock
+LEGH,Consumer Defensive,Stock
+LEGN,Technology,Stock
+LEN,Consumer Cyclical,Stock
+LESL,Consumer Cyclical,Stock
+LEU,Energy,Stock
+LEVI,Consumer Cyclical,Stock
+LFLY,Communication Services,Stock
+LFMD,Healthcare,Stock
+LFUS,Utilities,Stock
+LGCY,Consumer Cyclical,Stock
+LGIH,Consumer Defensive,Stock
+LGN,Industrials,Stock
+LGND,Healthcare,Stock
+LGO,Basic Materials,Stock
+LGVN,Technology,Stock
+LH,Healthcare,Stock
+LHX,Industrials,Stock
+LI,Consumer Cyclical,Stock
+LIAN,Other,Stock
+LIANY,Technology,Stock
+LIF,Technology,Stock
+LII,Industrials,Stock
+LILA,Communication Services,Stock
+LILM,Other,Stock
+LIN,Basic Materials,Stock
+LINC,Consumer Cyclical,Stock
+LIN.DE,Other,Stock
+LINE,Real Estate,Stock
+LION,Communication Services,Stock
+LITE,Technology,Stock
+LIVN,Healthcare,Stock
+LKFN,Financial Services,Stock
+LKQ,Consumer Cyclical,Stock
+LL,Consumer Cyclical,Stock
+LLAP,Industrials,Stock
+LLY,Healthcare,Stock
+LLY.DE,Other,Stock
+LLY.SW,Other,Stock
+LMAT,Healthcare,Stock
+LMFA,Technology,Stock
+LMND,Financial Services,Stock
+LMNR,Consumer Defensive,Stock
+LMT,Industrials,Stock
+LMT.BA,Other,Stock
+LMT.MX,Other,Stock
+LMT.SW,Other,Stock
+LNC,Financial Services,Stock
+LNG,Energy,Stock
+LNN,Industrials,Stock
+LNT,Utilities,Stock
+LNTH,Healthcare,Stock
+LNW,Consumer Cyclical,Stock
+LOAR,Industrials,Stock
+LOB,Financial Services,Stock
+LOGI,Technology,Stock
+LOGN.SW,Other,Stock
+LOMA,Industrials,Stock
+LOM.DE,Other,Stock
+LONA,Healthcare,Stock
+LOPE,Consumer Cyclical,Stock
+LOW,Consumer Cyclical,Stock
+LPG,Energy,Stock
+LPLA,Financial Services,Stock
+LPLA.L,Other,Stock
+LPRO,Financial Services,Stock
+LPSN,Technology,Stock
+LPSN.TA,Other,Stock
+LPTH,Utilities,Stock
+LPTX,Other,Stock
+LPX,Basic Materials,Stock
+LQDA,Healthcare,Stock
+LRCX,Technology,Stock
+LRCX.BA,Other,Stock
+LRMR,Technology,Stock
+LRN,Consumer Cyclical,Stock
+LSCC,Technology,Stock
+LSF,Consumer Defensive,Stock
+LSPD,Technology,Stock
+LSPD.TO,Other,Stock
+LSTR,Industrials,Stock
+LSXMA,Communication Services,Stock
+LTH,Consumer Cyclical,Stock
+LTHM,Other,Stock
+LTRX,Communication Services,Stock
+LU,Financial Services,Stock
+LU2.DE,Other,Stock
+LUCD,Healthcare,Stock
+LULU,Consumer Cyclical,Stock
+LUMN,Communication Services,Stock
+LUMO,Technology,Stock
+LUNG,Healthcare,Stock
+LUNMF,Basic Materials,Stock
+LUNR,Industrials,Stock
+LUN.TO,Other,Stock
+LUV,Industrials,Stock
+LUXE,Consumer Cyclical,Stock
+LVMHF,Consumer Cyclical,Stock
+LVMUY,Consumer Cyclical,Stock
+LVRO,Industrials,Stock
+LVROF,Other,Stock
+LVS,Consumer Cyclical,Stock
+LW,Consumer Defensive,Stock
+LWAY,Consumer Defensive,Stock
+LX,Financial Services,Stock
+LXEO,Technology,Stock
+LXP,Real Estate,Stock
+LXU,Basic Materials,Stock
+LY0.DE,Other,Stock
+LYB,Basic Materials,Stock
+LYEL,Technology,Stock
+LYFT,Technology,Stock
+LYG,Financial Services,Stock
+LYTS,Utilities,Stock
+LYV,Communication Services,Stock
+LZ,Industrials,Stock
+M,Consumer Cyclical,Stock
+M4I.DE,Other,Stock
+MA,Financial Services,Stock
+MAA,Real Estate,Stock
+MA.BA,Other,Stock
+MAC,Real Estate,Stock
+MAG,Basic Materials,Stock
+MAGN,Basic Materials,Stock
+MAG.TO,Other,Stock
+MAIN,Financial Services,Stock
+MAJE.L,Other,Stock
+MAMA,Consumer Defensive,Stock
+MAN,Industrials,Stock
+MANH,Technology,Stock
+MAR,Consumer Cyclical,Stock
+MARA,Technology,Stock
+MARA.MX,Other,Stock
+MAS,Industrials,Stock
+MASI,Healthcare,Stock
+MAT,Consumer Cyclical,Stock
+MATX,Industrials,Stock
+MAX,Communication Services,Stock
+MAXN,Technology,Stock
+MBC,Industrials,Stock
+MBI,Financial Services,Stock
+MBIN,Financial Services,Stock
+MBINN,Financial Services,Stock
+MBLY,Consumer Cyclical,Stock
+MBOT,Healthcare,Stock
+MBRX,Technology,Stock
+MBUU,Consumer Cyclical,Stock
+MBWM,Financial Services,Stock
+MC,Financial Services,Stock
+MCD,Consumer Cyclical,Stock
+MCD.BA,Other,Stock
+MCFT,Consumer Cyclical,Stock
+MCHP,Technology,Stock
+MCK,Healthcare,Stock
+MCO,Financial Services,Stock
+MCRB,Technology,Stock
+MCRI,Consumer Cyclical,Stock
+MCW,Consumer Cyclical,Stock
+MCY,Financial Services,Stock
+MD,Healthcare,Stock
+MDB,Technology,Stock
+MDC,Other,Stock
+MDCX,Technology,Stock
+MDGL,Technology,Stock
+MDLZ,Consumer Defensive,Stock
+MDO.DE,Other,Stock
+MDT,Healthcare,Stock
+MDU,Utilities,Stock
+MDWD,Healthcare,Stock
+MDXG,Technology,Stock
+MDXH,Technology,Stock
+MEC,Industrials,Stock
+MED,Consumer Defensive,Stock
+MEDP,Healthcare,Stock
+MEG,Industrials,Stock
+MELI,Consumer Cyclical,Stock
+MEOH,Other,Stock
+MESO,Technology,Stock
+MET,Financial Services,Stock
+META,Communication Services,ETF
+META.L,Other,Stock
+META.NE,Other,Stock
+METC,Basic Materials,Stock
+MFA,Real Estate,Stock
+MFC,Financial Services,Stock
+MFIC,Financial Services,Stock
+MGA,Other,Stock
+MGEE,Utilities,Stock
+MGG.F,Other,Stock
+MGM,Consumer Cyclical,Stock
+MGNI,Communication Services,Stock
+MGNX,Technology,Stock
+MGPI,Consumer Defensive,Stock
+MGRC,Industrials,Stock
+MG.TO,Other,Stock
+MGTX,Technology,Stock
+MGY,Energy,Stock
+MHK,Consumer Cyclical,Stock
+MHO,Consumer Defensive,Stock
+MIAX,Financial Services,Stock
+MIDD,Industrials,Stock
+MIR,Utilities,Stock
+MIRA,Healthcare,Stock
+MIRM,Technology,Stock
+MIST,Healthcare,Stock
+MIXT,Other,Stock
+MKC,Consumer Defensive,Stock
+MKSI,Technology,Stock
+MKTW,Financial Services,Stock
+MKTX,Financial Services,Stock
+MLAB,Healthcare,Stock
+MLB1.DE,Other,Stock
+MLCO,Consumer Cyclical,Stock
+MLM,Basic Materials,Stock
+MLNK,Technology,Stock
+MLTX,Technology,Stock
+MLYS,Technology,Stock
+MMC,Other,Stock
+MMM,Industrials,Stock
+MMM.DE,Other,Stock
+MMM.SW,Other,Stock
+MMP,Energy,Stock
+MMSI,Healthcare,Stock
+MNDY,Technology,Stock
+MNKD,Technology,Stock
+MNMD,Other,Stock
+MNPR,Technology,Stock
+MNR,Energy,Stock
+MNRO,Consumer Cyclical,Stock
+MNSO,Consumer Cyclical,Stock
+MNST,Consumer Defensive,Stock
+MNTN,Communication Services,Stock
+MNTN.L,Other,Stock
+MO,Consumer Defensive,Stock
+MOD,Industrials,Stock
+MODG,Other,Stock
+MODV,Healthcare,Stock
+MOGO,Financial Services,Stock
+MOH,Healthcare,Stock
+MOMO,Communication Services,Stock
+MOND,Consumer Cyclical,Stock
+MOR,Other,Stock
+MOR.DE,Other,Stock
+MOR.SW,Other,Stock
+MOS,Basic Materials,Stock
+MOV,Consumer Cyclical,Stock
+MP,Basic Materials,Stock
+MPC,Energy,Stock
+MPLX,Energy,Stock
+MPN.DE,Other,Stock
+MPT,Real Estate,Stock
+MPW,Other,Stock
+MPWR,Technology,Stock
+MQ,Financial Services,Stock
+MRAM,Technology,Stock
+MRC,Industrials,Stock
+MRCY,Industrials,Stock
+MREO,Technology,Stock
+MRK,Healthcare,Stock
+MRK.PA,Other,Stock
+MRNA,Healthcare,Stock
+MRNS,Healthcare,Stock
+MRO,Energy,Stock
+MROIL.BR,Energy,Stock
+MRSH,Financial Services,Stock
+MRSN,Technology,Stock
+MRT,Industrials,Stock
+MRTN,Industrials,Stock
+MRTX,Other,Stock
+MRUS,Technology,Stock
+MRVI,Healthcare,Stock
+MRVL,Technology,Stock
+MRX,Financial Services,Stock
+MS,Financial Services,Stock
+MSB.AX,Other,Stock
+MSCI,Industrials,Stock
+MSDL,Financial Services,Stock
+MSEX,Utilities,Stock
+MSF.BR,Other,Stock
+MSF.DE,Other,Stock
+MSF.F,Other,Stock
+MSFT,Technology,Stock
+MSFT.NE,Other,Stock
+MSGE,Communication Services,Stock
+MSGS,Communication Services,Stock
+MSI,Technology,Stock
+MSIF,Financial Services,Stock
+MSN.DE,Other,Stock
+MSTR,Technology,Stock
+MT,Other,Stock
+MT.AS,Other,Stock
+MTB,Financial Services,Stock
+MTCH,Communication Services,Stock
+MTD,Healthcare,Stock
+MTDR,Energy,Stock
+MTE.DE,Technology,Stock
+MTG,Financial Services,Stock
+MTH,Consumer Cyclical,Stock
+MTLA.DE,Other,Stock
+MTN,Consumer Cyclical,Stock
+MTRN,Basic Materials,Stock
+MTSI,Technology,Stock
+MTS.MC,Other,Stock
+MTVA,Technology,Stock
+MTW,Industrials,Stock
+MTX,Basic Materials,Stock
+MTZ,Industrials,Stock
+MU,Technology,Stock
+MUR,Energy,Stock
+MUSA,Consumer Cyclical,Stock
+MUX,Basic Materials,Stock
+MVBF,Financial Services,Stock
+MVST,Industrials,Stock
+MX,Technology,Stock
+MXL,Technology,Stock
+MX.TO,Other,Stock
+MYFW,Financial Services,Stock
+MYGN,Healthcare,Stock
+MYNZ,Other,Stock
+MYO,Healthcare,Stock
+MYPS,Communication Services,Stock
+MYRG,Industrials,Stock
+N3IA.F,Other,Stock
+NABL,Technology,Stock
+NAGE,Consumer Defensive,Stock
+NAMS,Technology,Stock
+NAPA,Consumer Defensive,Stock
+NARI,Healthcare,Stock
+NAT,Energy,Stock
+NATL,Financial Services,Stock
+NATR,Consumer Defensive,Stock
+NAUT,Healthcare,Stock
+NAVI,Financial Services,Stock
+NBIS,Technology,Stock
+NBIX,Healthcare,Stock
+NBR,Energy,Stock
+NBTB,Financial Services,Stock
+NBY,Healthcare,Stock
+NCB.DE,Financial Services,Stock
+NCLH,Consumer Cyclical,Stock
+NCMI,Communication Services,Stock
+NCNO,Technology,Stock
+NCSYF,Technology,Stock
+NDAQ,Financial Services,Stock
+NDLS,Consumer Cyclical,Stock
+NDRA,Healthcare,Stock
+NDSN,Industrials,Stock
+NE,Energy,Stock
+NEAR,Other,Crypto
+NEE,Utilities,Stock
+NEM,Basic Materials,Stock
+NEO,Healthcare,Stock
+NEP,Other,Stock
+NET,Technology,Stock
+NEUE,Healthcare,Stock
+NEWP,Basic Materials,Stock
+NEWR,Technology,Stock
+NEX,Energy,Stock
+NEXA,Basic Materials,Stock
+NEXCF,Technology,Stock
+NEXN,Communication Services,Stock
+NEXT,Energy,Stock
+NFC.DE,Communication Services,Stock
+NFE,Energy,Stock
+NFG,Utilities,Stock
+NFLX,Communication Services,Stock
+NFLX.NE,Other,Stock
+NFS.DE,Industrials,Stock
+NG,Basic Materials,Stock
+NGG,Utilities,Stock
+NGM,Other,Stock
+NGNE,Technology,Stock
+NGT.TO,Basic Materials,Stock
+NGVT,Basic Materials,Stock
+NI,Utilities,Stock
+NICE,Technology,Stock
+NICE.TA,Other,Stock
+NIMC,Other,Stock
+NIO,Other,Stock
+NJR,Utilities,Stock
+NKE,Consumer Cyclical,Stock
+NKE.BA,Other,Stock
+NKE.DE,Consumer Cyclical,Stock
+NKE.NE,Other,Stock
+NKTR,Healthcare,Stock
+NKTX,Technology,Stock
+NLST,Utilities,Stock
+NLY,Real Estate,Stock
+NMG,Basic Materials,Stock
+NMIH,Financial Services,Stock
+NMM.DE,Basic Materials,Stock
+NMRA,Healthcare,Stock
+NMRK,Real Estate,Stock
+NNN,Real Estate,Stock
+NNOX,Healthcare,Stock
+NOAH,Financial Services,Stock
+NOC,Industrials,Stock
+NOG,Energy,Stock
+NOK,Other,Stock
+NOMD,Consumer Defensive,Stock
+NOTV,Healthcare,Stock
+NOV,Energy,Stock
+NOVA,Utilities,Stock
+NOVT,Utilities,Stock
+NOW,Technology,Stock
+NP,Financial Services,Stock
+NPCE,Healthcare,Stock
+NPI.TO,Other,Stock
+NPO,Industrials,Stock
+NPWR,Utilities,Stock
+NRA.DE,Other,Stock
+NRDS,Financial Services,Stock
+NRDY,Consumer Cyclical,Stock
+NRG,Utilities,Stock
+NRGV,Utilities,Stock
+NRIX,Technology,Stock
+NRXP,Healthcare,Stock
+NS,Other,Stock
+NSA,Real Estate,Stock
+NSC,Industrials,Stock
+NSIT,Utilities,Stock
+NSRGY,Consumer Defensive,Stock
+NSSC,Utilities,Stock
+NTA.DE,Technology,Stock
+NTAP,Technology,Stock
+NTES,Communication Services,Stock
+NTH.DE,Other,Stock
+NTLA,Healthcare,Stock
+NTNX,Technology,Stock
+NTR,Other,Stock
+NTRA,Healthcare,Stock
+NTRS,Financial Services,Stock
+NTR.TO,Other,Stock
+NTST,Real Estate,Stock
+NU,Financial Services,Stock
+NUE,Basic Materials,Stock
+NUVB,Healthcare,Stock
+NUVL,Technology,Stock
+NVAX,Technology,Stock
+NVCR,Healthcare,Stock
+NVCT,Technology,Stock
+NVDA,Technology,Stock
+NVDA.NE,Other,Stock
+NVD.DE,Technology,Stock
+NVD.F,Technology,Stock
+NVEE,Industrials,Stock
+NVEI,Financial Services,Stock
+NVGS,Energy,Stock
+NVMI,Technology,Stock
+NVO,Healthcare,Stock
+NVR,Consumer Defensive,Stock
+NVRO,Healthcare,Stock
+NVRO.CN,Other,Stock
+NVS,Healthcare,Stock
+NVST,Healthcare,Stock
+NVT,Utilities,Stock
+NVTA,Other,Stock
+NVTS,Technology,Stock
+NVV1.F,Other,Stock
+NWE,Utilities,Stock
+NWL,Consumer Defensive,Stock
+NWS,Communication Services,Stock
+NWSA,Communication Services,Stock
+NWT.DE,Financial Services,Stock
+NX,Industrials,Stock
+NXPI,Technology,Stock
+NXRT,Real Estate,Stock
+NXST,Communication Services,Stock
+NXT,Utilities,Stock
+NXTC,Technology,Stock
+NYAX,Utilities,Stock
+NYCB,Financial Services,Stock
+NYT,Communication Services,Stock
+NYXH,Healthcare,Stock
+O,Real Estate,Stock
+OABI,Healthcare,Stock
+OB,Other,Stock
+OBDC,Financial Services,Stock
+OBIO,Healthcare,Stock
+OBK,Financial Services,Stock
+OBNK,Other,Stock
+OC,Industrials,Stock
+OCFC,Financial Services,Stock
+OCGN,Technology,Stock
+OCS,Healthcare,Stock
+OCSL,Financial Services,Stock
+OCUL,Healthcare,Stock
+ODD,Consumer Defensive,Stock
+ODFL,Industrials,Stock
+ODP,Consumer Cyclical,Stock
+ODYS,Healthcare,Stock
+OEC,Basic Materials,Stock
+OESX,Utilities,Stock
+OFG,Financial Services,Stock
+OFIX,Healthcare,Stock
+OGE,Utilities,Stock
+OGN,Healthcare,Stock
+OGS,Utilities,Stock
+OHI,Real Estate,Stock
+OI,Consumer Cyclical,Stock
+OIS,Energy,Stock
+OKE,Energy,Stock
+OKLO,Utilities,Stock
+OKTA,Technology,Stock
+OKYO,Technology,Stock
+OLED,Technology,Stock
+OLK,Healthcare,Stock
+OLLI,Consumer Cyclical,Stock
+OLMA,Technology,Stock
+OLN,Basic Materials,Stock
+OLO,Technology,Stock
+OLPX,Consumer Defensive,Stock
+OM,Healthcare,Stock
+OMAB,Industrials,Stock
+OMC,Communication Services,Stock
+OMCL,Healthcare,Stock
+OMDA,Healthcare,Stock
+OMF,Financial Services,Stock
+ON,Technology,Stock
+ONB,Financial Services,Stock
+ONC,Technology,Stock
+ONDS,Communication Services,Stock
+ONEW,Consumer Cyclical,Stock
+ONIT,Financial Services,Stock
+ONON,Other,Stock
+ONT,Industrials,Stock
+ONTO,Technology,Stock
+ONTX,Other,Stock
+OOMA,Technology,Stock
+OPAD,Real Estate,Stock
+OPAL,Energy,Stock
+OPC.DE,Energy,Stock
+OPCH,Healthcare,Stock
+OPEN,Real Estate,Stock
+OPFI,Financial Services,Stock
+OPGN,Technology,Stock
+OPITS,Real Estate,Stock
+OPK,Healthcare,Stock
+OPLN,Industrials,Stock
+ORA,Utilities,Stock
+ORAN,Communication Services,Stock
+ORA.TA,Other,Stock
+ORC.DE,Technology,Stock
+ORCL,Technology,Stock
+ORCL.SW,Technology,Stock
+ORGO,Technology,Stock
+ORI,Financial Services,Stock
+ORIC,Technology,Stock
+ORLY,Consumer Cyclical,Stock
+ORN,Industrials,Stock
+OR.TO,Other,Stock
+OS,Technology,Stock
+OSBC,Financial Services,Stock
+OSCR,Financial Services,Stock
+OSG,Financial Services,Stock
+OSK,Industrials,Stock
+OSPN,Technology,Stock
+OSS,Technology,Stock
+OSTX,Technology,Stock
+OSW,Consumer Cyclical,Stock
+OTEX,Technology,Stock
+OTEX.TO,Other,Stock
+OTF,Financial Services,Stock
+OTIS,Industrials,Stock
+OTLK,Technology,Stock
+OTLY,Consumer Defensive,Stock
+OUST,Utilities,Stock
+OUT,Real Estate,Stock
+OVID,Technology,Stock
+OVV,Energy,Stock
+OVV.TO,Other,Stock
+OWL,Financial Services,Stock
+OXM,Consumer Cyclical,Stock
+OXY,Energy,Stock
+OZK,Financial Services,Stock
+PA9.DE,Other,Stock
+PAA,Energy,Stock
+PAASF,Basic Materials,Stock
+PAAS.TO,Other,Stock
+PAC,Industrials,Stock
+PACB,Healthcare,Stock
+PACS,Healthcare,Stock
+PACW,Other,Stock
+PACWP,Other,Stock
+PAE.DE,Industrials,Stock
+PAG,Consumer Cyclical,Stock
+PAGP,Energy,Stock
+PAGS,Financial Services,Stock
+PAHC,Healthcare,Stock
+PAL,Industrials,Stock
+PALI,Technology,Stock
+PAM,Utilities,Stock
+PANW,Technology,Stock
+PAPL,Financial Services,Stock
+PAR,Technology,Stock
+PARA,Technology,Stock
+PARAA,Communication Services,Stock
+PARR,Energy,Stock
+PASG,Technology,Stock
+PATH,Technology,Stock
+PATK,Consumer Cyclical,Stock
+PAX,Financial Services,Stock
+PAY,Financial Services,Stock
+PAYC,Technology,Stock
+PAYO,Financial Services,Stock
+PAYS,Financial Services,Stock
+PAYX,Industrials,Stock
+PB,Financial Services,Stock
+PBF,Energy,Stock
+PBH,Healthcare,Stock
+PBR,Other,Stock
+PCAR,Industrials,Stock
+PCE1.DE,Other,Stock
+PCG,Utilities,Stock
+PCH,Real Estate,Stock
+PCOR,Technology,Stock
+PCRX,Healthcare,Stock
+PCSA,Healthcare,Stock
+PCTY,Technology,Stock
+PCVX,Technology,Stock
+PCX.DE,Other,Stock
+PD,Technology,Stock
+PDCO,Healthcare,Stock
+PDD,Consumer Cyclical,Stock
+PDEX,Healthcare,Stock
+PDM,Real Estate,Stock
+PDS,Energy,Stock
+PDSB,Technology,Stock
+PEAK,Real Estate,Stock
+PEB,Real Estate,Stock
+PECO,Real Estate,Stock
+PEG,Utilities,Stock
+PEGA,Technology,Stock
+PEN,Healthcare,Stock
+PENG,Technology,Stock
+PENN,Consumer Cyclical,Stock
+PEO.DE,Other,Stock
+PEP,Consumer Defensive,Stock
+PEP.DE,Other,Stock
+PEPG,Technology,Stock
+PEP.SW,Other,Stock
+PERI,Communication Services,Stock
+PETR3.SA,Other,Stock
+PETR4.SA,Other,Stock
+PFE,Healthcare,Stock
+PFE.DE,Other,Stock
+PFE.F,Other,Stock
+PFG,Financial Services,Stock
+PFGC,Consumer Cyclical,Stock
+PFLT,Financial Services,Stock
+PFS,Financial Services,Stock
+PFSI,Financial Services,Stock
+PG,Consumer Defensive,Stock
+PGEN,Technology,Stock
+PGNY,Healthcare,Stock
+PGR,Financial Services,Stock
+PGRE,Real Estate,Stock
+PGRU,Communication Services,Stock
+PGY,Technology,Stock
+PH,Industrials,Stock
+PHAT,Healthcare,Stock
+PHG,Healthcare,Stock
+PHGE,Technology,Stock
+PHIO,Technology,Stock
+PHM,Consumer Cyclical,Stock
+PHM7.DE,Other,Stock
+PHR,Healthcare,Stock
+PHUN,Technology,Stock
+PHVS,Healthcare,Stock
+PHX,Energy,Stock
+PI,Technology,Stock
+PII,Industrials,Stock
+PINE,Real Estate,Stock
+PINS,Communication Services,Stock
+PIPR,Financial Services,Stock
+PJT,Financial Services,Stock
+PK,Real Estate,Stock
+PKG,Consumer Cyclical,Stock
+PKOH,Industrials,Stock
+PL,Industrials,Stock
+PLAY,Consumer Cyclical,Stock
+PLD,Real Estate,Stock
+PLDGP,Real Estate,Stock
+PLL,Basic Materials,Stock
+PLMR,Financial Services,Stock
+PLNT,Consumer Cyclical,Stock
+PLPC,Utilities,Stock
+PLRX,Healthcare,Stock
+PLTK,Communication Services,Stock
+PLTR,Technology,Stock
+PLUG,Utilities,Stock
+PLUN.DE,Other,Stock
+PLUN.F,Other,Stock
+PLX,Technology,Stock
+PLXS,Utilities,Stock
+PLYA,Consumer Cyclical,Stock
+PLYM,Real Estate,Stock
+PM,Consumer Defensive,Stock
+PMI.SW,Other,Stock
+PMN,Technology,Stock
+PMT,Real Estate,Stock
+PMTA.DE,Other,Stock
+PMTS,Technology,Stock
+PMVP,Technology,Stock
+PNC,Financial Services,Stock
+PNFP,Financial Services,Stock
+PNM,Other,Stock
+PNNT,Financial Services,Stock
+PNR,Industrials,Stock
+PNTG,Healthcare,Stock
+PNW,Utilities,Stock
+PO0.F,Other,Stock
+PODD,Healthcare,Stock
+POET,Technology,Stock
+POH1.DE,Other,Stock
+POOL,Consumer Cyclical,Stock
+POR,Utilities,Stock
+POST,Consumer Defensive,Stock
+POWI,Technology,Stock
+PPBI,Financial Services,Stock
+PPC,Consumer Defensive,Stock
+PPG,Basic Materials,Stock
+PPL,Utilities,Stock
+PPTA,Basic Materials,Stock
+PR,Energy,Stock
+PRA,Financial Services,Stock
+PRAA,Financial Services,Stock
+PRAX,Technology,Stock
+PRCH,Technology,Stock
+PRCT,Healthcare,Stock
+PRDO,Consumer Cyclical,Stock
+PRE,Healthcare,Stock
+PRG,Financial Services,Stock
+PRG.DE,Other,Stock
+PRGS,Technology,Stock
+PRHI,Financial Services,Stock
+PRI,Financial Services,Stock
+PRIM,Industrials,Stock
+PRKS,Consumer Cyclical,Stock
+PRLB,Industrials,Stock
+PRLD,Technology,Stock
+PRM,Basic Materials,Stock
+PRMB,Consumer Defensive,Stock
+PRME,Technology,Stock
+PRMW,Consumer Defensive,Stock
+PRN.TO,Other,Stock
+PRO,Technology,Stock
+PROF,Healthcare,Stock
+PROK,Technology,Stock
+PROM,Communication Services,Stock
+PRPL,Consumer Defensive,Stock
+PRQR,Technology,Stock
+PRTA,Technology,Stock
+PRTG,Other,Stock
+PRTS,Consumer Cyclical,Stock
+PRU,Financial Services,Stock
+PRVA,Healthcare,Stock
+PSA,Real Estate,Stock
+PSBD,Financial Services,Stock
+PSEC,Financial Services,Stock
+PSN,Industrials,Stock
+PSNL,Healthcare,Stock
+PSNY,Consumer Cyclical,Stock
+PSNYW,Consumer Cyclical,Stock
+PSTG,Technology,Stock
+PSTL,Real Estate,Stock
+PSTV,Technology,Stock
+PSX,Energy,Stock
+PTC,Technology,Stock
+PTCT,Healthcare,Stock
+PTEN,Energy,Stock
+PTGX,Technology,Stock
+PTLO,Consumer Cyclical,Stock
+PTN,Technology,Stock
+PTON,Consumer Cyclical,Stock
+PTVE,Basic Materials,Stock
+PTX.F,Other,Stock
+PUBM,Communication Services,Stock
+PUMP,Energy,Stock
+PVH,Consumer Cyclical,Stock
+PVLA,Technology,Stock
+PWP,Financial Services,Stock
+PWR,Industrials,Stock
+PWSC,Technology,Stock
+PX,Other,Stock
+PXD,Energy,Stock
+PXLW,Technology,Stock
+PYCR,Industrials,Stock
+PYPL,Financial Services,Stock
+PYXS,Technology,Stock
+PZZA,Consumer Cyclical,Stock
+QBTS,Technology,Stock
+QCI.DE,Technology,Stock
+QCOM,Technology,Stock
+QDEL,Healthcare,Stock
+QGEN,Healthcare,Stock
+QIA.DE,Other,Stock
+QLYS,Technology,Stock
+QNCX,Technology,Stock
+QNST,Communication Services,Stock
+QQQ,Financial Services,ETF
+QRVO,Technology,Stock
+QS,Consumer Cyclical,Stock
+QSR,Consumer Cyclical,Stock
+QSR.TO,Other,Stock
+QTRX,Healthcare,Stock
+QTTB,Technology,Stock
+QTWO,Technology,Stock
+QUAD,Industrials,Stock
+QUBT,Technology,Stock
+QUIK,Technology,Stock
+QURE,Technology,Stock
+QXO,Industrials,Stock
+R,Consumer Cyclical,Stock
+R35.F,Other,Stock
+R66.DE,Other,Stock
+RACE,Consumer Cyclical,Stock
+RACE.MI,Other,Stock
+RAL,Utilities,Stock
+RAMP,Technology,Stock
+RANI,Healthcare,Stock
+RAPP,Healthcare,Stock
+RAPT,Technology,Stock
+RARE,Healthcare,Stock
+RBA,Industrials,Stock
+RBA.TO,Other,Stock
+RBC,Industrials,Stock
+RBCAA,Financial Services,Stock
+RBLX,Communication Services,Stock
+RBRK,Technology,Stock
+RBSPF,Financial Services,Stock
+RBT,Other,Stock
+RC,Real Estate,Stock
+RCAT,Industrials,Stock
+RCEL,Technology,Stock
+RCKT,Technology,Stock
+RCKY,Consumer Cyclical,Stock
+RCL,Consumer Cyclical,Stock
+RCM,Healthcare,Stock
+RCMT,Industrials,Stock
+RCT,Consumer Cyclical,Stock
+RCUS,Technology,Stock
+RDDT,Technology,Stock
+RDFN,Real Estate,Stock
+RDN,Financial Services,Stock
+RDNT,Healthcare,Stock
+RDW,Industrials,Stock
+RDY,Healthcare,Stock
+REAL,Consumer Cyclical,Stock
+REE,Consumer Cyclical,Stock
+REFI,Real Estate,Stock
+REG,Real Estate,Stock
+REGN,Healthcare,Stock
+RELX,Industrials,Stock
+RELY,Financial Services,Stock
+RENT,Consumer Cyclical,Stock
+REPL,Technology,Stock
+REPX,Energy,Stock
+RES,Energy,Stock
+REVG,Industrials,Stock
+REX,Energy,Stock
+REXR,Real Estate,Stock
+REYN,Consumer Defensive,Stock
+RF,Financial Services,Stock
+RGA,Financial Services,Stock
+RGEN,Healthcare,Stock
+RGLD,Energy,Stock
+RGLS,Technology,Stock
+RGNX,Technology,Stock
+RGTI,Technology,Stock
+RH,Consumer Cyclical,Stock
+RHI,Industrials,Stock
+RHP,Real Estate,Stock
+RICK,Consumer Cyclical,Stock
+RIG,Energy,Stock
+RIGL,Technology,Stock
+RIO,Basic Materials,Stock
+RIO.AX,Other,Stock
+RIO.BA,Other,Stock
+RIO.L,Other,Stock
+RIOT,Technology,Stock
+RITM,Real Estate,Stock
+RIVN,Consumer Cyclical,Stock
+RJF,Financial Services,Stock
+RKLB,Industrials,Stock
+RKT,Financial Services,Stock
+RL,Consumer Cyclical,Stock
+RLAY,Technology,Stock
+RLI,Financial Services,Stock
+RLJ,Real Estate,Stock
+RLMD,Healthcare,Stock
+RLX,Consumer Defensive,Stock
+RLYB,Technology,Stock
+RMAX,Real Estate,Stock
+RMBL,Other,Stock
+RMBS,Technology,Stock
+RMCO,Industrials,Stock
+RMD,Healthcare,Stock
+RMD.AX,Other,Stock
+RMNI,Technology,Stock
+RN70.F,Other,Stock
+RNA,Technology,Stock
+RNAC,Technology,Stock
+RNG,Technology,Stock
+RNLX,Healthcare,Stock
+RNR,Financial Services,Stock
+RNST,Financial Services,Stock
+RNW,Utilities,Stock
+RNXT,Technology,Stock
+ROAD,Industrials,Stock
+ROBO,Other,ETF
+ROIC,Real Estate,Stock
+ROIV,Technology,Stock
+ROK,Industrials,Stock
+ROKU,Communication Services,Stock
+ROL,Industrials,Stock
+ROOT,Financial Services,Stock
+ROP,Industrials,Stock
+ROST,Consumer Cyclical,Stock
+ROVR,Other,Stock
+RPAY,Financial Services,Stock
+RPD,Technology,Stock
+RPM,Basic Materials,Stock
+RPRX,Healthcare,Stock
+RR,Industrials,Stock
+RRBI,Financial Services,Stock
+RRC,Energy,Stock
+RRGB,Consumer Cyclical,Stock
+RRR,Consumer Cyclical,Stock
+RRX,Utilities,Stock
+RSG,Industrials,Stock
+RSI,Consumer Cyclical,Stock
+RSKD,Technology,Stock
+RSMDF,Healthcare,Stock
+RSO.DE,Other,Stock
+RTNTF,Basic Materials,Stock
+RTO,Industrials,Stock
+RTX,Industrials,Stock
+RTX.BA,Other,Stock
+RUM,Communication Services,Stock
+RUN,Technology,Stock
+RVLV,Consumer Cyclical,Stock
+RVMD,Technology,Stock
+RVNC,Healthcare,Stock
+RVPH,Healthcare,Stock
+RVSB,Financial Services,Stock
+RVTY,Healthcare,Stock
+RWAY,Financial Services,Stock
+RWE.DE,Other,Stock
+RWEOY,Utilities,Stock
+RWL.DE,Other,Stock
+RWT,Real Estate,Stock
+RXO,Industrials,Stock
+RXRX,Technology,Stock
+RXST,Healthcare,Stock
+RXT,Technology,Stock
+RY,Financial Services,Stock
+RY4C.DE,Other,Stock
+RY6.DU,Other,Stock
+RYAN,Financial Services,Stock
+RYS1.DE,Other,Stock
+RYTM,Technology,Stock
+RY.TO,Other,Stock
+RZLT,Technology,Stock
+RZLV,Technology,Stock
+S,Technology,Stock
+SA,Basic Materials,Stock
+SABK,Financial Services,Stock
+SABR,Consumer Cyclical,Stock
+SABS,Technology,Stock
+SAFE,Real Estate,Stock
+SAGE,Technology,Stock
+SAH,Consumer Cyclical,Stock
+SAIA,Industrials,Stock
+SAIC,Industrials,Stock
+SAIL,Technology,Stock
+SAM,Consumer Defensive,Stock
+SAN,Financial Services,Stock
+SANA,Technology,Stock
+SAND,Basic Materials,Stock
+SAP,Technology,Stock
+SAP.DE,Other,Stock
+SARO,Industrials,Stock
+SATL,Industrials,Stock
+SATS,Communication Services,Stock
+SAVA,Other,Stock
+SAVE,Industrials,Stock
+SBAC,Real Estate,Stock
+SBCF,Financial Services,Stock
+SBDS,Consumer Cyclical,Stock
+SBGI,Communication Services,Stock
+SBH,Consumer Cyclical,Stock
+SBLK,Industrials,Stock
+SBOW,Energy,Stock
+SBRA,Real Estate,Stock
+SBSW,Basic Materials,Stock
+SBT,Financial Services,Stock
+SBUX,Consumer Cyclical,Stock
+SBUX.NE,Other,Stock
+SCCO,Basic Materials,Stock
+SCHW,Financial Services,Stock
+SCI,Consumer Cyclical,Stock
+SCLX,Healthcare,Stock
+SCS,Industrials,Stock
+SCVL,Consumer Cyclical,Stock
+SD,Energy,Stock
+SDGR,Healthcare,Stock
+SDRL,Energy,Stock
+SDXAY,Consumer Cyclical,Stock
+SE,Consumer Cyclical,Stock
+SEAT,Communication Services,Stock
+SEDG,Technology,Stock
+SEE,Consumer Cyclical,Stock
+SEER,Healthcare,Stock
+SEI,Energy,Stock
+SEIC,Financial Services,Stock
+SEM,Healthcare,Stock
+SEMR,Technology,Stock
+SENS,Healthcare,Stock
+SEPN,Healthcare,Stock
+SEVN,Real Estate,Stock
+SF,Financial Services,Stock
+SFBS,Financial Services,Stock
+SFE.DE,Other,Stock
+SFIX,Consumer Cyclical,Stock
+SFM,Consumer Cyclical,Stock
+SFNC,Financial Services,Stock
+SFST,Financial Services,Stock
+SG,Consumer Cyclical,Stock
+SGC,Consumer Cyclical,Stock
+SGEN,Other,Stock
+SGH,Other,Stock
+SGHC,Consumer Cyclical,Stock
+SGHT,Healthcare,Stock
+SGI,Consumer Defensive,Stock
+SGML,Basic Materials,Stock
+SGMO,Technology,Stock
+SGMT,Technology,Stock
+SGRY,Healthcare,Stock
+SHAK,Consumer Cyclical,Stock
+SHBI,Financial Services,Stock
+SHC,Healthcare,Stock
+SHCO,Consumer Cyclical,Stock
+SHEL,Energy,Stock
+SHEL.L,Other,Stock
+SHLS,Utilities,Stock
+SHO,Consumer Cyclical,Stock
+SHOO,Consumer Cyclical,Stock
+SHOP,Technology,Stock
+SHOP.TO,Other,Stock
+SHW,Basic Materials,Stock
+SIBN,Healthcare,Stock
+SICPQ,Financial Services,Stock
+SIDU,Industrials,Stock
+SIGI,Financial Services,Stock
+SIGIP,Financial Services,Stock
+SII.DE,Other,Stock
+SILA,Real Estate,Stock
+SILK,Healthcare,Stock
+SIMO,Technology,Stock
+SIRI,Communication Services,Stock
+SITC,Real Estate,Stock
+SITE,Industrials,Stock
+SITM,Technology,Stock
+SIX,Consumer Cyclical,Stock
+SJM,Consumer Defensive,Stock
+SJW,Other,Stock
+SKIN,Consumer Defensive,Stock
+SKT,Real Estate,Stock
+SKWD,Financial Services,Stock
+SKX,Consumer Cyclical,Stock
+SKY,Consumer Defensive,Stock
+SKYE,Technology,Stock
+SKYT,Technology,Stock
+SKYW,Industrials,Stock
+SLAB,Technology,Stock
+SLB,Energy,Stock
+SLB.PA,Other,Stock
+SLDB,Technology,Stock
+SLDP,Consumer Cyclical,Stock
+SLE,Communication Services,Stock
+SLG,Real Estate,Stock
+SLGN,Consumer Cyclical,Stock
+SLI,Basic Materials,Stock
+SLM,Financial Services,Stock
+SLMBP,Financial Services,Stock
+SLN,Technology,Stock
+SLNH,Technology,Stock
+SLNO,Technology,Stock
+SLP,Healthcare,Stock
+SLRC,Financial Services,Stock
+SLVM,Basic Materials,Stock
+SM,Energy,Stock
+SMA,Real Estate,Stock
+SMAR,Technology,Stock
+SMBK,Financial Services,Stock
+SMCI,Technology,Stock
+SMG,Basic Materials,Stock
+SMMT,Technology,Stock
+SMPL,Consumer Defensive,Stock
+SMR,Utilities,Stock
+SMSI,Technology,Stock
+SMTC,Technology,Stock
+SMWB,Technology,Stock
+SN,Consumer Defensive,Stock
+SNA,Industrials,Stock
+SNAP,Communication Services,Stock
+SNAX,Consumer Defensive,Stock
+SNCY,Industrials,Stock
+SNDK,Technology,Stock
+SNDR,Industrials,Stock
+SNDX,Technology,Stock
+SNEJF,Consumer Defensive,Stock
+SNES,Healthcare,Stock
+SNOW,Technology,Stock
+SNPS,Technology,Stock
+SNRE,Other,Stock
+SNTI,Technology,Stock
+SNV,Financial Services,Stock
+SNX,Technology,Stock
+SNY,Healthcare,Stock
+SO,Utilities,Stock
+SOBA.DE,Communication Services,Stock
+SOBO,Energy,Stock
+SOBO.TO,Other,Stock
+SOC,Energy,Stock
+SOFI,Financial Services,Stock
+SOL,Industrials,Crypto
+SOLS,Basic Materials,Stock
+SOLV,Healthcare,Stock
+SON,Consumer Cyclical,Stock
+SONDQ,Consumer Cyclical,Stock
+SONN,Technology,Stock
+SONO,Consumer Defensive,Stock
+SONX,Healthcare,Stock
+SONY,Consumer Defensive,Stock
+SONYN.MX,Other,Stock
+SOPA,Communication Services,Stock
+SOPH,Healthcare,Stock
+SOT.DE,Other,Stock
+SOUN,Technology,Stock
+SOXX,Other,ETF
+SPB,Consumer Defensive,Stock
+SPCE,Industrials,Stock
+SPFI,Financial Services,Stock
+SPF.SW,Other,Stock
+SPG,Real Estate,Stock
+SPGI,Financial Services,Stock
+SPH,Utilities,Stock
+SPHR,Communication Services,Stock
+SPIR,Industrials,Stock
+SPLK,Technology,Stock
+SPNS,Technology,Stock
+SPOT,Communication Services,Stock
+SPPI,Other,Stock
+SPR,Industrials,Stock
+SPRB,Technology,Stock
+SPRO,Technology,Stock
+SPRY,Technology,Stock
+SPSC,Technology,Stock
+SPT,Technology,Stock
+SPWH,Consumer Cyclical,Stock
+SPWR,Technology,Stock
+SPXC,Industrials,Stock
+SPY,Financial Services,ETF
+SQ,Technology,Stock
+SQ2.AX,Other,Stock
+SQ3.F,Technology,Stock
+SQM,Basic Materials,Stock
+SQSP,Technology,Stock
+SR,Utilities,Stock
+SRAD,Consumer Cyclical,Stock
+SRB.DE,Consumer Cyclical,Stock
+SRC,Other,Stock
+SRCE,Financial Services,Stock
+SRDX,Healthcare,Stock
+SRE,Utilities,Stock
+SRFM,Industrials,Stock
+SRPT,Healthcare,Stock
+SRRK,Technology,Stock
+SRTS,Healthcare,Stock
+SRZN,Technology,Stock
+SSB,Financial Services,Stock
+SSD,Industrials,Stock
+SSL,Basic Materials,Stock
+SSL.TO,Other,Stock
+SSNC,Industrials,Stock
+SSP,Communication Services,Stock
+SSRM,Basic Materials,Stock
+SSRM.TO,Other,Stock
+SSSS,Financial Services,Stock
+SSTI,Technology,Stock
+SSTK,Communication Services,Stock
+SSU,Other,Stock
+SSUNF,Consumer Cyclical,Stock
+SSW.JO,Other,Stock
+SSYS,Other,Stock
+ST,Industrials,Stock
+STAA,Healthcare,Stock
+STAG,Real Estate,Stock
+STC,Financial Services,Stock
+STE,Healthcare,Stock
+STEL,Financial Services,Stock
+STEM,Utilities,Stock
+STEP,Financial Services,Stock
+STGW,Communication Services,Stock
+STIM,Healthcare,Stock
+STLA,Consumer Cyclical,Stock
+STLAM.MI,Other,Stock
+STLAP.PA,Other,Stock
+STLD,Basic Materials,Stock
+STM,Technology,Stock
+STM.MI,Other,Stock
+STM.PA,Other,Stock
+STMPA.PA,Other,Stock
+STNE,Financial Services,Stock
+STNG,Other,Stock
+STOHF,Energy,Stock
+STOK,Technology,Stock
+STR,Energy,Stock
+STRA,Consumer Cyclical,Stock
+STRL,Industrials,Stock
+STRO,Technology,Stock
+STT,Financial Services,Stock
+STTK,Technology,Stock
+STWD,Real Estate,Stock
+STX,Technology,Stock
+STZ,Consumer Defensive,Stock
+SU,Energy,Stock
+SUI,Real Estate,Stock
+SUM,Industrials,Stock
+SUN,Energy,Stock
+SUP,Consumer Cyclical,Stock
+SUPN,Healthcare,Stock
+SUPV,Financial Services,Stock
+SURG,Communication Services,Stock
+SU.TO,Other,Stock
+SVC,Real Estate,Stock
+SVCO,Technology,Stock
+SVM,Basic Materials,Stock
+SVRA,Technology,Stock
+SVV,Consumer Cyclical,Stock
+SW,Basic Materials,Stock
+SWAV,Other,Stock
+SWF.DE,Other,Stock
+SWI,Technology,Stock
+SWIM,Consumer Cyclical,Stock
+SWK,Industrials,Stock
+SWKS,Technology,Stock
+SWN,Energy,Stock
+SWN.DE,Industrials,Stock
+SW.PA,Other,Stock
+SWR.L,Other,Stock
+SWX,Utilities,Stock
+SXT,Basic Materials,Stock
+SY,Communication Services,Stock
+SYBT,Financial Services,Stock
+SYBX,Technology,Stock
+SYF,Financial Services,Stock
+SYK,Healthcare,Stock
+SYK.DE,Other,Stock
+SYM,Industrials,Stock
+SYNA,Technology,Stock
+SYNH,Other,Stock
+SYP.DE,Other,Stock
+SYRE,Technology,Stock
+SYRS,Technology,Stock
+SYY,Consumer Defensive,Stock
+T,Communication Services,Stock
+T6A.DE,Other,Stock
+TAK,Healthcare,Stock
+TALK,Healthcare,Stock
+TALO,Energy,Stock
+TAO,Other,Stock
+TAP,Consumer Defensive,Stock
+TARA,Technology,Stock
+TARS,Healthcare,Stock
+TASK,Industrials,Stock
+TAST,Other,Stock
+TATT,Industrials,Stock
+TBCH,Technology,Stock
+TBI,Industrials,Stock
+TBLA,Communication Services,Stock
+TBT,Other,Stock
+TCBI,Financial Services,Stock
+TCBIO,Financial Services,Stock
+TCBX,Financial Services,Stock
+TCEHY,Communication Services,Stock
+TCMD,Healthcare,Stock
+TCOM,Consumer Cyclical,Stock
+TCON,Technology,Stock
+TCPC,Financial Services,Stock
+TCRT,Technology,Stock
+TCRX,Technology,Stock
+TD,Financial Services,Stock
+TDC,Technology,Stock
+TDCX,Other,Stock
+TDG,Industrials,Stock
+TDOC,Healthcare,Stock
+TDS,Communication Services,Stock
+TD.TO,Other,Stock
+TDUP,Consumer Cyclical,Stock
+TDY,Utilities,Stock
+TE,Utilities,Stock
+TEAM,Technology,Stock
+TECH,Healthcare,Stock
+TECK,Basic Materials,Stock
+TECO2.BA,Other,Stock
+TEL,Technology,Stock
+TELA,Healthcare,Stock
+TELL,Energy,Stock
+TEM,Healthcare,Stock
+TENB,Technology,Stock
+TEO,Communication Services,Stock
+TER,Technology,Stock
+TERN,Healthcare,Stock
+TEVA,Healthcare,Stock
+TEVJF,Healthcare,Stock
+TEX,Industrials,Stock
+TFC,Financial Services,Stock
+TFII,Industrials,Stock
+TFII.TO,Other,Stock
+TFIN,Financial Services,Stock
+TFX,Healthcare,Stock
+TGI,Industrials,Stock
+TGLS,Industrials,Stock
+TGNA,Communication Services,Stock
+TGR.DE,Other,Stock
+TGT,Consumer Defensive,Stock
+TGT.BA,Other,Stock
+TGTX,Technology,Stock
+TH,Consumer Cyclical,Stock
+THC,Healthcare,Stock
+THFF,Financial Services,Stock
+THG,Financial Services,Stock
+THO,Consumer Cyclical,Stock
+THRY,Communication Services,Stock
+TIGO,Communication Services,Stock
+TIGR,Financial Services,Stock
+TII.DE,Other,Stock
+TIL,Technology,Stock
+TILE,Industrials,Stock
+TIMB,Communication Services,Stock
+TIMS3.SA,Other,Stock
+TITN,Industrials,Stock
+TIXT,Industrials,Stock
+TIXT.TO,Other,Stock
+TJX,Consumer Cyclical,Stock
+TKO,Communication Services,Stock
+TKPHF,Healthcare,Stock
+TKR,Industrials,Stock
+TL0.DE,Consumer Cyclical,Stock
+TLN,Utilities,Stock
+TLPH,Healthcare,Stock
+TLRY,Healthcare,Stock
+TLS,Technology,Stock
+TLSI,Technology,Stock
+TLT,Other,ETF
+TM5.DE,Other,Stock
+TMCI,Healthcare,Stock
+TMDX,Healthcare,Stock
+TME,Communication Services,Stock
+TMHC,Consumer Cyclical,Stock
+TMO,Healthcare,Stock
+TMP,Financial Services,Stock
+TMUS,Communication Services,Stock
+TN8.DE,Other,Stock
+TNDM,Healthcare,Stock
+TNET,Industrials,Stock
+TNK,Energy,Stock
+TNL,Consumer Cyclical,Stock
+TNMG,Communication Services,Stock
+TNP,Other,Stock
+TNYA,Technology,Stock
+TOL,Consumer Cyclical,Stock
+TOPS,Energy,Stock
+TOST,Financial Services,Stock
+TOTB.DE,Other,Stock
+TOVX,Technology,Stock
+TPC,Industrials,Stock
+TPG,Financial Services,Stock
+TPH,Consumer Defensive,Stock
+TPIC,Utilities,Stock
+TPICQ,Utilities,Stock
+TPL,Energy,Stock
+TPR,Consumer Cyclical,Stock
+TPST,Technology,Stock
+TPVG,Financial Services,Stock
+TPX,Consumer Cyclical,Stock
+TR1.DU,Other,Stock
+TREE,Financial Services,Stock
+TREX,Industrials,Stock
+TRGP,Energy,Stock
+TRI,Industrials,Stock
+TRIN,Financial Services,Stock
+TRIP,Consumer Cyclical,Stock
+TRI.TO,Other,Stock
+TRMB,Technology,Stock
+TRMD,Energy,Stock
+TRMK,Financial Services,Stock
+TRMR,Other,Stock
+TRMR.L,Other,Stock
+TRN,Industrials,Stock
+TRNO,Real Estate,Stock
+TRNR,Consumer Cyclical,Stock
+TRNS,Industrials,Stock
+TROW,Financial Services,Stock
+TROX,Basic Materials,Stock
+TRPCF,Consumer Cyclical,Stock
+TRS,Basic Materials,Stock
+TRST,Financial Services,Stock
+TRTX,Real Estate,Stock
+TRU,Industrials,Stock
+TRUE,Communication Services,Stock
+TRUP,Financial Services,Stock
+TRV,Financial Services,Stock
+TRVC.DE,Other,Stock
+TRVG,Communication Services,Stock
+TRVN,Technology,Stock
+TS,Other,Stock
+TSCO,Consumer Cyclical,Stock
+TSEM,Technology,Stock
+TSEM.TA,Other,Stock
+TSFA.F,Other,Stock
+TSHA,Technology,Stock
+TSLA,Consumer Cyclical,Stock
+TSLX,Financial Services,Stock
+TSM,Technology,Stock
+TSN,Consumer Defensive,Stock
+TSQ,Communication Services,Stock
+TSVT,Technology,Stock
+TT,Industrials,Stock
+TTAM,Industrials,Stock
+TTAN,Technology,Stock
+TTD,Technology,Stock
+TTE,Energy,Stock
+TTEC,Industrials,Stock
+TTEK,Industrials,Stock
+TTE.L,Other,Stock
+TTE.PA,Other,Stock
+TTFNF,Energy,Stock
+TTGT,Communication Services,Stock
+TTI,Energy,Stock
+TTMI,Utilities,Stock
+T.TO,Other,Stock
+TTWO,Communication Services,Stock
+TV,Communication Services,Stock
+TVTX,Technology,Stock
+TW,Financial Services,Stock
+TWLO,Technology,Stock
+TWO,Real Estate,Stock
+TWOU,Consumer Cyclical,Stock
+TWST,Technology,Stock
+TX,Basic Materials,Stock
+TXG,Healthcare,Stock
+TXN,Technology,Stock
+TXN.BA,Other,Stock
+TXNM,Utilities,Stock
+TXO,Energy,Stock
+TXRH,Consumer Cyclical,Stock
+TXT,Industrials,Stock
+TYGO,Utilities,Stock
+TYL,Technology,Stock
+TYRA,Technology,Stock
+TZOO,Communication Services,Stock
+U,Technology,Stock
+U9RA.DE,Consumer Cyclical,Stock
+U9R.DE,Consumer Cyclical,Stock
+U9R.F,Other,Stock
+UA,Consumer Cyclical,Stock
+UAA,Consumer Cyclical,Stock
+UAL,Industrials,Stock
+UB5.DE,Financial Services,Stock
+UBER,Industrials,Stock
+UBER.SW,Other,Stock
+UBS,Financial Services,Stock
+UBSG.SW,Other,Stock
+UBSI,Financial Services,Stock
+UCTT,Technology,Stock
+UDMY,Consumer Cyclical,Stock
+UDR,Real Estate,Stock
+UEC,Energy,Stock
+UEIC,Consumer Defensive,Stock
+UFCS,Financial Services,Stock
+UFPI,Industrials,Stock
+UFPT,Healthcare,Stock
+UGI,Utilities,Stock
+UGIC,Other,Stock
+UGP,Consumer Cyclical,Stock
+UHS,Healthcare,Stock
+UI,Communication Services,Stock
+UL,Consumer Defensive,Stock
+ULBI,Utilities,Stock
+ULCC,Industrials,Stock
+ULH,Industrials,Stock
+ULS,Industrials,Stock
+ULTA,Consumer Cyclical,Stock
+ULY,Technology,Stock
+UMBF,Financial Services,Stock
+UMC,Technology,Stock
+UNCY,Technology,Stock
+UNF,Industrials,Stock
+UNFI,Consumer Defensive,Stock
+UNH,Healthcare,Stock
+UNH.BA,Other,Stock
+UNH.DE,Other,Stock
+UNIT,Communication Services,Stock
+UNM,Financial Services,Stock
+UNP,Industrials,Stock
+UNP.DE,Industrials,Stock
+UNVR,Other,Stock
+UPAB.DE,Other,Stock
+UPBD,Consumer Cyclical,Stock
+UPLD,Technology,Stock
+UPS,Industrials,Stock
+UPS.MX,Other,Stock
+UPST,Financial Services,Stock
+UPWK,Industrials,Stock
+URBN,Consumer Cyclical,Stock
+URG,Energy,Stock
+URGN,Technology,Stock
+URI,Industrials,Stock
+UROY,Energy,Stock
+USAR,Basic Materials,Stock
+USAS,Basic Materials,Stock
+USAU,Basic Materials,Stock
+USB,Financial Services,Stock
+USCB,Financial Services,Stock
+USFD,Consumer Cyclical,Stock
+USGO,Basic Materials,Stock
+USM,Other,Stock
+USO,Other,ETF
+USX1.DE,Basic Materials,Stock
+UT8.DE,Other,Stock
+UTHR,Healthcare,Stock
+UTI,Consumer Cyclical,Stock
+UTZ,Consumer Defensive,Stock
+UU2.DE,Other,Stock
+UUUU,Energy,Stock
+UVE,Financial Services,Stock
+UWMC,Financial Services,Stock
+UWS.DE,Other,Stock
+V,Financial Services,Stock
+VAC,Consumer Cyclical,Stock
+VALE,Other,Stock
+VALE3.SA,Other,Stock
+VALN,Technology,Stock
+VBTX,Financial Services,Stock
+VC,Consumer Cyclical,Stock
+VCEL,Technology,Stock
+VCSA,Consumer Cyclical,Stock
+VCTR,Financial Services,Stock
+VCYT,Technology,Stock
+VECO,Industrials,Stock
+VEE.DE,Other,Stock
+VEEV,Technology,Stock
+VELO,Industrials,Stock
+VENU,Consumer Cyclical,Stock
+VEON,Communication Services,Stock
+VERA,Technology,Stock
+VERI,Technology,Stock
+VERU,Healthcare,Stock
+VERX,Technology,Stock
+VET,Energy,Stock
+VET.TO,Other,Stock
+VFC,Consumer Cyclical,Stock
+VFF,Consumer Defensive,Stock
+VFP.DE,Other,Stock
+VFP.F,Other,Stock
+VG,Energy,Stock
+VIAV,Communication Services,Stock
+VICI,Real Estate,Stock
+VICR,Utilities,Stock
+VIGL,Technology,Stock
+VIK,Consumer Cyclical,Stock
+VIPS,Other,Stock
+VIR,Technology,Stock
+VIRC,Industrials,Stock
+VIRT,Financial Services,Stock
+VIRX,Technology,Stock
+VIST,Energy,Stock
+VITL,Consumer Defensive,Stock
+VIV,Communication Services,Stock
+VKTX,Technology,Stock
+VLO,Energy,Stock
+VLTO,Industrials,Stock
+VLY,Financial Services,Stock
+VLYPO,Financial Services,Stock
+VLYPP,Financial Services,Stock
+VMC,Basic Materials,Stock
+VMEO,Communication Services,Stock
+VMI,Industrials,Stock
+VNDA,Technology,Stock
+VNET,Technology,Stock
+VNO,Real Estate,Stock
+VNOM,Energy,Stock
+VNORP,Real Estate,Stock
+VNRX,Healthcare,Stock
+VNT,Utilities,Stock
+VNX.DE,Other,Stock
+VOD,Communication Services,Stock
+VOD.L,Other,Stock
+VODPF,Communication Services,Stock
+VOR,Technology,Stock
+VOYA,Financial Services,Stock
+VRCA,Healthcare,Stock
+VRDN,Technology,Stock
+VRE,Real Estate,Stock
+VRME,Utilities,Stock
+VRNA,Healthcare,Stock
+VRNS,Technology,Stock
+VRNT,Technology,Stock
+VRRM,Industrials,Stock
+VRS.DE,Other,Stock
+VRSK,Technology,Stock
+VRSN,Technology,Stock
+VRT,Industrials,Stock
+VRTS,Financial Services,Stock
+VRTX,Healthcare,Stock
+VSAT,Communication Services,Stock
+VSCO,Consumer Cyclical,Stock
+VSEC,Industrials,Stock
+VST,Utilities,Stock
+VSTM,Technology,Stock
+VSTO,Consumer Cyclical,Stock
+VSTS,Industrials,Stock
+VTEX,Technology,Stock
+VTGN,Technology,Stock
+VTLE,Energy,Stock
+VTMX,Real Estate,Stock
+VTNR,Other,Stock
+VTOL,Energy,Stock
+VTR,Real Estate,Stock
+VTRS,Healthcare,Stock
+VTRU,Other,Stock
+VTS,Energy,Stock
+VTSI,Industrials,Stock
+VTYX,Healthcare,Stock
+VUZI,Utilities,Stock
+VVI,Other,Stock
+VVV,Consumer Cyclical,Stock
+VVX,Industrials,Stock
+VX1.DE,Other,Stock
+VXRT,Technology,Stock
+VYGR,Technology,Stock
+VYNE,Healthcare,Stock
+VYX,Technology,Stock
+VZ,Communication Services,Stock
+VZIO,Consumer Defensive,Stock
+W,Consumer Cyclical,Stock
+W3U.F,Other,Stock
+W8A.DE,Other,Stock
+WAB,Industrials,Stock
+WAL,Financial Services,Stock
+WALD,Consumer Defensive,Stock
+WASH,Financial Services,Stock
+WAT,Healthcare,Stock
+WAY,Healthcare,Stock
+WB,Communication Services,Stock
+WBA,Consumer Cyclical,Stock
+WBD,Communication Services,Stock
+WBI,Energy,Stock
+WBS,Financial Services,Stock
+WBTN,Communication Services,Stock
+WBX,Utilities,Stock
+WCC,Industrials,Stock
+WCN,Industrials,Stock
+WCN.TO,Other,Stock
+WD,Financial Services,Stock
+WDAY,Technology,Stock
+WDC,Technology,Stock
+WDC.DE,Technology,Stock
+WDFC,Consumer Defensive,Stock
+WDP.DE,Communication Services,Stock
+WDP.F,Communication Services,Stock
+WEAV,Technology,Stock
+WEC,Utilities,Stock
+WELL,Real Estate,Stock
+WEN,Consumer Cyclical,Stock
+WERN,Industrials,Stock
+WES,Energy,Stock
+WEST,Consumer Defensive,Stock
+WEX,Industrials,Stock
+WFC,Financial Services,Stock
+WFC.SW,Financial Services,Stock
+WFRD,Energy,Stock
+WGO,Consumer Cyclical,Stock
+WGS,Healthcare,Stock
+WH,Consumer Cyclical,Stock
+WHD,Energy,Stock
+WHF,Other,Stock
+WHR,Consumer Defensive,Stock
+WING,Consumer Cyclical,Stock
+WISH,Other,Stock
+WIT,Technology,Stock
+WIX,Technology,Stock
+WK,Technology,Stock
+WKC,Energy,Stock
+WLK,Basic Materials,Stock
+WM,Industrials,Stock
+WMB,Energy,Stock
+WMB.DE,Other,Stock
+WMG,Communication Services,Stock
+WMS,Industrials,Stock
+WMT,Consumer Defensive,Stock
+WMT.DE,Other,Stock
+WNS,Industrials,Stock
+WOLF,Technology,Stock
+WOOF,Consumer Cyclical,Stock
+WOR,Industrials,Stock
+WOW,Communication Services,Stock
+WPC,Real Estate,Stock
+WPM.L,Other,Stock
+WPM.TO,Other,Stock
+WPP,Communication Services,Stock
+WPRT,Industrials,Stock
+WRB,Financial Services,Stock
+WRBY,Consumer Cyclical,Stock
+WRK,Basic Materials,Stock
+WRN,Basic Materials,Stock
+WSBC,Financial Services,Stock
+WSC,Industrials,Stock
+WSFS,Financial Services,Stock
+WSM,Consumer Cyclical,Stock
+WSO,Industrials,Stock
+WSR,Real Estate,Stock
+WST,Healthcare,Stock
+WT,Financial Services,Stock
+WTFC,Financial Services,Stock
+WTFCP,Financial Services,Stock
+WTI,Energy,Stock
+WTRG,Utilities,Stock
+WTS,Industrials,Stock
+WTTR,Energy,Stock
+WTW,Financial Services,Stock
+WU,Industrials,Stock
+WULF,Technology,Stock
+WVE,Healthcare,Stock
+WW,Consumer Cyclical,Stock
+WWD,Industrials,Stock
+WWE,Other,Stock
+WWW,Consumer Cyclical,Stock
+WY,Real Estate,Stock
+WYNN,Consumer Cyclical,Stock
+WYR.DE,Consumer Cyclical,Stock
+X,Basic Materials,Stock
+XEL,Utilities,Stock
+XENE,Technology,Stock
+XFOR,Technology,Stock
+XGN,Technology,Stock
+XHR,Real Estate,Stock
+XIFR,Utilities,Stock
+XLK,Other,ETF
+XLM,Other,Stock
+XLRE,Other,ETF
+XLV,Other,ETF
+XMTR,Industrials,Stock
+XMWJ.DE,Other,Stock
+XNCR,Technology,Stock
+XOM,Energy,Stock
+XOMA,Technology,Stock
+XOM.MX,Energy,Stock
+XOM.SW,Energy,Stock
+XONA.DE,Energy,Stock
+XOS,Industrials,Stock
+XP,Financial Services,Stock
+XPEL,Consumer Cyclical,Stock
+XPEV,Consumer Cyclical,Stock
+XPL,Basic Materials,Stock
+XPNGF,Consumer Cyclical,Stock
+XPO,Industrials,Stock
+XPOF,Consumer Cyclical,Stock
+XPRO,Energy,Stock
+XRAY,Healthcare,Stock
+XRP,Other,Crypto
+XRX,Technology,Stock
+XTNT,Healthcare,Stock
+XVALO.MC,Other,Stock
+XWEL,Consumer Cyclical,Stock
+XY6.DE,Other,Stock
+XYL,Industrials,Stock
+XYZ,Technology,Stock
+YCP.DE,Energy,Stock
+YELP,Communication Services,Stock
+YETI,Consumer Cyclical,Stock
+YEXT,Technology,Stock
+YMAB,Technology,Stock
+YMM,Industrials,Stock
+YOU,Technology,Stock
+YTEN,Other,Stock
+YTRA,Consumer Cyclical,Stock
+YUM,Consumer Cyclical,Stock
+YUMC,Consumer Cyclical,Stock
+Z,Communication Services,Stock
+ZBH,Healthcare,Stock
+ZBH.SW,Other,Stock
+ZBRA,Utilities,Stock
+ZD,Communication Services,Stock
+ZEG.DE,Other,Stock
+ZETA,Technology,Stock
+ZG,Communication Services,Stock
+ZGN,Consumer Cyclical,Stock
+ZI,Technology,Stock
+ZIM,Industrials,Stock
+ZIMV,Healthcare,Stock
+ZION,Financial Services,Stock
+ZIONO,Financial Services,Stock
+ZIONP,Financial Services,Stock
+ZIP,Communication Services,Stock
+ZK,Consumer Cyclical,Stock
+ZLAB,Technology,Stock
+ZM,Technology,Stock
+ZNTL,Technology,Stock
+ZOM,Healthcare,Stock
+ZS,Technology,Stock
+ZSPC,Consumer Cyclical,Stock
+ZTO,Industrials,Stock
+ZTS,Healthcare,Stock
+ZURA,Technology,Stock
+ZVIA,Consumer Defensive,Stock
+ZVRA,Healthcare,Stock
+ZWS,Industrials,Stock
+ZYME,Technology,Stock
+ZYXI,Healthcare,Stock

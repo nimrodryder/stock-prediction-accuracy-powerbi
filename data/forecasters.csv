@@ -1,0 +1,679 @@
+forecaster_id,name,source_type
+1,Aaron Hecht,Wall Street analyst
+2,Aaron Rakers,Wall Street analyst
+3,Adam Borg,Wall Street analyst
+4,Adam Jonas,Wall Street analyst
+5,Adrienne Yih,Wall Street analyst
+6,Aleksey Yefremov,Wall Street analyst
+7,Ales World of Stocks,YouTube
+8,Alexander Blostein,Wall Street analyst
+9,Alexander Goldfarb,Wall Street analyst
+10,Alexander Paris,Wall Street analyst
+11,Alexei Gogolev,Wall Street analyst
+12,Alex Markgraff,Wall Street analyst
+13,Alex Rygiel,Wall Street analyst
+14,Alex Scott,Wall Street analyst
+15,alicharts,X
+16,Alicia Yap,Wall Street analyst
+17,Ami Fadia,Wall Street analyst
+18,Amit Daryanani,Wall Street analyst
+19,Amit Dayal,Wall Street analyst
+20,Andreas Argyrides,Wall Street analyst
+21,Andrea Teixeira,Wall Street analyst
+22,Andrew Bauch,Wall Street analyst
+23,Andrew Boone,Wall Street analyst
+24,Andrew Charles,Wall Street analyst
+25,Andrew Fein,Wall Street analyst
+26,Andrew Jeffrey,Wall Street analyst
+27,Andrew Kaplowitz,Wall Street analyst
+28,Andrew Mok,Wall Street analyst
+29,Andrew Nowinski,Wall Street analyst
+30,Andrew Strelzik,Wall Street analyst
+31,Andrew Weisel,Wall Street analyst
+32,Andrew Wittmann,Wall Street analyst
+33,Anna Andreeva,Wall Street analyst
+34,Anthony Crowdell,Wall Street analyst
+35,Anthony Hau,Wall Street analyst
+36,Anthony Petrone,Wall Street analyst
+37,Anthony Pettinari,Wall Street analyst
+38,Anupam Rama,Wall Street analyst
+39,Argus Research,Wall Street analyst
+40,Ariel Rosa,Wall Street analyst
+41,Arun Jayaram,Wall Street analyst
+42,Arun Viswanathan,Wall Street analyst
+43,Arvind Ramnani,Wall Street analyst
+44,Asaf Naamani,X
+45,Ashwin Shirvaikar,Wall Street analyst
+46,Asiya Merchant,Wall Street analyst
+47,Atif Malik,Wall Street analyst
+48,Atlantic Equities,Wall Street analyst
+49,Austin Moeller,Wall Street analyst
+50,Baird,Wall Street analyst
+51,Balaji Prasad,Wall Street analyst
+52,Barclays,Wall Street analyst
+53,Barry Jonas,Wall Street analyst
+54,Barton Crockett,Wall Street analyst
+55,Ben Chaiken,Wall Street analyst
+56,Benchmark,Wall Street analyst
+57,Ben Hendrix,Wall Street analyst
+58,Benjamin Budish,Wall Street analyst
+59,Benjamin Nolan,Wall Street analyst
+60,Benjamin Theurer,Wall Street analyst
+61,Bernie McTernan,Wall Street analyst
+62,Bernstein,Wall Street analyst
+63,Betsy Graseck,Wall Street analyst
+64,Betty Jiang,Wall Street analyst
+65,Bill Chappell,Wall Street analyst
+66,Bill Katz,Wall Street analyst
+67,Bill Peterson,Wall Street analyst
+68,Bill Sutherland,Wall Street analyst
+69,Blair Abernethy,Wall Street analyst
+70,Blake33x,X
+71,Blayne Curtis,Wall Street analyst
+72,BMO Capital,Wall Street analyst
+73,B of A Securities,Wall Street analyst
+74,Bose George,Wall Street analyst
+75,Brad Erickson,Wall Street analyst
+76,Brad Heffern,Wall Street analyst
+77,Bradley Canino,Wall Street analyst
+78,Bradley Thomas,Wall Street analyst
+79,Brad Reback,Wall Street analyst
+80,Brad Sills,Wall Street analyst
+81,Brandon Couillard,Wall Street analyst
+82,Brandon King,Wall Street analyst
+83,Brandon Nispel,Wall Street analyst
+84,Brandon Oglenski,Wall Street analyst
+85,Brandt Montour,Wall Street analyst
+86,Brendan Lynch,Wall Street analyst
+87,Brennan Hawken,Wall Street analyst
+88,Brent Bracelin,Wall Street analyst
+89,Brent Thielman,Wall Street analyst
+90,Brent Thill,Wall Street analyst
+91,Brett Knoblauch,Wall Street analyst
+92,Brian Abrahams,Wall Street analyst
+93,Brian Bedell,Wall Street analyst
+94,Brian Chin,Wall Street analyst
+95,Brian Essex,Wall Street analyst
+96,Brian Lee,Wall Street analyst
+97,Brian McNamara,Wall Street analyst
+98,Brian Meredith,Wall Street analyst
+99,Brian Nowak,Wall Street analyst
+100,Brian Ossenbeck,Wall Street analyst
+101,Brian Peterson,Wall Street analyst
+102,Brian Pitz,Wall Street analyst
+103,Brian Schwartz,Wall Street analyst
+104,Brian Vaccaro,Wall Street analyst
+105,B. Riley,Wall Street analyst
+106,Brooke Roach,Wall Street analyst
+107,Bryan Bergin,Wall Street analyst
+108,Bryan Blair,Wall Street analyst
+109,Buck Horne,Wall Street analyst
+110,BWB - Business With Brian,YouTube
+111,Caitlin Burrows,Wall Street analyst
+112,Canaccord,Wall Street analyst
+113,Cantor Fitzgerald,Wall Street analyst
+114,Catharine Trebnick,Wall Street analyst
+115,CFRA,Wall Street analyst
+116,C. Gregory Peters,Wall Street analyst
+117,Chad Beynon,Wall Street analyst
+118,Charles Duncan,Wall Street analyst
+119,Charles Shi,Wall Street analyst
+120,Chip Stock Investor,YouTube
+121,Chris Carey,Wall Street analyst
+122,Chris Kotowski,Wall Street analyst
+123,Chris O'Cull,Wall Street analyst
+124,Chris Pierce,Wall Street analyst
+125,Chris Snyder,Wall Street analyst
+126,Christian Schwab,Wall Street analyst
+127,Christian Wetherbee,Wall Street analyst
+128,Christine Cho,Wall Street analyst
+129,Christopher Allen,Wall Street analyst
+130,Christopher Danely,Wall Street analyst
+131,Christopher Horvers,Wall Street analyst
+132,Citi Research,Wall Street analyst
+133,Clarke Jeffries,Wall Street analyst
+134,Colin Langan,Wall Street analyst
+135,Colin Rusch,Wall Street analyst
+136,Colin Sebastian,Wall Street analyst
+137,Compass Point,Wall Street analyst
+138,Connor Lynagh,Wall Street analyst
+139,Conor McNamara,Wall Street analyst
+140,Cory Carpenter,Wall Street analyst
+141,Cowen,Wall Street analyst
+142,Craig Ellis,Wall Street analyst
+143,Craig-Hallum,Wall Street analyst
+144,Craig Kennison,Wall Street analyst
+145,Craig Siegenthaler,Wall Street analyst
+146,Credit Suisse,Wall Street analyst
+147,Crispin Love,Wall Street analyst
+148,Curry Baker,Wall Street analyst
+149,D.A. Davidson,Wall Street analyst
+150,Daiwa Capital,Wall Street analyst
+151,Dana Telsey,Wall Street analyst
+152,Dan Brennan,Wall Street analyst
+153,Dan Dolev,Wall Street analyst
+154,Daniel Kurnos,Wall Street analyst
+155,Daniel Perlin,Wall Street analyst
+156,Daniel Politzer,Wall Street analyst
+157,Dan Ives,Wall Street analyst
+158,Dan Levy,Wall Street analyst
+159,Dara Mohsenian,Wall Street analyst
+160,David Amsellem,Wall Street analyst
+161,David Anderson,Wall Street analyst
+162,David Arcaro,Wall Street analyst
+163,David Chiaverini,Wall Street analyst
+164,David Feaster,Wall Street analyst
+165,David Hynes,Wall Street analyst
+166,David Karnovsky,Wall Street analyst
+167,David Koning,Wall Street analyst
+168,David Konrad,Wall Street analyst
+169,David Macdonald,Wall Street analyst
+170,David Saxon,Wall Street analyst
+171,David Scharf,Wall Street analyst
+172,David Westenberg,Wall Street analyst
+173,David Williams,Wall Street analyst
+174,Deane Dray,Wall Street analyst
+175,Deepak Mathivanan,Wall Street analyst
+176,Derek Archila,Wall Street analyst
+177,Derrick Whitfield,Wall Street analyst
+178,Deutsche Bank,Wall Street analyst
+179,Devin McDermott,Wall Street analyst
+180,Devin Ryan,Wall Street analyst
+181,Dividend Data,YouTube
+182,Dividendology,YouTube
+183,Donald Fandetti,Wall Street analyst
+184,Dori Kesten,Wall Street analyst
+185,Doug Anmuth,Wall Street analyst
+186,Douglas Tsao,Wall Street analyst
+187,Doug Leggate,Wall Street analyst
+188,Drew Crum,Wall Street analyst
+189,DZ Bank,Wall Street analyst
+190,Echo Analysis,X
+191,Ed Arce,Wall Street analyst
+192,Edward Kelly,Wall Street analyst
+193,Edward Tenthoff,Wall Street analyst
+194,Edward White,Wall Street analyst
+195,Edward Woo,Wall Street analyst
+196,Elyse Greenspan,Wall Street analyst
+197,Emily Bodnar,Wall Street analyst
+198,Eric Luebchow,Wall Street analyst
+199,Eric Martinuzzi,Wall Street analyst
+200,Eric Sheridan,Wall Street analyst
+201,Erin Wright,Wall Street analyst
+202,Erste Group,Wall Street analyst
+203,Etzer Darout,Wall Street analyst
+204,Evercore ISI Group,Wall Street analyst
+205,Everything Money,YouTube
+206,Exane BNP Paribas,Wall Street analyst
+207,Fatima Boolani,Wall Street analyst
+208,Fawne Jiang,Wall Street analyst
+209,Fibonacci_TA,X
+210,Financial Education,YouTube
+211,Finian O'Shea,Wall Street analyst
+212,finora_en,X
+213,Freedom Broker,Wall Street analyst
+214,Freedom Capital Markets,Wall Street analyst
+215,Gabe Hajde,Wall Street analyst
+216,Gabriela Borges,Wall Street analyst
+217,Gary Mobley,Wall Street analyst
+218,Gary Prestopino,Wall Street analyst
+219,Gary Tenner,Wall Street analyst
+220,Gena Wang,Wall Street analyst
+221,Geoff Meacham,Wall Street analyst
+222,George Gianarikas,Wall Street analyst
+223,George Kelly,Wall Street analyst
+224,George Tong,Wall Street analyst
+225,Gerard Cassidy,Wall Street analyst
+226,Geulah Livshits,Wall Street analyst
+227,Gil Blum,Wall Street analyst
+228,Gil Luria,Wall Street analyst
+229,Glen Santangelo,Wall Street analyst
+230,Goldman Sachs,Wall Street analyst
+231,Gordon Haskett,Wall Street analyst
+232,Graig Suvannavejh,Wall Street analyst
+233,Gregg Moskowitz,Wall Street analyst
+234,Greg Harrison,Wall Street analyst
+235,Greg Melich,Wall Street analyst
+236,Gregory Renza,Wall Street analyst
+237,Guggenheim,Wall Street analyst
+238,Gus Richard,Wall Street analyst
+239,Hamed Khorsand,Wall Street analyst
+240,Hamza Fodderwala,Wall Street analyst
+241,Hans Mosesmann,Wall Street analyst
+242,Hardik Shah,Wall Street analyst
+243,Harlan Sur,Wall Street analyst
+244,Harsh Kumar,Wall Street analyst
+245,HC Wainwright & Co.,Wall Street analyst
+246,Heiko Ihle,Wall Street analyst
+247,HKIStrategies,X
+248,Hovde Group,Wall Street analyst
+249,HSBC,Wall Street analyst
+250,Ike Boruchow,Wall Street analyst
+251,Incite_corp,X
+252,Invest with Henry,YouTube
+253,Ittai Kidron,Wall Street analyst
+254,Ivan Feinseth,Wall Street analyst
+255,Jaeson Schmidt,Wall Street analyst
+256,Jailendra Singh,Wall Street analyst
+257,Jake Bartlett,Wall Street analyst
+258,James Faucette,Wall Street analyst
+259,James Fish,Wall Street analyst
+260,James Goss,Wall Street analyst
+261,James Hardiman,Wall Street analyst
+262,James Lee,Wall Street analyst
+263,James Ricchiuti,Wall Street analyst
+264,James Thalacker,Wall Street analyst
+265,Jamie Cook,Wall Street analyst
+266,Janney Montgomery Scott,Wall Street analyst
+267,Jared Shaw,Wall Street analyst
+268,Jason Bazinet,Wall Street analyst
+269,Jason Bednar,Wall Street analyst
+270,Jason Butler,Wall Street analyst
+271,Jason Celino,Wall Street analyst
+272,Jason Gerberry,Wall Street analyst
+273,Jason Goldberg,Wall Street analyst
+274,Jason Gursky,Wall Street analyst
+275,Jason Haas,Wall Street analyst
+276,Jason Helfstein,Wall Street analyst
+277,Jason Kolbert,Wall Street analyst
+278,Jason McCarthy,Wall Street analyst
+279,Jason Seidl,Wall Street analyst
+280,Jay McCanless,Wall Street analyst
+281,Jay Olson,Wall Street analyst
+282,Jay Sole,Wall Street analyst
+283,Jayson Bedford,Wall Street analyst
+284,J. Bruce Chan,Wall Street analyst
+285,Jed Kelly,Wall Street analyst
+286,Jeff Cantwell,Wall Street analyst
+287,Jefferies,Wall Street analyst
+288,Jeffrey Bernstein,Wall Street analyst
+289,Jeffrey Hammond,Wall Street analyst
+290,Jeffrey Silber,Wall Street analyst
+291,Jeffrey Zekauskas,Wall Street analyst
+292,Jeremy Tonet,Wall Street analyst
+293,Jessica Fye,Wall Street analyst
+294,Jim Duffy,Wall Street analyst
+295,Jimmy Bhullar,Wall Street analyst
+296,Jiong Shao,Wall Street analyst
+297,JMP Securities,Wall Street analyst
+298,Joanne Wuensch,Wall Street analyst
+299,Joel Beatty,Wall Street analyst
+300,Joel Fishbein,Wall Street analyst
+301,Joe O'Dea,Wall Street analyst
+302,Joe Reagor,Wall Street analyst
+303,Joe Ritchie,Wall Street analyst
+304,Joe Vruwink,Wall Street analyst
+305,John Eade,Wall Street analyst
+306,John Freeman,Wall Street analyst
+307,John Ivankoe,Wall Street analyst
+308,John Kernan,Wall Street analyst
+309,John Lovallo,Wall Street analyst
+310,John McNulty,Wall Street analyst
+311,John Roberts,Wall Street analyst
+312,John Staszak,Wall Street analyst
+313,John Todaro,Wall Street analyst
+314,John Vinh,Wall Street analyst
+315,Jon Arfstrom,Wall Street analyst
+316,Jonathan Block,Wall Street analyst
+317,Jonathan Chappell,Wall Street analyst
+318,Jonathan Wolleben,Wall Street analyst
+319,Jon Tower,Wall Street analyst
+320,Jon Windham,Wall Street analyst
+321,Joon Lee,Wall Street analyst
+322,Jordan Bender,Wall Street analyst
+323,Jordan Levy,Wall Street analyst
+324,Joseph Carlson,YouTube
+325,Joseph Feldman,Wall Street analyst
+326,Joseph Moore,Wall Street analyst
+327,Joseph O'Dea,Wall Street analyst
+328,Joseph Osha,Wall Street analyst
+329,Joseph Pantginis,Wall Street analyst
+330,Joseph Stringer,Wall Street analyst
+331,Joseph Vafi,Wall Street analyst
+332,Josh Beck,Wall Street analyst
+333,Josh Siegler,Wall Street analyst
+334,Josh Silverstein,Wall Street analyst
+335,Josh Sullivan,Wall Street analyst
+336,Joshua Shanker,Wall Street analyst
+337,Joshua Spector,Wall Street analyst
+338,JP Morgan,Wall Street analyst
+339,Julian Mitchell,Wall Street analyst
+340,Julien Dumoulin-Smith,Wall Street analyst
+341,Justin Jenkins,Wall Street analyst
+342,Justin Patterson,Wall Street analyst
+343,Justin Post,Wall Street analyst
+344,Kash Rangan,Wall Street analyst
+345,Kashy Harrison,Wall Street analyst
+346,Kate McShane,Wall Street analyst
+347,"Keefe, Bruyette & Woods",Wall Street analyst
+348,Keith Bachman,Wall Street analyst
+349,Keith Horowitz,Wall Street analyst
+350,Keith Hughes,Wall Street analyst
+351,Keith Weiss,Wall Street analyst
+352,Ken Gawrelski,Wall Street analyst
+353,Ken Herbert,Wall Street analyst
+354,Ken Hoexter,Wall Street analyst
+355,Kenneth Lee,Wall Street analyst
+356,Kenneth Worthington,Wall Street analyst
+357,Ken Wong,Wall Street analyst
+358,Kevin Cassidy,Wall Street analyst
+359,Kevin Mcveigh,Wall Street analyst
+360,Kevin Steinke,Wall Street analyst
+361,KeyBanc,Wall Street analyst
+362,KGI Securities,Wall Street analyst
+363,Ki Bin Kim,Wall Street analyst
+364,Kingsley Crane,Wall Street analyst
+365,Kirk Materne,Wall Street analyst
+366,Korinne Wolfmeyer,Wall Street analyst
+367,Krish Sankar,Wall Street analyst
+368,Kristen Kluska,Wall Street analyst
+369,Kristen Owen,Wall Street analyst
+370,Kyle Menges,Wall Street analyst
+371,Kyle Mikson,Wall Street analyst
+372,Kyle Peterson,Wall Street analyst
+373,Ladenburg Thalmann,Wall Street analyst
+374,Lake Street,Wall Street analyst
+375,Larry Biegelsen,Wall Street analyst
+376,Laura Champine,Wall Street analyst
+377,Laura Chico,Wall Street analyst
+378,Laura Martin,Wall Street analyst
+379,Lauren Lieberman,Wall Street analyst
+380,Leerink Partners,Wall Street analyst
+381,Leland Gershell,Wall Street analyst
+382,LennaertSnyder,X
+383,Let's Talk Money,YouTube
+384,Linda Bolton Weiser,Wall Street analyst
+385,Lizzie Dove,Wall Street analyst
+386,Lloyd Walmsley,Wall Street analyst
+387,Loop Capital,Wall Street analyst
+388,Lorraine Hutchinson,Wall Street analyst
+389,Louise Chen,Wall Street analyst
+390,Luca Issi,Wall Street analyst
+391,Lucas Pipes,Wall Street analyst
+392,Luke Lemoine,Wall Street analyst
+393,Luke Sergott,Wall Street analyst
+394,Macquarie,Wall Street analyst
+395,Maheep Mandloi,Wall Street analyst
+396,Manan Gosalia,Wall Street analyst
+397,Manav Patnaik,Wall Street analyst
+398,MarcJacksonLA,X
+399,Maria Ripps,Wall Street analyst
+400,Mark Delaney,Wall Street analyst
+401,Mark Hughes,Wall Street analyst
+402,Mark Kelley,Wall Street analyst
+403,Mark Lear,Wall Street analyst
+404,Mark Lipacis,Wall Street analyst
+405,Mark Mahaney,Wall Street analyst
+406,Mark Miller,Wall Street analyst
+407,Mark Murphy,Wall Street analyst
+408,Mark Palmer,Wall Street analyst
+409,Mark Strouse,Wall Street analyst
+410,Mark Zgutowicz,Wall Street analyst
+411,Martin Yang,Wall Street analyst
+412,Matt Bryson,Wall Street analyst
+413,Matthew Akers,Wall Street analyst
+414,Matthew Boss,Wall Street analyst
+415,Matthew Bouley,Wall Street analyst
+416,Matthew Carletti,Wall Street analyst
+417,Matthew Harrigan,Wall Street analyst
+418,Matthew Harrison,Wall Street analyst
+419,Matthew Hedberg,Wall Street analyst
+420,Matthew Smith,Wall Street analyst
+421,Matthew Swanson,Wall Street analyst
+422,Matthew Sykes,Wall Street analyst
+423,Matt Miksic,Wall Street analyst
+424,Matt O'Brien,Wall Street analyst
+425,Matt Olney,Wall Street analyst
+426,Matt Summerville,Wall Street analyst
+427,Maxim Group,Wall Street analyst
+428,Mayank Mamtani,Wall Street analyst
+429,Mayank Tandon,Wall Street analyst
+430,Meet Kevin,YouTube
+431,mehtasdeepak,X
+432,Melius Research,Wall Street analyst
+433,Meyer Shields,Wall Street analyst
+434,Michael Baker,Wall Street analyst
+435,Michael Binetti,Wall Street analyst
+436,Michael Blum,Wall Street analyst
+437,Michael Brown,Wall Street analyst
+438,Michael Carroll,Wall Street analyst
+439,Michael Ciarmoli,Wall Street analyst
+440,Michael Cyprys,Wall Street analyst
+441,Michael Halloran,Wall Street analyst
+442,Michael Lasser,Wall Street analyst
+443,Michael Lavery,Wall Street analyst
+444,Michael Lewis,Wall Street analyst
+445,Michael Morris,Wall Street analyst
+446,Michael Pachter,Wall Street analyst
+447,Michael Petusky,Wall Street analyst
+448,Michael Rollins,Wall Street analyst
+449,Michael Rose,Wall Street analyst
+450,Michael Roxland,Wall Street analyst
+451,Michael Sison,Wall Street analyst
+452,Michael Swartz,Wall Street analyst
+453,Michael Turrin,Wall Street analyst
+454,Michael Ward,Wall Street analyst
+455,Michael Wiederhorn,Wall Street analyst
+456,Mike Cikos,Wall Street analyst
+457,Mike Dahl,Wall Street analyst
+458,Mike Genovese,Wall Street analyst
+459,Mike Grondahl,Wall Street analyst
+460,Mike Hickey,Wall Street analyst
+461,Mike Matson,Wall Street analyst
+462,Mike Mayo,Wall Street analyst
+463,Mingarithm,X
+464,Mitchell Kapoor,Wall Street analyst
+465,Mizuho,Wall Street analyst
+466,MMatters22596,X
+467,Mohit Bansal,Wall Street analyst
+468,Morgan Stanley,Wall Street analyst
+469,Morningstar,Wall Street analyst
+470,Nathan Jones,Wall Street analyst
+471,Nathan Race,Wall Street analyst
+472,Neal Dingmann,Wall Street analyst
+473,Needham,Wall Street analyst
+474,Neil Kalton,Wall Street analyst
+475,Neil Mehta,Wall Street analyst
+476,New Street Research,Wall Street analyst
+477,Nicholas Campanella,Wall Street analyst
+478,Nicholas Jones,Wall Street analyst
+479,Nicholas Yulico,Wall Street analyst
+480,Nick Setyan,Wall Street analyst
+481,Nik Modi,Wall Street analyst
+482,Nitin Kumar,Wall Street analyst
+483,Noah Kaye,Wall Street analyst
+484,Northcoast Research,Wall Street analyst
+485,Northland Capital Markets,Wall Street analyst
+486,Odeon Capital,Wall Street analyst
+487,Omar Nokta,Wall Street analyst
+488,Oppenheimer,Wall Street analyst
+489,OTR Global,Wall Street analyst
+490,Owen Lau,Wall Street analyst
+491,Parker Lane,Wall Street analyst
+492,Parkev Tatevosian CFA,YouTube
+493,Patrick Colville,Wall Street analyst
+494,Patrick Cunningham,Wall Street analyst
+495,Patrick Donnelly,Wall Street analyst
+496,Patrick Moley,Wall Street analyst
+497,Patrick O'Shaughnessy,Wall Street analyst
+498,Patrick Scholes,Wall Street analyst
+499,Patrick Trucchio,Wall Street analyst
+500,Patrick Tyler Brown,Wall Street analyst
+501,Patrick Walravens,Wall Street analyst
+502,Paul Golding,Wall Street analyst
+503,Paul Lejuez,Wall Street analyst
+504,Paul Newsome,Wall Street analyst
+505,Peter Grom,Wall Street analyst
+506,Peter Heckmann,Wall Street analyst
+507,Peter Keith,Wall Street analyst
+508,Pinjalim Bora,Wall Street analyst
+509,Piper Sandler,Wall Street analyst
+510,Quinn Bolton,Wall Street analyst
+511,Rachel Vatnsdal,Wall Street analyst
+512,Raghuram Selvaraju,Wall Street analyst
+513,Raimo Lenschow,Wall Street analyst
+514,Rajat Gupta,Wall Street analyst
+515,Ramsey El-Assal,Wall Street analyst
+516,Ravi Shanker,Wall Street analyst
+517,Raymond James,Wall Street analyst
+518,RBC Capital,Wall Street analyst
+519,Redburn Atlantic,Wall Street analyst
+520,Redburn Partners,Wall Street analyst
+521,Reginald Smith,Wall Street analyst
+522,Reuben Garner,Wall Street analyst
+523,Richard Moglen,YouTube
+524,Richard Newitter,Wall Street analyst
+525,Richard Shane,Wall Street analyst
+526,Richard Shannon,Wall Street analyst
+527,Rick Schafer,Wall Street analyst
+528,Rick Wise,Wall Street analyst
+529,Ric Prentiss,Wall Street analyst
+530,Rishi Jaluria,Wall Street analyst
+531,Robbie Marcus,Wall Street analyst
+532,Robert Burns,Wall Street analyst
+533,Robert Drbul,Wall Street analyst
+534,Rob Oliver,Wall Street analyst
+535,Rob Owens,Wall Street analyst
+536,Rob Sanderson,Wall Street analyst
+537,Robyn Karnauskas,Wall Street analyst
+538,Roger Read,Wall Street analyst
+539,Rohit Kulkarni,Wall Street analyst
+540,Ronald Epstein,Wall Street analyst
+541,Ronald Josey,Wall Street analyst
+542,Rosenblatt,Wall Street analyst
+543,Ross Osborn,Wall Street analyst
+544,Ross Sandler,Wall Street analyst
+545,Roth Capital,Wall Street analyst
+546,Ruben Roy,Wall Street analyst
+547,Rupesh Parikh,Wall Street analyst
+548,Ryan Brinkman,Wall Street analyst
+549,Ryan Koontz,Wall Street analyst
+550,Ryan MacDonald,Wall Street analyst
+551,Ryan Nash,Wall Street analyst
+552,Ryan Todd,Wall Street analyst
+553,Ryan Zimmerman,Wall Street analyst
+554,Saket Kalia,Wall Street analyst
+555,Samik Chatterjee,Wall Street analyst
+556,Sam Reid,Wall Street analyst
+557,Sangita Jain,Wall Street analyst
+558,Sanjay Sakhrani,Wall Street analyst
+559,Sarah James,Wall Street analyst
+560,Sara Senatore,Wall Street analyst
+561,Savanthi Syth,Wall Street analyst
+562,Scot Ciccarelli,Wall Street analyst
+563,Scotiabank,Wall Street analyst
+564,Scott Berg,Wall Street analyst
+565,Scott Buck,Wall Street analyst
+566,Scott Devitt,Wall Street analyst
+567,Scott Gruber,Wall Street analyst
+568,Scott Schneeberger,Wall Street analyst
+569,Scott Schoenhaus,Wall Street analyst
+570,Scott Siefers,Wall Street analyst
+571,Seaport Global,Wall Street analyst
+572,Serge Belanger,Wall Street analyst
+573,Seth Basham,Wall Street analyst
+574,Seth Seifman,Wall Street analyst
+575,Shagun Singh,Wall Street analyst
+576,Shahriar Pourreza,Wall Street analyst
+577,Sheila Kahyaoglu,Wall Street analyst
+578,Shrenik Kothari,Wall Street analyst
+579,Sidoti & Co.,Wall Street analyst
+580,Silvan Tuerkcan,Wall Street analyst
+581,Simeon Gutman,Wall Street analyst
+582,Simon Leopold,Wall Street analyst
+583,Simon Yarmak,Wall Street analyst
+584,Siti Panigrahi,Wall Street analyst
+585,Source_options,X
+586,Srikripa Devarakonda,Wall Street analyst
+587,Srini Pajjuri,Wall Street analyst
+588,Stephen Baxter,Wall Street analyst
+589,Stephen Byrd,Wall Street analyst
+590,Stephen Gengaro,Wall Street analyst
+591,Stephen Grambling,Wall Street analyst
+592,Stephen Ju,Wall Street analyst
+593,Stephens & Co.,Wall Street analyst
+594,Stephen Scouten,Wall Street analyst
+595,Stephen Trent,Wall Street analyst
+596,Stephen Tusa,Wall Street analyst
+597,Steven Alexopoulos,Wall Street analyst
+598,Steven Cahall,Wall Street analyst
+599,Steven Enders,Wall Street analyst
+600,Steven Fisher,Wall Street analyst
+601,Steven Seedhouse,Wall Street analyst
+602,Steven Shemesh,Wall Street analyst
+603,Steven Wieczynski,Wall Street analyst
+604,Steve Sakwa,Wall Street analyst
+605,Stifel,Wall Street analyst
+606,Stock Curry,YouTube
+607,Stock Moe,YouTube
+608,Suji Desilva,Wall Street analyst
+609,Sumant Kulkarni,Wall Street analyst
+610,Sung Ji Nam,Wall Street analyst
+611,Susan Anderson,Wall Street analyst
+612,Susan Maklari,Wall Street analyst
+613,Susquehanna,Wall Street analyst
+614,Sven Carlin,YouTube
+615,Swayampakula Ramakanth,Wall Street analyst
+616,Tami Zakaria,Wall Street analyst
+617,Tazeen Ahmad,Wall Street analyst
+618,TD Securities,Wall Street analyst
+619,Telsey Advisory Group,Wall Street analyst
+620,Terry Tillman,Wall Street analyst
+621,The Investor Channel,YouTube
+622,The Patient Investor,YouTube
+623,The Quality Investor,YouTube
+624,Theresa Chen,Wall Street analyst
+625,Third_Eye_000,X
+626,Thomas Blakey,Wall Street analyst
+627,Thomas Champion,Wall Street analyst
+628,Thomas Palmer,Wall Street analyst
+629,Thomas Wadewitz,Wall Street analyst
+630,Tien-Tsin Huang,Wall Street analyst
+631,Tim Long,Wall Street analyst
+632,Tim Moore,Wall Street analyst
+633,Timothy Arcuri,Wall Street analyst
+634,Timothy Wojs,Wall Street analyst
+635,Tim Rezvan,Wall Street analyst
+636,Timur Braziler,Wall Street analyst
+637,Tobey Sommer,Wall Street analyst
+638,Todd Brooks,Wall Street analyst
+639,Tom Narayan,Wall Street analyst
+640,Tom Nash,YouTube
+641,Tom Nikic,Wall Street analyst
+642,Tom O'Malley,Wall Street analyst
+643,Tony Butler,Wall Street analyst
+644,Tore Svanberg,Wall Street analyst
+645,Toshiya Hari,Wall Street analyst
+646,Trevor Walsh,Wall Street analyst
+647,Trevor Young,Wall Street analyst
+648,Tristan Gerra,Wall Street analyst
+649,Truist,Wall Street analyst
+650,TurboBull21,X
+651,Tyler Batory,Wall Street analyst
+652,Tyler Radke,Wall Street analyst
+653,UBS,Wall Street analyst
+654,Vertical Research,Wall Street analyst
+655,Vijay Kumar,Wall Street analyst
+656,Vijay Rakesh,Wall Street analyst
+657,Vincent Colicchio,Wall Street analyst
+658,Vivek Arya,Wall Street analyst
+659,Wamsi Mohan,Wall Street analyst
+660,Wedbush Securities,Wall Street analyst
+661,Wells Fargo,Wall Street analyst
+662,Whitney Ijem,Wall Street analyst
+663,Wicked Stocks,X
+664,William Blair,Wall Street analyst
+665,William Plovanic,Wall Street analyst
+666,William Stein,Wall Street analyst
+667,Williams Trading,Wall Street analyst
+668,Will Nance,Wall Street analyst
+669,Wolfe Research,Wall Street analyst
+670,Yatin Suneja,Wall Street analyst
+671,Ygal Arounian,Wall Street analyst
+672,Yi Chen,Wall Street analyst
+673,Yigal Nochomovitz,Wall Street analyst
+674,yosaycheese,X
+675,Youssef Squali,Wall Street analyst
+676,Zachary Fadem,Wall Street analyst
+677,Zacks,Wall Street analyst
+678,Zelman & Assoc,Wall Street analyst
